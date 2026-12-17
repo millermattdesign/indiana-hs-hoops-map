@@ -1,6 +1,54 @@
-{
-  "last_updated": "2026-12-17T20:28:07.471762Z",
-  "source": "https://indianahsbasketball.homestead.com/boys.html",
-  "count": 0,
-  "games": []
-}
+import json
+from datetime import datetime
+import requests
+from bs4 import BeautifulSoup
+
+# John Harrell's Boys Basketball Hub
+URL = "https://indianahsbasketball.homestead.com/boys.html"
+OUTPUT_FILE = "games_2026_27.json"
+
+
+def fetch_games():
+    """Fetch schedule/score rows from John Harrell's hub and export to JSON."""
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; IndianaHSHoopsMap/1.0)"}
+    response = requests.get(URL, headers=headers, timeout=20)
+    response.raise_for_status()
+
+    soup = BeautifulSoup(response.text, "html.parser")
+    games = []
+
+    # 1. Inspect table rows if present
+    for row in soup.select("table tr"):
+        cols = [td.get_text(" ", strip=True) for td in row.find_all("td")]
+        if len(cols) >= 3 and any(ch.isalpha() for ch in cols[0]):
+            games.append({
+                "away": cols[0],
+                "home": cols[1],
+                "info": cols[2],
+                "scraped_at": datetime.utcnow().isoformat() + "Z"
+            })
+
+    # 2. Log diagnostic info so GitHub Actions shows what was found on the page
+    print(f"Fetched {URL} ({len(response.text)} bytes) | Tables found: {len(soup.select('table'))} | Rows parsed: {len(games)}")
+
+    # 3. Never overwrite an existing games_2026_27.json with 0 rows
+    if not games:
+        print("0 rows found — keeping existing games_2026_27.json intact.")
+        return
+
+    # Package metadata alongside the games list for the map's live-sync badge
+    payload = {
+        "last_updated": datetime.utcnow().isoformat() + "Z",
+        "source": URL,
+        "count": len(games),
+        "games": games
+    }
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+
+    print(f"Saved {len(games)} rows to {OUTPUT_FILE}")
+
+
+if __name__ == "__main__":
+    fetch_games()
