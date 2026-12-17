@@ -32,4 +32,5 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add games_2026_27.json
           git diff --quiet && git diff --staged --quiet || git commit -m "Update games_2026_27.json"
+          git pull --rebase origin main
           git push
