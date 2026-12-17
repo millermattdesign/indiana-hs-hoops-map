@@ -3,7 +3,8 @@ on:
 Schedule:
 - cron: '*/30 * * * *'
 workflow_dispatch:
-permissions: contents: write
+permissions: 
+contents: write
 jobs: scrape: runs-on: ubuntu-latest steps: - name: Checkout repository uses: actions/checkout@v4
   - name: Set up Python
     uses: actions/setup-python@v5
