@@ -218,6 +218,7 @@
           <h2 class="font-display text-lg font-bold tracking-wide">Heads Up — AI &amp; Schedule Disclaimer</h2>
         </div>
         <button id="closeDisclaimerModalBtn" type="button" aria-label="Close disclaimer"
+                onclick="document.getElementById('disclaimerModal').classList.add('hidden')"
                 class="text-amber-950 hover:bg-amber-500/30 p-1 rounded-lg transition cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
@@ -232,6 +233,7 @@
           Because of AI and automated updates, <strong>game times, matchups, locations, or rankings may occasionally be wrong</strong>. Always double-check with official school schedules before you travel!
         </p>
         <button id="dismissDisclaimerBtn" type="button"
+                onclick="document.getElementById('disclaimerModal').classList.add('hidden')"
                 class="w-full bg-hoosier-crimson hover:bg-hoosier-dark text-white font-bold py-2.5 px-4 rounded-xl shadow-sm transition cursor-pointer">
           Got It — Enter Map
         </button>
@@ -248,6 +250,7 @@
           <h2 class="font-display text-lg font-bold tracking-wide">Site Under Construction</h2>
         </div>
         <button id="closeConstructionModalBtn" type="button" aria-label="Close under construction notice"
+                onclick="document.getElementById('constructionModal').classList.add('hidden')"
                 class="text-white hover:bg-orange-700/60 p-1 rounded-lg transition cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
@@ -260,12 +263,207 @@
           We're still connecting the live statewide schedule feed and adding all Indiana high schools and gyms. Thanks for your patience while we build!
         </p>
         <button id="dismissConstructionBtn" type="button"
+                onclick="document.getElementById('constructionModal').classList.add('hidden')"
                 class="w-full bg-orange-600 hover:bg-orange-700 text-white font-bold py-2.5 px-4 rounded-xl shadow-sm transition cursor-pointer">
           Continue
         </button>
       </div>
     </div>
   </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. MAIN CONTENT: CONTROLS, CALENDAR, MAP & DAILY GAMES LIST           -->
+  <!-- ===================================================================== -->
+  <main class="flex-1 max-w-[1640px] w-full mx-auto px-4 sm:px-6 py-4 space-y-4">
+
+    <!-- Top Control Bar: Date Navigation, Ranked Toggle & Live Sync Badge -->
+    <section class="bg-white rounded-2xl border border-stone-200 shadow-xs p-3.5 sm:p-4 space-y-3">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Date Selector -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="prevDateBtn" type="button"
+                  class="px-3 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-800 font-bold text-xs border border-stone-300 transition cursor-pointer">
+            ← Prev
+          </button>
+          <button id="todayDateBtn" type="button"
+                  class="px-3 py-1.5 rounded-lg bg-hoosier-crimson hover:bg-hoosier-dark text-white font-bold text-xs shadow-xs transition cursor-pointer">
+            Today
+          </button>
+          <button id="nextDateBtn" type="button"
+                  class="px-3 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-800 font-bold text-xs border border-stone-300 transition cursor-pointer">
+            Next →
+          </button>
+          <input id="nativeDatePicker" type="date" value="2026-12-17"
+                 class="px-2.5 py-1 rounded-lg border border-stone-300 text-xs font-semibold text-slate-800 bg-stone-50" />
+          <span id="selectedDateLabel" class="font-display text-lg sm:text-xl font-bold text-slate-900 ml-1">
+            Thursday, Dec 17, 2026
+          </span>
+          <span id="selectedDateCountBadge"
+                class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-xs font-bold">
+            0 Games
+          </span>
+        </div>
+
+        <!-- Right Controls: Live Badge, Ranked Toggle & Calendar Toggle -->
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="liveSyncBadge"
+                class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-stone-100 text-stone-600 font-semibold text-[10px] border border-stone-300">
+            ● Built-in Sample Data
+          </span>
+          <button id="rankedOnlyToggle" type="button" aria-pressed="false"
+                  class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-xs cursor-pointer bg-white text-amber-900 border-amber-300 hover:bg-amber-50">
+            <span>★ Ranked Only</span>
+            <span id="rankedTogglePill" class="w-7 h-4 rounded-full bg-stone-300 relative inline-flex items-center transition">
+              <span id="rankedToggleKnob" class="w-3 h-3 rounded-full bg-white shadow transform translate-x-0.5 transition"></span>
+            </span>
+          </button>
+          <button id="toggleCalendarBtn" type="button"
+                  class="px-3 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-800 font-semibold text-xs border border-stone-300 transition cursor-pointer">
+            <span id="toggleCalendarText">Hide Month Calendar</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filters Row -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 pt-2 border-t border-stone-100">
+        <div class="relative">
+          <input id="searchInput" type="text" placeholder="Search school, city, gym, tag..."
+                 class="w-full pl-3 pr-8 py-2 rounded-lg border border-stone-300 text-xs focus:outline-none focus:ring-2 focus:ring-hoosier-crimson/40 bg-stone-50" />
+          <button id="clearSearchBtn" type="button"
+                  class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 font-bold text-xs cursor-pointer">
+            ✕
+          </button>
+        </div>
+        <select id="conferenceSelect"
+                class="w-full px-3 py-2 rounded-lg border border-stone-300 text-xs font-medium bg-stone-50 text-slate-800">
+          <option value="All">All Conferences</option>
+        </select>
+        <select id="schoolSelect"
+                class="w-full px-3 py-2 rounded-lg border border-stone-300 text-xs font-medium bg-stone-50 text-slate-800">
+          <option value="All">All Schools</option>
+        </select>
+        <button id="resetFiltersBtn" type="button"
+                class="w-full px-3 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-700 font-semibold text-xs border border-stone-300 transition cursor-pointer">
+          Reset Filters
+        </button>
+      </div>
+    </section>
+
+    <!-- Collapsible Full-Season Month Calendar -->
+    <section id="calendarPanel" class="bg-white rounded-2xl border border-stone-200 shadow-xs p-3.5 sm:p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div id="monthTabs" class="flex flex-wrap items-center gap-1.5"></div>
+        <p class="text-[11px] text-stone-500">Highlighted dates have games • Click any date to update the map</p>
+      </div>
+      <div class="grid grid-cols-7 gap-1 text-center text-[10px] font-bold text-stone-400 uppercase tracking-wider">
+        <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+      </div>
+      <div id="calendarGrid" class="grid grid-cols-7 gap-1"></div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section id="mapSection" class="bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
+      <div class="bg-slate-900 text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div id="statsSummary" class="flex flex-wrap items-center gap-3 font-semibold"></div>
+        <div class="flex items-center gap-3">
+          <span id="activeFilterSummary" class="text-stone-300 hidden sm:inline">Showing all games for night</span>
+          <button id="resetMapBtn" type="button"
+                  class="px-2.5 py-1 rounded-md bg-white/15 hover:bg-white/25 text-white font-semibold text-[11px] transition cursor-pointer">
+            Reset View
+          </button>
+        </div>
+      </div>
+      <div id="map" class="w-full h-[380px] sm:h-[460px] lg:h-[520px] z-10"></div>
+    </section>
+
+    <!-- Daily Games Card Grid -->
+    <section class="space-y-2.5">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display text-xl font-bold text-slate-900 tracking-wide">Games Slate</h2>
+        <span class="text-xs text-stone-500">Click a game card to zoom to its gym on the map</span>
+      </div>
+      <div id="gamesList" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 3. FOOTER                                                             -->
+  <!-- ===================================================================== -->
+  <footer class="bg-stone-100 border-t border-stone-200 py-4 px-4 sm:px-6 text-center text-xs text-stone-500 mt-6">
+    <p>
+      Indiana High School Hoops Map • Data sourced from
+      <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-hoosier-crimson">John Harrell's Indiana High School Basketball</a>
+      • <button id="footerDataBtn" type="button" class="underline font-semibold hover:text-slate-800 cursor-pointer">About &amp; Data</button>
+    </p>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 4. TEAM SCHEDULE MODAL                                                -->
+  <!-- ===================================================================== -->
+  <div id="teamModal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-slate-900/70 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+      <div id="teamModalHeader" class="bg-hoosier-crimson text-white px-5 py-4 flex items-start justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 id="modalTeamName" class="font-display text-2xl font-bold tracking-wide leading-none">Team Name</h2>
+            <span id="modalTeamClass" class="text-[11px] font-bold bg-white/20 px-2 py-0.5 rounded-full">Class 4A</span>
+            <span id="modalTeamRank" class="hidden text-[11px] font-bold bg-amber-400 text-slate-900 px-2 py-0.5 rounded-full">★ #1</span>
+          </div>
+          <p id="modalTeamMeta" class="text-xs text-white/90 mt-1">Conference • Record • City</p>
+        </div>
+        <button id="closeTeamModalBtn" type="button"
+                class="text-white/90 hover:text-white hover:bg-white/15 p-1 rounded-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="px-5 py-3 bg-stone-50 border-b border-stone-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span id="modalGymInfo" class="font-medium text-stone-700">Gym Info</span>
+        <a id="modalDirectionsLink" href="#" target="_blank" rel="noopener noreferrer"
+           class="px-3 py-1 rounded-lg bg-white border border-stone-300 hover:bg-stone-100 font-semibold text-slate-800 transition">
+          Google Maps Directions ↗
+        </a>
+      </div>
+      <div class="overflow-y-auto custom-scroll flex-1">
+        <table class="w-full text-xs text-left">
+          <thead class="bg-stone-100 text-stone-600 uppercase tracking-wider text-[10px] sticky top-0">
+            <tr>
+              <th class="px-3 py-2">Date</th>
+              <th class="px-3 py-2">Opponent</th>
+              <th class="px-3 py-2">H/A</th>
+              <th class="px-3 py-2 text-right">Time / Result</th>
+            </tr>
+          </thead>
+          <tbody id="modalScheduleBody" class="divide-y divide-stone-100"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 5. ABOUT / DATA MODAL                                                 -->
+  <!-- ===================================================================== -->
+  <div id="dataModal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-slate-900/70 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-lg w-full overflow-hidden">
+      <div class="bg-hoosier-crimson text-white px-5 py-3.5 flex items-center justify-between">
+        <h2 class="font-display text-lg font-bold tracking-wide">About Indiana High School Hoops Map</h2>
+        <button id="closeDataModalBtn" type="button"
+                class="text-white/90 hover:text-white hover:bg-white/15 p-1 rounded-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-3 text-sm text-stone-700 leading-relaxed">
+        <p>
+          Explore 2026-27 Indiana High School Boys Basketball games across the state by date, conference, school, or ranked matchup.
+        </p>
+        <p class="text-xs text-stone-600 bg-stone-50 border border-stone-200 rounded-xl p-3">
+          When hosted on GitHub Pages with <code>games_2026_27.json</code>, the map automatically loads live synced schedules. Otherwise, it falls back to the built-in sample schedule.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-4 right-4 z-[70] bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg"></div>
 
   <!-- ===================================================================== -->
   <!-- 6. APPLICATION JAVASCRIPT                                             -->
