@@ -1,16 +1,20 @@
 name: Sync Indiana Basketball Games
-on: 
-Schedule:
+
+on:
+schedule:
 - cron: '*/30 * * * *'
 workflow_dispatch:
-permissions: 
+
+permissions:
 contents: write
+
 jobs:
 scrape:
 runs-on: ubuntu-latest
 steps:
 - name: Checkout repository
 uses: actions/checkout@v4
+
   - name: Set up Python
     uses: actions/setup-python@v5
     with:
