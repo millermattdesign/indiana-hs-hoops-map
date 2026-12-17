@@ -1,4 +1,5 @@
-name: Sync Indiana Basketball Games on: schedule: - cron: '*/30 * * * *' workflow_dispatch:
+name: Sync Indiana Basketball Games
+on: schedule: - cron: '*/30 * * * *' workflow_dispatch:
 permissions: contents: write
 jobs: scrape: runs-on: ubuntu-latest steps: - name: Checkout repository uses: actions/checkout@v4
   - name: Set up Python
