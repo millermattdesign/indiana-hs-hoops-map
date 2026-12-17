@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indiana High School Hoops Map — 2026-27 Indiana Boys Basketball</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Leaflet CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Google Fonts: Inter & Oswald -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hoosier: {
+              crimson: '#990000',
+              dark: '#7A0000',
+              cream: '#FBF9F4',
+              parchment: '#F3EFE6',
+              navy: '#1E3A8A',
+              green: '#166534',
+              gold: '#B45309',
+              slate: '#1E293B'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Oswald', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FBF9F4;
+      color: #1E293B;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Custom Scrollbar */
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #F3EFE6;
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+
+    /* Leaflet custom pin styles */
+    .gym-marker {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      border: 2.5px solid #FFFFFF;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.38);
+      color: #FFFFFF;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .gym-marker.ranked-pin {
+      border: 3px solid #FBBF24;
+      box-shadow: 0 0 0 2px rgba(180, 83, 9, 0.35), 0 5px 14px rgba(15, 23, 42, 0.45);
+    }
+    .gym-marker .rank-star {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      background: #FBBF24;
+      color: #78350F;
+      border: 1.5px solid #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      line-height: 1;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+    .gym-marker:hover {
+      transform: scale(1.2);
+      z-index: 1000 !important;
+    }
+
+    /* Tournament / Neutral Venue Marker */
+    .gym-marker.tourney-pin {
+      background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+      border: 2.5px solid #FBBF24;
+      border-radius: 8px;
+      transform: rotate(45deg);
+      box-shadow: 0 4px 14px rgba(91, 33, 182, 0.45);
+    }
+    .gym-marker.tourney-pin .pin-inner {
+      transform: rotate(-45deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      line-height: 1;
+    }
+    .gym-marker.tourney-pin .rank-star {
+      transform: rotate(-45deg);
+      top: -8px;
+      right: -8px;
+    }
+    .gym-marker.tourney-pin:hover {
+      transform: rotate(45deg) scale(1.18);
+      z-index: 1000 !important;
+    }
+
+    /* Leaflet Popup Polish */
+    .leaflet-popup-content-wrapper {
+      border-radius: 12px;
+      padding: 0;
+      overflow: hidden;
+      box-shadow: 0 14px 32px -4px rgba(15, 23, 42, 0.28);
+      border: 1px solid #E2E8F0;
+    }
+    .leaflet-popup-content {
+      margin: 0 !important;
+      width: 305px !important;
+    }
+    .leaflet-popup-tip {
+      background: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen antialiased">
+
+  <!-- ===================================================================== -->
+  <!-- 1. CLASSIC INDIANA BASKETBALL HEADER                                  -->
+  <!-- ===================================================================== -->
+  <header class="bg-hoosier-crimson text-white shadow-md border-b-4 border-amber-400">
+    <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-white text-hoosier-crimson flex items-center justify-center shadow-sm shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3.6 9h16.8M3.6 15h16.8M12 3v18M8 3.8a11 11 0 0 0 0 16.4M16 3.8a11 11 0 0 1 0 16.4"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="font-display text-2xl sm:text-3xl font-bold tracking-wide leading-none">INDIANA HIGH SCHOOL HOOPS MAP</h1>
+          <p class="text-[11px] sm:text-xs text-sky-50 mt-0.5">2026-27 Indiana High School Boys Basketball • Daily Venue &amp; Schedule Explorer</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer"
+           class="bg-white/15 hover:bg-white/25 text-white font-semibold px-3 py-1.5 rounded-lg transition">
+          John Harrell Hub ↗
+        </a>
+        <a href="https://scoreboard.homestead.com/boys/teams.htm#load" target="_blank" rel="noopener noreferrer"
+           class="bg-white/15 hover:bg-white/25 text-white font-semibold px-3 py-1.5 rounded-lg transition">
+          Team Schedules ↗
+        </a>
+        <button id="openDataModalBtn" type="button"
+                class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold px-3 py-1.5 rounded-lg shadow-sm transition cursor-pointer">
+          About
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FRONT-PAGE AI & SCHEDULE DISCLAIMER BANNER -->
+  <div id="disclaimerBanner" class="bg-amber-100 border-b-2 border-amber-400 text-amber-950">
+    <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-2.5 flex items-start sm:items-center gap-2.5 text-xs sm:text-sm">
+      <span class="text-base leading-none shrink-0 mt-0.5 sm:mt-0">⚠️</span>
+      <p class="leading-snug">
+        <strong class="font-bold">Heads Up — AI-Built Map &amp; Schedule Disclaimer:</strong>
+        This site was created with the help of AI, and schedules are pulled from <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="underline font-semibold hover:text-hoosier-crimson">John Harrell's site</a> (thank you, John!). Because of AI and automated updates, <strong>game times, matchups, locations, or rankings may occasionally be wrong</strong>. Always double-check with official school schedules before you travel!
+      </p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. CALENDAR TOOLBAR & RANKED FILTER                                   -->
+  <!-- ===================================================================== -->
+  <section class="bg-hoosier-parchment border-b border-stone-300/80">
+    <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-3 space-y-3">
+      <!-- Date Controls Row -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="prevDateBtn" type="button" class="px-2.5 py-1.5 text-xs font-bold bg-white hover:bg-stone-100 text-slate-800 border border-stone-300 rounded-lg shadow-xs transition cursor-pointer">
+            ← Prev Night
+          </button>
+          <button id="todayDateBtn" type="button" class="px-3 py-1.5 text-xs font-bold bg-hoosier-crimson hover:bg-hoosier-dark text-white rounded-lg shadow-xs transition cursor-pointer">
+            Today (Dec 17)
+          </button>
+          <button id="nextDateBtn" type="button" class="px-2.5 py-1.5 text-xs font-bold bg-white hover:bg-stone-100 text-slate-800 border border-stone-300 rounded-lg shadow-xs transition cursor-pointer">
+            Next Night →
+          </button>
+          <input id="nativeDatePicker" type="date" value="2026-12-17" min="2026-11-01" max="2027-03-31"
+                 class="text-xs font-semibold bg-white border border-stone-300 rounded-lg px-2.5 py-1.5 text-slate-800 cursor-pointer" />
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="selectedDateLabel" class="font-display text-lg font-bold text-slate-900">Thursday, Dec 17, 2026</span>
+          <span id="selectedDateCountBadge" class="text-xs font-bold bg-amber-400 text-slate-900 px-2.5 py-0.5 rounded-full">0 Games</span>
+          <button id="toggleCalendarBtn" type="button" class="px-3 py-1.5 text-xs font-bold bg-white hover:bg-stone-100 text-slate-700 border border-stone-300 rounded-lg transition cursor-pointer">
+            <span id="toggleCalendarText">Hide Month Calendar</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Season Month Calendar Grid -->
+      <div id="calendarPanel" class="bg-white rounded-xl border border-stone-300 p-3 shadow-xs space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div id="monthTabs" class="flex flex-wrap items-center gap-1.5"></div>
+          <div class="text-[11px] text-stone-500">Highlighted dates show scheduled game counts</div>
+        </div>
+        <div class="grid grid-cols-7 gap-1 text-center text-[10px] font-bold uppercase text-stone-400">
+          <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+        </div>
+        <div id="calendarGrid" class="grid grid-cols-7 gap-1"></div>
+      </div>
+
+      <!-- Ranked Toggle -->
+      <div class="flex flex-wrap items-center justify-end gap-2 pt-1">
+        <button id="rankedOnlyToggle" type="button" aria-pressed="false"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-xs cursor-pointer bg-white text-amber-900 border-amber-300 hover:bg-amber-50">
+          <span>★ Ranked Teams Only</span>
+          <span id="rankedTogglePill" class="w-7 h-4 rounded-full bg-stone-300 relative inline-flex items-center transition">
+            <span id="rankedToggleKnob" class="w-3 h-3 rounded-full bg-white shadow transform translate-x-0.5 transition"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. MAIN WORKSPACE: FULL-WIDTH HERO MAP ABOVE GAMES LIST               -->
+  <!-- ===================================================================== -->
+  <main class="flex-1 max-w-[1640px] w-full mx-auto px-4 sm:px-6 py-4 flex flex-col gap-4">
+
+    <!-- TOP PANEL: FULL-WIDTH INTERACTIVE MAP -->
+    <section id="mapSection" class="relative w-full h-[460px] sm:h-[520px] lg:h-[560px] bg-white rounded-2xl border border-stone-300/80 shadow-sm overflow-hidden">
+      <div id="map" class="w-full h-full z-10"></div>
+
+      <!-- Floating Map Legend -->
+      <div class="absolute bottom-4 left-4 z-[400] bg-white/95 backdrop-blur-sm border border-stone-300 rounded-xl shadow-md px-3.5 py-2.5 text-xs max-w-[92%]">
+        <div class="font-bold text-slate-800 uppercase tracking-wider text-[10px] mb-1.5">Map Venue Markers</div>
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="flex items-center gap-1.5">
+            <span class="w-4 h-4 rounded-full bg-[#990000] inline-flex items-center justify-center border border-white shadow-xs text-[9px] text-white">🏀</span>
+            <span class="font-semibold text-stone-700">Home Team Gym</span>
+          </div>
+          <div class="flex items-center gap-1.5 pl-2 border-l border-stone-300">
+            <span class="w-3.5 h-3.5 rounded-[3px] rotate-45 bg-violet-700 border border-amber-400 inline-flex items-center justify-center shadow-xs"></span>
+            <span class="font-semibold text-violet-900">Tournament / Neutral Site</span>
+          </div>
+          <div class="flex items-center gap-1.5 pl-2 border-l border-stone-300">
+            <span class="w-4 h-4 rounded-full bg-amber-400 text-amber-900 border border-white flex items-center justify-center text-[10px] font-bold shadow-xs">★</span>
+            <span class="font-semibold text-amber-900">Ranked Matchup</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reset Map View Button -->
+      <button id="resetMapBtn" title="Reset view to Indiana"
+              class="absolute top-3 right-3 z-[400] bg-white hover:bg-stone-50 border border-stone-300 text-slate-800 text-xs font-semibold px-3 py-1.5 rounded-lg shadow-sm flex items-center gap-1.5 transition cursor-pointer">
+        <svg class="w-3.5 h-3.5 text-hoosier-crimson" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        Full State View
+      </button>
+    </section>
+
+    <!-- BOTTOM PANEL: CONTROLS + RESPONSIVE GAME CARDS GRID -->
+    <section class="w-full flex flex-col bg-white rounded-2xl border border-stone-300/80 shadow-sm overflow-hidden">
+      <!-- Stats Summary Bar -->
+      <div class="bg-slate-900 text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span class="font-bold uppercase tracking-wider text-slate-300">Games &amp; Venues for Selected Night</span>
+        <div id="statsSummary" class="flex flex-wrap items-center gap-3 font-semibold">
+          <span class="text-red-300">4A: 0</span>
+          <span class="text-blue-300">3A: 0</span>
+          <span class="text-emerald-300">2A: 0</span>
+          <span class="text-amber-300">1A: 0</span>
+          <span class="text-violet-300">Neutral/Tourney: 0</span>
+        </div>
+      </div>
+
+      <!-- Search, Conference & School Dropdown Filters -->
+      <div class="p-4 border-b border-stone-200 bg-stone-50/80 grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+        <div class="md:col-span-5 relative">
+          <label for="searchInput" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Search</label>
+          <div class="relative">
+            <svg class="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input id="searchInput" type="text" placeholder="Search school, city, gym, tournament, or conf..."
+                   class="w-full pl-9 pr-8 py-2 text-xs sm:text-sm bg-white border border-stone-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-hoosier-crimson/30 focus:border-hoosier-crimson transition" />
+            <button id="clearSearchBtn" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 cursor-pointer" title="Clear search">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="md:col-span-3">
+          <label for="conferenceSelect" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Conference</label>
+          <select id="conferenceSelect" class="w-full text-xs sm:text-sm font-medium bg-white border border-stone-300 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-hoosier-crimson/30 cursor-pointer">
+            <option value="All">All Conferences</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-2">
+          <label for="schoolSelect" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">School</label>
+          <select id="schoolSelect" class="w-full text-xs sm:text-sm font-medium bg-white border border-stone-300 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-hoosier-crimson/30 cursor-pointer">
+            <option value="All">All Schools</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-2 flex items-center justify-between md:justify-end gap-3 pb-2">
+          <span id="activeFilterSummary" class="text-[11px] text-stone-500 font-medium truncate">Showing all games</span>
+          <button id="resetFiltersBtn" class="text-xs font-bold text-hoosier-crimson hover:underline shrink-0 cursor-pointer">Reset</button>
+        </div>
+      </div>
+
+      <!-- Responsive Multi-Column Games Grid -->
+      <div id="gamesList" class="p-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3 bg-stone-50/40">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-auto bg-white border-t border-stone-200 py-3 px-4 sm:px-6 text-xs text-stone-500">
+    <div class="max-w-[1640px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2">
+        <span><strong>Indiana High School Hoops Map</strong> • 2026-27 Indiana High School Boys Basketball • Inspired by John Harrell's database.</span>
+        <span id="liveSyncBadge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 font-semibold text-[10px] border border-stone-200">
+          Sample data loaded
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span>Map tiles © Esri &amp; OpenStreetMap contributors</span>
+        <button id="footerDataBtn" class="text-hoosier-crimson font-semibold hover:underline cursor-pointer">About</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 5. ABOUT MODAL                                                        -->
+  <!-- ===================================================================== -->
+  <div id="dataModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-lg w-full max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="bg-slate-800 text-white px-5 py-4 flex items-center justify-between">
+        <div>
+          <h2 class="font-display text-xl font-bold tracking-wide">About Indiana High School Hoops Map</h2>
+          <p class="text-xs text-slate-300 mt-0.5">2026-27 Indiana Boys Basketball Venue &amp; Schedule Explorer</p>
+        </div>
+        <button id="closeDataModalBtn" class="text-slate-300 hover:text-white p-1 rounded-lg hover:bg-white/10 transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto custom-scroll space-y-3 text-sm text-stone-700 leading-relaxed">
+        <p>
+          <strong>Indiana High School Hoops Map</strong> makes it easy to explore nightly high school boys basketball matchups, gyms, and neutral-site tournaments across the state.
+        </p>
+        <p>
+          Schedule and ranking data is pulled from <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="text-hoosier-crimson font-semibold hover:underline">John Harrell's Indiana High School Basketball</a> site. A huge thank you to John Harrell for maintaining such an incredible resource for Indiana basketball fans!
+        </p>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900">
+          <strong>Note:</strong> This site was created with the help of AI, so there may occasionally be mistakes in game times, locations, or matchups. Please double-check with official school schedules before hitting the road.
+        </div>
+        <div class="bg-stone-50 border border-stone-200 rounded-xl p-3 text-xs text-stone-600">
+          <strong>Tip:</strong> Click any game card to zoom to the gym on the map, or click a school name to view its full season schedule and Google Maps directions.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-[60] bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg">
+    Copied to clipboard!
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 6. APPLICATION JAVASCRIPT                                             -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // A. REAL 2026-27 INDIANA HIGH SCHOOLS DATASET (With Dec 2026 Rankings)
+    // -----------------------------------------------------------------------
+    const SCHOOLS = {
+      // CLASS 4A
+      fishers: { id: "fishers", name: "Fishers", cls: "4A", rank: "#1 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Fishers", lat: 39.9746, lng: -85.9788, gym: "Fishers Tiger Den", address: "13000 Promise Rd, Fishers, IN 46038" },
+      newalbany: { id: "newalbany", name: "New Albany", cls: "4A", rank: "#2 4A", isRanked: true, record: "4-0", conf: "Hoosier Hills", city: "New Albany", lat: 38.2995, lng: -85.8169, gym: "New Albany Fieldhouse", address: "1020 Vincennes St, New Albany, IN 47150" },
+      zionsville: { id: "zionsville", name: "Zionsville", cls: "4A", rank: "#5 4A", isRanked: true, record: "4-0", conf: "HCC", city: "Zionsville", lat: 39.9619, lng: -86.2636, gym: "Zionsville Eagles Gym", address: "1000 Mulberry St, Zionsville, IN 46077" },
+      whiteland: { id: "whiteland", name: "Whiteland", cls: "4A", rank: "#6 4A", isRanked: true, record: "5-0", conf: "Mid-State", city: "Whiteland", lat: 39.5517, lng: -86.0872, gym: "Whiteland Warriors Gym", address: "300 Main St, Whiteland, IN 46184" },
+      lawrencenorth: { id: "lawrencenorth", name: "Lawrence North", cls: "4A", rank: "#7 4A", isRanked: true, record: "3-1", conf: "MIC", city: "Indianapolis", lat: 39.8955, lng: -86.0265, gym: "Lawrence North Gymnasium", address: "7802 N Hague Rd, Indianapolis, IN 46256" },
+      sbriley: { id: "sbriley", name: "South Bend Riley", cls: "4A", rank: "#9 4A", isRanked: true, record: "3-1", conf: "NIC", city: "South Bend", lat: 41.6487, lng: -86.2248, gym: "Riley Wildcat Gym", address: "1902 Fellows St, South Bend, IN 46613" },
+      bendavis: { id: "bendavis", name: "Ben Davis", cls: "4A", rank: "#10 4A", isRanked: true, record: "2-1", conf: "MIC", city: "Indianapolis", lat: 39.7824, lng: -86.2633, gym: "Ben Davis Gymnasium", address: "1200 N Girls School Rd, Indianapolis, IN 46214" },
+      crownpoint: { id: "crownpoint", name: "Crown Point", cls: "4A", rank: "#12 4A", isRanked: true, record: "2-2", conf: "DAC", city: "Crown Point", lat: 41.4048, lng: -87.3596, gym: "Crown Point Fieldhouse", address: "1500 S Main St, Crown Point, IN 46307" },
+      noblesville: { id: "noblesville", name: "Noblesville", cls: "4A", rank: "#13 4A", isRanked: true, record: "2-2", conf: "HCC", city: "Noblesville", lat: 40.0628, lng: -86.0086, gym: "The Mill", address: "18111 Cumberland Rd, Noblesville, IN 46060" },
+      pike: { id: "pike", name: "Pike", cls: "4A", rank: "#15 4A", isRanked: true, record: "3-1", conf: "MIC", city: "Indianapolis", lat: 39.8781, lng: -86.2564, gym: "Pike Red Devil Gym", address: "5401 W 71st St, Indianapolis, IN 46268" },
+      homestead: { id: "homestead", name: "Homestead", cls: "4A", rank: "#16 4A", isRanked: true, record: "5-0", conf: "SAC", city: "Fort Wayne", lat: 41.0442, lng: -85.2528, gym: "Homestead Spartan Arena", address: "4310 Homestead Rd, Fort Wayne, IN 46814" },
+      westfield: { id: "westfield", name: "Westfield", cls: "4A", rank: "#18 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Westfield", lat: 40.0457, lng: -86.1228, gym: "Westfield Shamrock Gym", address: "18250 N Union St, Westfield, IN 46074" },
+      carmel: { id: "carmel", name: "Carmel", cls: "4A", rank: "#20 4A", isRanked: true, record: "2-3", conf: "MIC", city: "Carmel", lat: 39.9834, lng: -86.1205, gym: "Carmel High School Gym", address: "520 E Main St, Carmel, IN 46032" },
+      hse: { id: "hse", name: "Hamilton Southeastern", cls: "4A", rank: "#21 4A", isRanked: true, record: "4-0", conf: "HCC", city: "Fishers", lat: 39.9749, lng: -85.9482, gym: "HSE Royals Gym", address: "13910 E 126th St, Fishers, IN 46037" },
+      portage: { id: "portage", name: "Portage", cls: "4A", rank: "#36 4A", isRanked: true, record: "6-0", conf: "DAC", city: "Portage", lat: 41.5841, lng: -87.1765, gym: "Portage Fieldhouse", address: "6450 US-6, Portage, IN 46368" },
+      bloomsouth: { id: "bloomsouth", name: "Bloomington South", cls: "4A", rank: "#38 4A", isRanked: true, record: "3-0", conf: "Conference Indiana", city: "Bloomington", lat: 39.1462, lng: -86.5284, gym: "Bloomington South Gym", address: "1965 S Walnut St, Bloomington, IN 47401" },
+      chesterton: { id: "chesterton", name: "Chesterton", cls: "4A", rank: "#41 4A", isRanked: true, record: "1-2", conf: "DAC", city: "Chesterton", lat: 41.6151, lng: -87.0642, gym: "Chesterton High School Gym", address: "2125 S 11th St, Chesterton, IN 46304" },
+
+      // CLASS 3A
+      silvercreek: { id: "silvercreek", name: "Silver Creek", cls: "3A", rank: "#3 3A", isRanked: true, record: "6-0", conf: "MSC", city: "Sellersburg", lat: 38.3996, lng: -85.7525, gym: "Silver Creek Dragons Gym", address: "557 Renz Ave, Sellersburg, IN 47172" },
+      brebeuf: { id: "brebeuf", name: "Brebeuf Jesuit", cls: "3A", rank: "#11 3A", isRanked: true, record: "3-1", conf: "Circle City", city: "Indianapolis", lat: 39.8981, lng: -86.2121, gym: "Brebeuf Braves Gym", address: "2801 W 86th St, Indianapolis, IN 46268" },
+      sbsj: { id: "sbsj", name: "South Bend Saint Joseph", cls: "3A", rank: "#14 3A", isRanked: true, record: "5-2", conf: "NIC", city: "South Bend", lat: 41.6852, lng: -86.2442, gym: "Saint Joseph Alumni Gym", address: "453 N Notre Dame Ave, South Bend, IN 46617" },
+      cathedral: { id: "cathedral", name: "Cathedral", cls: "3A", rank: "#19 3A", isRanked: true, record: "2-2", conf: "Independent", city: "Indianapolis", lat: 39.8559, lng: -86.0772, gym: "Welch Activity Center", address: "5225 E 56th St, Indianapolis, IN 46226" },
+      bosse: { id: "bosse", name: "Evansville Bosse", cls: "3A", rank: "#24 3A", isRanked: true, record: "3-1", conf: "SIAC", city: "Evansville", lat: 37.9612, lng: -87.5409, gym: "Bosse Bulldogs Gym", address: "1300 Washington Ave, Evansville, IN 47714" },
+      jasper: { id: "jasper", name: "Jasper", cls: "3A", rank: "#30 3A", isRanked: true, record: "3-1", conf: "SIAC", city: "Jasper", lat: 38.4041, lng: -86.9355, gym: "Jasper Wildcats Gym", address: "1600 St Charles St, Jasper, IN 47546" },
+      guerin: { id: "guerin", name: "Guerin Catholic", cls: "3A", rank: "#35 3A", isRanked: true, record: "2-2", conf: "Circle City", city: "Noblesville", lat: 40.0114, lng: -86.0856, gym: "Guerin Golden Eagles Gym", address: "15300 Gray Rd, Noblesville, IN 46062" },
+      delta: { id: "delta", name: "Delta", cls: "3A", rank: "#40 3A", isRanked: true, record: "3-1", conf: "HHC", city: "Muncie", lat: 40.2781, lng: -85.3982, gym: "Delta Eagles Gym", address: "3400 E State Rd 28, Muncie, IN 47303" },
+      northview: { id: "northview", name: "Northview", cls: "3A", rank: "#44 3A", isRanked: true, record: "3-0", conf: "WIC", city: "Brazil", lat: 39.5332, lng: -87.1292, gym: "Northview Knights Gym", address: "1 Knight Dr, Brazil, IN 47834" },
+      indiancreek: { id: "indiancreek", name: "Indian Creek", cls: "3A", rank: null, isRanked: false, record: "3-2", conf: "HLC", city: "Trafalgar", lat: 39.4178, lng: -86.1561, gym: "Indian Creek Braves Gym", address: "803 W Indian Creek Dr, Trafalgar, IN 46181" },
+      triwest: { id: "triwest", name: "Tri-West", cls: "3A", rank: null, isRanked: false, record: "2-3", conf: "HLC", city: "Lizton", lat: 39.8825, lng: -86.5444, gym: "Tri-West Bruins Gym", address: "7883 N State Rd 39, Lizton, IN 46149" },
+
+      // CLASS 2A
+      oakhill: { id: "oakhill", name: "Oak Hill", cls: "2A", rank: "#4 2A", isRanked: true, record: "6-0", conf: "CIC", city: "Converse", lat: 40.5798, lng: -85.8396, gym: "Oak Hill Golden Eagles Gym", address: "7756 W Delphi Pike 27, Converse, IN 46919" },
+      westview: { id: "westview", name: "Westview", cls: "2A", rank: "#8 2A", isRanked: true, record: "3-0", conf: "NECC", city: "Topeka", lat: 41.5458, lng: -85.5653, gym: "Westview Warriors Gym", address: "1635 S 600 W, Topeka, IN 46571" },
+      materdei: { id: "materdei", name: "Evansville Mater Dei", cls: "2A", rank: "#29 2A", isRanked: true, record: "3-0", conf: "SIAC", city: "Evansville", lat: 37.9888, lng: -87.6194, gym: "Mater Dei Wildcats Gym", address: "1300 Harmony Way, Evansville, IN 47720" },
+      parkeheritage: { id: "parkeheritage", name: "Parke Heritage", cls: "2A", rank: "#45 2A", isRanked: true, record: "3-2", conf: "WRC", city: "Rockville", lat: 39.7547, lng: -87.2291, gym: "Parke Heritage Wolves Gym", address: "506 N Beadle St, Rockville, IN 47872" },
+      scecina: { id: "scecina", name: "Indianapolis Scecina", cls: "2A", rank: "#47 2A", isRanked: true, record: "3-2", conf: "Indiana Crossroads", city: "Indianapolis", lat: 39.7764, lng: -86.0837, gym: "Scecina Crusaders Gym", address: "5000 Nowland Ave, Indianapolis, IN 46201" },
+      lapel: { id: "lapel", name: "Lapel", cls: "2A", rank: "#73 2A", isRanked: true, record: "1-0", conf: "Independent", city: "Lapel", lat: 40.0684, lng: -85.8442, gym: "Lapel Bulldogs Gym", address: "1850 S 900 W, Lapel, IN 46051" },
+      tritoncentral: { id: "tritoncentral", name: "Triton Central", cls: "2A", rank: "#96 2A", isRanked: true, record: "5-0", conf: "HLC", city: "Fairland", lat: 39.5912, lng: -85.8758, gym: "Triton Central Fieldhouse", address: "4774 W 600 N, Fairland, IN 46126" },
+      monrovia: { id: "monrovia", name: "Monrovia", cls: "2A", rank: null, isRanked: false, record: "2-3", conf: "HLC", city: "Monrovia", lat: 39.5784, lng: -86.4841, gym: "Monrovia Bulldogs Gym", address: "205 S Chestnut St, Monrovia, IN 46157" },
+
+      // CLASS 1A
+      barrreeve: { id: "barrreeve", name: "Barr-Reeve", cls: "1A", rank: "#37 1A", isRanked: true, record: "5-0", conf: "Blue Chip", city: "Montgomery", lat: 38.6634, lng: -87.0434, gym: "Barr-Reeve Vikings Gym", address: "374 N 3rd St, Montgomery, IN 47558" },
+      libertychristian: { id: "libertychristian", name: "Liberty Christian", cls: "1A", rank: "#43 1A", isRanked: true, record: "3-0", conf: "Independent", city: "Anderson", lat: 40.0982, lng: -85.6914, gym: "Liberty Christian Gym", address: "2323 Columbus Ave, Anderson, IN 46016" },
+      trinitylutheran: { id: "trinitylutheran", name: "Trinity Lutheran", cls: "1A", rank: "#53 1A", isRanked: true, record: "5-0", conf: "Independent", city: "Seymour", lat: 38.9585, lng: -85.8475, gym: "Bollinger Athletic Complex", address: "7120 N County Rd 875 E, Seymour, IN 47274" },
+      rossville: { id: "rossville", name: "Rossville", cls: "1A", rank: "#61 1A", isRanked: true, record: "5-0", conf: "Hoosier Heartland", city: "Rossville", lat: 40.4222, lng: -86.5975, gym: "Rossville Hornets Gym", address: "1 Hornet Dr, Rossville, IN 46065" },
+      southripley: { id: "southripley", name: "South Ripley", cls: "1A", rank: null, isRanked: false, record: "4-2", conf: "ORVC", city: "Versailles", lat: 39.0564, lng: -85.2636, gym: "South Ripley Raiders Gym", address: "1589 S Benham Rd, Versailles, IN 47042" },
+      bloomfield: { id: "bloomfield", name: "Bloomfield", cls: "1A", rank: null, isRanked: false, record: "3-2", conf: "SWIAC", city: "Bloomfield", lat: 39.0267, lng: -86.9355, gym: "Glover Gymnasium", address: "501 W Spring St, Bloomfield, IN 47424" },
+      kouts: { id: "kouts", name: "Kouts", cls: "1A", rank: null, isRanked: false, record: "4-1", conf: "PCC", city: "Kouts", lat: 41.3211, lng: -87.0264, gym: "Kouts Mustangs Gym", address: "302 E College St, Kouts, IN 46347" }
+    };
+
+    // -----------------------------------------------------------------------
+    // A2. NEUTRAL / TOURNAMENT VENUES (Holiday Tourneys, Showcases & Finals)
+    // -----------------------------------------------------------------------
+    const VENUES = {
+      newcastle: { name: "New Castle Fieldhouse", city: "New Castle", address: "801 Parkview Dr, New Castle, IN 47362", lat: 39.9212, lng: -85.3622 },
+      gainbridge: { name: "Gainbridge Fieldhouse", city: "Indianapolis", address: "125 S Pennsylvania St, Indianapolis, IN 46204", lat: 39.7640, lng: -86.1555 },
+      hinkle: { name: "Hinkle Fieldhouse", city: "Indianapolis", address: "510 W 49th St, Indianapolis, IN 46208", lat: 39.8434, lng: -86.1672 },
+      southport: { name: "Southport Fieldhouse", city: "Indianapolis", address: "971 E Banta Rd, Indianapolis, IN 46227", lat: 39.6716, lng: -86.1422 },
+      hatchethollow: { name: "Hatchet Hollow (Washington)", city: "Washington", address: "608 E Walnut St, Washington, IN 47501", lat: 38.6548, lng: -87.1636 }
+    };
+
+    // -----------------------------------------------------------------------
+    // B. RICH 2026-27 SCHEDULE DATASET (FALLBACK IF JSON NOT FOUND)
+    // -----------------------------------------------------------------------
+    let GAMES = [
+      // NOVEMBER 2026
+      { date: "2026-11-24", away: "noblesville", home: "fishers", time: "7:30 PM", tag: "Season Opener", result: "W 66-58 (Fishers)" },
+      { date: "2026-11-25", away: "lapel", home: "delta", time: "7:30 PM", tag: "Non-Conf", result: "W 61-57 (Lapel)" },
+      { date: "2026-11-27", away: "jasper", home: "silvercreek", time: "7:30 PM", tag: "Non-Conf", result: "W 74-62 (Silver Creek)" },
+      { date: "2026-11-28", away: "carmel", home: "homestead", time: "7:00 PM", tag: "Holiday Preview", result: "W 69-60 (Homestead)" },
+      { date: "2026-11-28", away: "westview", home: "sbriley", time: "7:30 PM", tag: "Non-Conf", result: "W 63-59 (Westview)" },
+
+      // EARLY DECEMBER 2026
+      { date: "2026-12-04", away: "pike", home: "bendavis", time: "7:30 PM", tag: "MIC", result: "W 64-58 (Pike)" },
+      { date: "2026-12-05", away: "materdei", home: "bosse", time: "7:00 PM CT", tag: "SIAC", result: "W 62-56 (Mater Dei)" },
+      { date: "2026-12-05", away: "monrovia", home: "tritoncentral", time: "7:30 PM", tag: "HLC", result: "W 71-49 (Triton Central)" },
+      { date: "2026-12-11", away: "chesterton", home: "portage", time: "7:00 PM CT", tag: "DAC", result: "W 68-55 (Portage)" },
+      { date: "2026-12-11", away: "indiancreek", home: "whiteland", time: "7:30 PM", tag: "County", result: "W 73-52 (Whiteland)" },
+      { date: "2026-12-12", away: "guerin", home: "brebeuf", time: "7:30 PM", tag: "Circle City", result: "W 59-54 (Brebeuf)" },
+      { date: "2026-12-12", away: "oakhill", home: "rossville", time: "7:30 PM", tag: "Non-Conf", result: "W 70-61 (Oak Hill)" },
+
+      // THURSDAY, DEC 17, 2026 (TODAY — DENSE SLATE)
+      { date: "2026-12-17", away: "westfield", home: "fishers", time: "7:30 PM", tag: "HCC" },
+      { date: "2026-12-17", away: "zionsville", home: "hse", time: "7:30 PM", tag: "HCC" },
+      { date: "2026-12-17", away: "silvercreek", home: "newalbany", time: "7:30 PM", tag: "Southern Showcase" },
+      { date: "2026-12-17", away: "sbsj", home: "sbriley", time: "7:30 PM", tag: "NIC" },
+      { date: "2026-12-17", away: "crownpoint", home: "chesterton", time: "7:00 PM CT", tag: "DAC" },
+      { date: "2026-12-17", away: "cathedral", home: "lawrencenorth", time: "7:30 PM", tag: "Indy Classic" },
+      { date: "2026-12-17", away: "bosse", home: "jasper", time: "7:00 PM CT", tag: "SIAC" },
+      { date: "2026-12-17", away: "delta", home: "oakhill", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2026-12-17", away: "triwest", home: "tritoncentral", time: "7:30 PM", tag: "HLC" },
+      { date: "2026-12-17", away: "scecina", home: "libertychristian", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2026-12-17", away: "bloomfield", home: "barrreeve", time: "7:30 PM", tag: "South 1A Clash" },
+      { date: "2026-12-17", away: "southripley", home: "trinitylutheran", time: "7:30 PM", tag: "Non-Conf" },
+
+      // FRIDAY, DEC 18, 2026 (DENSE FRIDAY SLATE + NEUTRAL SHOWCASE)
+      { date: "2026-12-18", away: "lawrencenorth", home: "bendavis", time: "7:30 PM", tag: "MIC" },
+      { date: "2026-12-18", away: "pike", home: "carmel", time: "7:30 PM", tag: "MIC" },
+      { date: "2026-12-18", away: "noblesville", home: "zionsville", time: "7:30 PM", tag: "HCC" },
+      { date: "2026-12-18", away: "portage", home: "crownpoint", time: "7:00 PM CT", tag: "DAC" },
+      { date: "2026-12-18", away: "homestead", home: "westview", time: "7:30 PM", tag: "North Showcase" },
+      { date: "2026-12-18", away: "bloomsouth", home: "whiteland", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2026-12-18", away: "guerin", home: "cathedral", time: "7:30 PM", tag: "Neutral Showcase", venue: "hinkle" },
+      { date: "2026-12-18", away: "northview", home: "parkeheritage", time: "7:30 PM", tag: "Wabash Clash" },
+      { date: "2026-12-18", away: "materdei", home: "barrreeve", time: "7:30 PM", tag: "Hatchet Classic", venue: "hatchethollow" },
+      { date: "2026-12-18", away: "monrovia", home: "indiancreek", time: "7:30 PM", tag: "HLC" },
+      { date: "2026-12-18", away: "kouts", home: "rossville", time: "7:30 PM", tag: "1A Showcase" },
+
+      // LATE DECEMBER 2026 (HOLIDAY TOURNAMENTS AT NEUTRAL SITES)
+      { date: "2026-12-19", away: "brebeuf", home: "lapel", time: "7:30 PM", tag: "Hall of Fame Classic", venue: "newcastle" },
+      { date: "2026-12-22", away: "fishers", home: "newalbany", time: "7:30 PM", tag: "Marquee 4A" },
+      { date: "2026-12-22", away: "silvercreek", home: "bloomsouth", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2026-12-29", away: "oakhill", home: "homestead", time: "6:00 PM", tag: "Holiday Tourney", venue: "newcastle" },
+      { date: "2026-12-29", away: "trinitylutheran", home: "southripley", time: "7:30 PM", tag: "Holiday Tourney", venue: "southport" },
+
+      // JANUARY 2027
+      { date: "2027-01-08", away: "hse", home: "westfield", time: "7:30 PM", tag: "HCC" },
+      { date: "2027-01-08", away: "bendavis", home: "carmel", time: "7:30 PM", tag: "MIC" },
+      { date: "2027-01-08", away: "jasper", home: "materdei", time: "7:00 PM CT", tag: "SIAC" },
+      { date: "2027-01-15", away: "sbriley", home: "sbsj", time: "7:30 PM", tag: "NIC" },
+      { date: "2027-01-15", away: "tritoncentral", home: "triwest", time: "7:30 PM", tag: "HLC" },
+      { date: "2027-01-22", away: "libertychristian", home: "lapel", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2027-01-29", away: "parkeheritage", home: "northview", time: "7:30 PM", tag: "Non-Conf" },
+
+      // FEBRUARY 2027
+      { date: "2027-02-05", away: "whiteland", home: "lawrencenorth", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2027-02-05", away: "bosse", home: "silvercreek", time: "7:30 PM", tag: "Non-Conf" },
+      { date: "2027-02-12", away: "westview", home: "oakhill", time: "7:30 PM", tag: "2A Top 10" },
+      { date: "2027-02-19", away: "kouts", home: "chesterton", time: "7:00 PM CT", tag: "County" },
+      { date: "2027-02-26", away: "barrreeve", home: "bloomfield", time: "7:30 PM", tag: "Senior Night" },
+
+      // MARCH 2027 (IHSAA SECTIONALS / STATE TOURNAMENT)
+      { date: "2027-03-02", away: "noblesville", home: "fishers", time: "7:30 PM", tag: "4A Sectional" },
+      { date: "2027-03-05", away: "guerin", home: "brebeuf", time: "7:30 PM", tag: "3A Sectional" },
+      { date: "2027-03-06", away: "scecina", home: "tritoncentral", time: "7:30 PM", tag: "2A Sectional" },
+      { date: "2027-03-13", away: "crownpoint", home: "portage", time: "7:00 PM CT", tag: "4A Regional", venue: "southport" },
+      { date: "2027-03-27", away: "fishers", home: "newalbany", time: "8:15 PM", tag: "4A State Finals", venue: "gainbridge" }
+    ];
+
+    const SEASON_MONTHS = [
+      { key: "2026-11", label: "Nov 2026", year: 2026, month: 10 },
+      { key: "2026-12", label: "Dec 2026", year: 2026, month: 11 },
+      { key: "2027-01", label: "Jan 2027", year: 2027, month: 0 },
+      { key: "2027-02", label: "Feb 2027", year: 2027, month: 1 },
+      { key: "2027-03", label: "Mar 2027", year: 2027, month: 2 }
+    ];
+
+    const CLASS_COLORS = {
+      "4A": "#990000",
+      "3A": "#1E3A8A",
+      "2A": "#166534",
+      "1A": "#B45309"
+    };
+
+    const CLASS_BADGES = {
+      "4A": "bg-red-100 text-[#990000] border-red-200",
+      "3A": "bg-blue-100 text-[#1E3A8A] border-blue-200",
+      "2A": "bg-emerald-100 text-[#166534] border-emerald-200",
+      "1A": "bg-amber-100 text-[#B45309] border-amber-200"
+    };
+
+    // State
+    let selectedDate = "2026-12-17";
+    let activeMonthKey = "2026-12";
+    let selectedConference = "All";
+    let selectedSchool = "All";
+    let rankedOnly = false;
+    let searchQuery = "";
+    let calendarOpen = true;
+    let map, markersLayer;
+    let UNIQUE_GAME_DATES = [...new Set(GAMES.map(g => g.date))].sort();
+
+    // Helpers
+    function formatDateLong(dateStr) {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric", year: "numeric" });
+    }
+    function formatDateShort(dateStr) {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      return new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    }
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.remove("hidden");
+      setTimeout(() => t.classList.add("hidden"), 2200);
+    }
+
+    // -----------------------------------------------------------------------
+    // B2. LIVE JSON LOADER (READS games_2026_27.json IF AVAILABLE)
+    // -----------------------------------------------------------------------
+    function matchSchoolId(nameOrId) {
+      if (!nameOrId) return null;
+      const lower = String(nameOrId).trim().toLowerCase();
+      if (SCHOOLS[lower]) return lower;
+      for (const s of Object.values(SCHOOLS)) {
+        if (s.name.toLowerCase() === lower) return s.id;
+      }
+      return null;
+    }
+
+    async function loadLiveGames() {
+      const badge = document.getElementById("liveSyncBadge");
+      try {
+        const res = await fetch("games_2026_27.json", { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const rows = Array.isArray(data) ? data : (data.games || []);
+        if (!rows.length) return;
+
+        const mapped = [];
+        rows.forEach(r => {
+          const homeId = matchSchoolId(r.home);
+          const awayId = matchSchoolId(r.away);
+          if (homeId && awayId) {
+            mapped.push({
+              date: r.date || selectedDate,
+              away: awayId,
+              home: homeId,
+              time: r.time || r.info || "TBA",
+              tag: r.tag || "Live Sync",
+              result: r.result || null,
+              venue: r.venue || null
+            });
+          }
+        });
+
+        if (mapped.length > 0) {
+          GAMES = mapped;
+          UNIQUE_GAME_DATES = [...new Set(GAMES.map(g => g.date))].sort();
+          if (badge) {
+            const stamp = data.last_updated ? new Date(data.last_updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "just now";
+            badge.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold text-[10px] border border-emerald-300";
+            badge.textContent = `● Live JSON (${mapped.length} games • synced ${stamp})`;
+          }
+          updateUI();
+        }
+      } catch (err) {
+        // Silently keep built-in sample data when games_2026_27.json isn't present yet
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // C. INITIALIZE DROPDOWNS & MAP
+    // -----------------------------------------------------------------------
+    function populateDropdowns() {
+      const confSelect = document.getElementById("conferenceSelect");
+      const conferences = [...new Set(Object.values(SCHOOLS).map(s => s.conf))].sort();
+      conferences.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        confSelect.appendChild(opt);
+      });
+
+      const schoolSelect = document.getElementById("schoolSelect");
+      Object.values(SCHOOLS)
+        .sort((a, b) => a.name.localeCompare(b.name))
+        .forEach(s => {
+          const opt = document.createElement("option");
+          opt.value = s.id;
+          opt.textContent = `${s.name} (${s.cls}${s.rank ? ", " + s.rank : ""})`;
+          schoolSelect.appendChild(opt);
+        });
+    }
+
+    function initMap() {
+      map = L.map("map", { center: [39.82, -86.12], zoom: 7, zoomControl: true });
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012",
+        maxZoom: 18
+      }).addTo(map);
+      markersLayer = L.layerGroup().addTo(map);
+
+      document.getElementById("resetMapBtn").addEventListener("click", () => {
+        map.setView([39.82, -86.12], 7, { animate: true });
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // D. FULL-SEASON MONTH GRID CALENDAR
+    // -----------------------------------------------------------------------
+    function renderMonthTabs() {
+      const tabs = document.getElementById("monthTabs");
+      tabs.innerHTML = "";
+      SEASON_MONTHS.forEach(m => {
+        const isActive = m.key === activeMonthKey;
+        const btn = document.createElement("button");
+        btn.className = `px-3 py-1 text-xs font-bold rounded-lg transition cursor-pointer ${
+          isActive
+            ? "bg-hoosier-crimson text-white shadow-xs"
+            : "bg-stone-100 text-stone-700 hover:bg-stone-200"
+        }`;
+        btn.textContent = m.label;
+        btn.addEventListener("click", () => {
+          activeMonthKey = m.key;
+          renderMonthTabs();
+          renderCalendarGrid();
+        });
+        tabs.appendChild(btn);
+      });
+    }
+
+    function renderCalendarGrid() {
+      const grid = document.getElementById("calendarGrid");
+      grid.innerHTML = "";
+      const meta = SEASON_MONTHS.find(m => m.key === activeMonthKey) || SEASON_MONTHS[1];
+      const firstDay = new Date(meta.year, meta.month, 1).getDay();
+      const daysInMonth = new Date(meta.year, meta.month + 1, 0).getDate();
+
+      for (let i = 0; i < firstDay; i++) {
+        const blank = document.createElement("div");
+        blank.className = "h-10 sm:h-11 rounded-lg bg-stone-50/50";
+        grid.appendChild(blank);
+      }
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const mm = String(meta.month + 1).padStart(2, "0");
+        const dd = String(d).padStart(2, "0");
+        const dateStr = `${meta.year}-${mm}-${dd}`;
+        const count = GAMES.filter(g => g.date === dateStr).length;
+        const isSelected = dateStr === selectedDate;
+        const isToday = dateStr === "2026-12-17";
+
+        const cell = document.createElement("button");
+        cell.className = `h-10 sm:h-11 rounded-lg border flex flex-col items-center justify-center relative transition cursor-pointer ${
+          isSelected
+            ? "bg-hoosier-crimson text-white border-hoosier-crimson shadow-sm font-bold"
+            : count > 0
+              ? "bg-amber-50/70 hover:bg-amber-100 text-slate-900 border-amber-300/80 font-semibold"
+              : "bg-white hover:bg-stone-50 text-stone-400 border-stone-200"
+        } ${isToday && !isSelected ? "ring-2 ring-hoosier-crimson ring-inset" : ""}`;
+
+        cell.innerHTML = `
+          <span class="text-xs leading-none">${d}</span>
+          ${count > 0 ? `<span class="mt-0.5 text-[9px] font-bold px-1.5 rounded-full leading-tight ${
+            isSelected ? "bg-amber-400 text-slate-900" : "bg-amber-400/90 text-slate-900"
+          }">${count}</span>` : ""}
+        `;
+
+        cell.addEventListener("click", () => {
+          selectedDate = dateStr;
+          document.getElementById("nativeDatePicker").value = dateStr;
+          updateUI();
+        });
+        grid.appendChild(cell);
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // E. FILTERING LOGIC
+    // -----------------------------------------------------------------------
+    function getFilteredGames() {
+      return GAMES.filter(g => {
+        const home = SCHOOLS[g.home];
+        const away = SCHOOLS[g.away];
+        if (!home || !away) return false;
+        if (g.date !== selectedDate) return false;
+
+        if (rankedOnly && !home.isRanked && !away.isRanked) return false;
+        if (selectedConference !== "All" && home.conf !== selectedConference && away.conf !== selectedConference) return false;
+        if (selectedSchool !== "All" && home.id !== selectedSchool && away.id !== selectedSchool) return false;
+
+        const q = searchQuery.trim().toLowerCase();
+        if (q) {
+          const hay = `${home.name} ${away.name} ${home.city} ${away.city} ${home.gym} ${home.conf} ${away.conf} ${g.tag}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // F. RENDER UI: COUNTS, LIST & LEAFLET MAP PINS
+    // -----------------------------------------------------------------------
+    function updateUI() {
+      renderMonthTabs();
+      renderCalendarGrid();
+      document.getElementById("selectedDateLabel").textContent = formatDateLong(selectedDate);
+
+      const games = getFilteredGames();
+      document.getElementById("selectedDateCountBadge").textContent = `${games.length} ${games.length === 1 ? "Game" : "Games"}`;
+
+      // Night Breakdown stats bar
+      const sb = { "4A": 0, "3A": 0, "2A": 0, "1A": 0, tourney: 0 };
+      games.forEach(g => {
+        sb[SCHOOLS[g.home].cls]++;
+        if (g.venue) sb.tourney++;
+      });
+      document.getElementById("statsSummary").innerHTML = `
+        <span class="text-red-300">4A: ${sb["4A"]}</span>
+        <span class="text-blue-300">3A: ${sb["3A"]}</span>
+        <span class="text-emerald-300">2A: ${sb["2A"]}</span>
+        <span class="text-amber-300">1A: ${sb["1A"]}</span>
+        <span class="text-violet-300">Tourney/Neutral: ${sb.tourney}</span>
+      `;
+
+      // Active filter text
+      const parts = [];
+      if (selectedConference !== "All") parts.push(selectedConference);
+      if (selectedSchool !== "All") parts.push(SCHOOLS[selectedSchool].name);
+      if (rankedOnly) parts.push("Ranked Only");
+      document.getElementById("activeFilterSummary").textContent = parts.length ? `Filtered: ${parts.join(" • ")}` : "Showing all games for night";
+
+      // Render Side Panel Cards & Map Pins
+      const listEl = document.getElementById("gamesList");
+      listEl.innerHTML = "";
+      markersLayer.clearLayers();
+
+      if (games.length === 0) {
+        listEl.innerHTML = `
+          <div class="col-span-full text-center py-10 px-4 text-stone-500">
+            <p class="font-bold text-sm text-stone-700">No games found for ${formatDateShort(selectedDate)}.</p>
+            <p class="text-xs mt-1">Pick a highlighted date on the calendar (like <strong>Dec 17</strong> or <strong>Dec 18</strong>) or reset filters.</p>
+          </div>
+        `;
+        return;
+      }
+
+      games.forEach(g => {
+        const home = SCHOOLS[g.home];
+        const away = SCHOOLS[g.away];
+        const venueObj = g.venue ? VENUES[g.venue] : null;
+        const isTourney = Boolean(venueObj);
+
+        const pinLat = venueObj ? venueObj.lat : home.lat;
+        const pinLng = venueObj ? venueObj.lng : home.lng;
+        const gymName = venueObj ? venueObj.name : home.gym;
+        const gymAddr = venueObj ? venueObj.address : home.address;
+        const gymCity = venueObj ? venueObj.city : home.city;
+
+        const pinColor = isTourney ? "#6D28D9" : "#990000";
+        const isRankedMatchup = home.isRanked || away.isRanked;
+        const matchupLabel = g.tag || (home.conf === away.conf ? home.conf : "Non-Conference");
+
+        const icon = L.divIcon({
+          className: "",
+          html: isTourney
+            ? `<div class="gym-marker tourney-pin ${isRankedMatchup ? "ranked-pin" : ""}" style="width:32px;height:32px;">
+                 <span class="pin-inner">🏆</span>
+                 ${isRankedMatchup ? `<span class="rank-star" title="Ranked Matchup">★</span>` : ""}
+               </div>`
+            : `<div class="gym-marker ${isRankedMatchup ? "ranked-pin" : ""}" style="width:30px;height:30px;background:${pinColor};font-size:13px;">
+                 🏀
+                 ${isRankedMatchup ? `<span class="rank-star" title="Ranked Matchup">★</span>` : ""}
+               </div>`,
+          iconSize: [32, 32],
+          iconAnchor: [16, 16],
+          popupAnchor: [0, -18]
+        });
+
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(gymName + ", " + gymAddr)}`;
+
+        const popupHtml = `
+          <div class="font-sans">
+            <div style="background:${pinColor};" class="text-white px-3.5 py-2.5 flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider opacity-95">${isTourney ? "🏆 TOURNAMENT / NEUTRAL • " : ""}${matchupLabel}</span>
+            </div>
+            <div class="p-3.5 space-y-2.5 bg-white">
+              <div class="space-y-1">
+                <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
+                  <span>${away.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${away.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>`}${away.name}</span>
+                  <span class="text-xs font-normal text-stone-500">(${away.record})</span>
+                </div>
+                <div class="text-[11px] font-semibold text-stone-400">${isTourney ? "vs" : "@"}</div>
+                <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
+                  <span>${home.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${home.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>`}${home.name}</span>
+                  <span class="text-xs font-normal text-stone-500">(${home.record})</span>
+                </div>
+              </div>
+              <div class="text-xs text-stone-600 bg-stone-50 border border-stone-200 rounded-lg p-2.5 space-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-semibold text-slate-800">Tip-Off:</span>
+                  <span class="font-bold text-hoosier-crimson">${g.result || g.time}</span>
+                </div>
+                <div>
+                  <div class="font-semibold ${isTourney ? "text-violet-800" : "text-slate-800"}">
+                    ${isTourney ? "Venue: " : "Home Gym: "}${gymName}
+                  </div>
+                  <div class="text-[11px] text-stone-500">${gymAddr}</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center text-[11px] font-semibold bg-stone-100 hover:bg-stone-200 text-slate-800 py-1.5 rounded-lg border border-stone-300 transition">
+                  Directions
+                </a>
+                <button onclick="openTeamModal('${home.id}')"
+                        class="flex-1 text-center text-[11px] font-semibold bg-hoosier-crimson hover:bg-hoosier-dark text-white py-1.5 rounded-lg transition cursor-pointer">
+                  View Team Schedule
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+
+        const marker = L.marker([pinLat, pinLng], { icon }).bindPopup(popupHtml);
+        marker.addTo(markersLayer);
+
+        // Game Card (Responsive Grid)
+        const card = document.createElement("div");
+        card.className = `bg-white rounded-xl border ${isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition cursor-pointer flex flex-col justify-between`;
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-stone-100 text-stone-700 border-stone-200">${matchupLabel}</span>
+                ${isTourney ? `<span class="text-[10px] font-bold bg-violet-100 text-violet-800 border border-violet-300 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
+                ${isRankedMatchup ? `<span class="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full">★ Ranked</span>` : ""}
+              </div>
+              <span class="text-xs font-bold text-hoosier-crimson shrink-0">${g.result ? "FINAL" : g.time}</span>
+            </div>
+            <div class="space-y-1">
+              <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
+                <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
+                  ${away.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${away.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>`}${away.name}
+                </button>
+                <span class="text-xs font-normal text-stone-500 shrink-0">${away.record}</span>
+              </div>
+              <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
+                <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
+                  <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${home.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${home.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>`}${home.name}
+                </button>
+                <span class="text-xs font-normal text-stone-500 shrink-0">${home.record}</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-2.5 pt-2 border-t border-stone-100 flex items-center justify-between gap-2 text-[11px] text-stone-500">
+            <span class="truncate font-medium ${isTourney ? "text-violet-800" : ""}">${gymName} • ${gymCity}</span>
+            <button type="button" data-team="${home.id}" class="team-link text-hoosier-crimson font-bold hover:underline shrink-0 cursor-pointer">
+              Schedule →
+            </button>
+          </div>
+        `;
+
+        card.addEventListener("click", (e) => {
+          const teamBtn = e.target.closest(".team-link");
+          if (teamBtn) {
+            e.stopPropagation();
+            openTeamModal(teamBtn.dataset.team);
+            return;
+          }
+          document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "center" });
+          map.setView([pinLat, pinLng], 11, { animate: true });
+          marker.openPopup();
+        });
+
+        listEl.appendChild(card);
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // G. TEAM SCHEDULE MODAL
+    // -----------------------------------------------------------------------
+    window.openTeamModal = function(teamId) {
+      const s = SCHOOLS[teamId];
+      const modal = document.getElementById("teamModal");
+      if (!s || !modal) return;
+
+      document.getElementById("modalTeamName").textContent = s.name;
+      document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
+      const rankEl = document.getElementById("modalTeamRank");
+      if (s.rank) {
+        rankEl.textContent = `★ ${s.rank}`;
+        rankEl.classList.remove("hidden");
+      } else {
+        rankEl.classList.add("hidden");
+      }
+      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${s.record} • ${s.city}, IN`;
+      document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
+      document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
+      document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#990000";
+
+      const teamGames = GAMES.filter(g => g.home === teamId || g.away === teamId).sort((a, b) => a.date.localeCompare(b.date));
+      const tbody = document.getElementById("modalScheduleBody");
+      tbody.innerHTML = "";
+
+      teamGames.forEach(g => {
+        const isHome = g.home === teamId;
+        const opp = SCHOOLS[isHome ? g.away : g.home];
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-stone-50";
+        tr.innerHTML = `
+          <td class="px-3 py-2.5 font-medium text-stone-700 whitespace-nowrap">${formatDateShort(g.date)}</td>
+          <td class="px-3 py-2.5 font-semibold text-slate-900">
+            ${opp.rank ? `<span class="text-[10px] font-bold bg-amber-200 text-slate-900 px-1 rounded mr-1">${opp.rank}</span>` : ""}${opp.name}
+          </td>
+          <td class="px-3 py-2.5 text-stone-500">${isHome ? "Home" : "Away"}</td>
+          <td class="px-3 py-2.5 text-right font-semibold ${g.result ? "text-emerald-700" : "text-slate-700"}">${g.result || g.time}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      modal.classList.remove("hidden");
+    };
+
+    // -----------------------------------------------------------------------
+    // H. EVENT BINDINGS
+    // -----------------------------------------------------------------------
+    function bindEvents() {
+      // Calendar Toggle
+      document.getElementById("toggleCalendarBtn").addEventListener("click", () => {
+        calendarOpen = !calendarOpen;
+        document.getElementById("calendarPanel").classList.toggle("hidden", !calendarOpen);
+        document.getElementById("toggleCalendarText").textContent = calendarOpen ? "Hide Month Calendar" : "Show Month Calendar";
+      });
+
+      // Date Prev / Today / Next
+      document.getElementById("prevDateBtn").addEventListener("click", () => {
+        const idx = UNIQUE_GAME_DATES.indexOf(selectedDate);
+        if (idx > 0) selectedDate = UNIQUE_GAME_DATES[idx - 1];
+        else selectedDate = UNIQUE_GAME_DATES[0];
+        activeMonthKey = selectedDate.slice(0, 7);
+        document.getElementById("nativeDatePicker").value = selectedDate;
+        updateUI();
+      });
+
+      document.getElementById("nextDateBtn").addEventListener("click", () => {
+        const idx = UNIQUE_GAME_DATES.indexOf(selectedDate);
+        if (idx !== -1 && idx < UNIQUE_GAME_DATES.length - 1) selectedDate = UNIQUE_GAME_DATES[idx + 1];
+        else {
+          const next = UNIQUE_GAME_DATES.find(d => d > selectedDate);
+          if (next) selectedDate = next;
+        }
+        activeMonthKey = selectedDate.slice(0, 7);
+        document.getElementById("nativeDatePicker").value = selectedDate;
+        updateUI();
+      });
+
+      document.getElementById("todayDateBtn").addEventListener("click", () => {
+        selectedDate = "2026-12-17";
+        activeMonthKey = "2026-12";
+        document.getElementById("nativeDatePicker").value = selectedDate;
+        updateUI();
+      });
+
+      document.getElementById("nativeDatePicker").addEventListener("change", (e) => {
+        if (e.target.value) {
+          selectedDate = e.target.value;
+          activeMonthKey = selectedDate.slice(0, 7);
+          updateUI();
+        }
+      });
+
+      // Ranked Only toggle
+      const rankedBtn = document.getElementById("rankedOnlyToggle");
+      rankedBtn.addEventListener("click", () => {
+        rankedOnly = !rankedOnly;
+        rankedBtn.setAttribute("aria-pressed", String(rankedOnly));
+        const pill = document.getElementById("rankedTogglePill");
+        const knob = document.getElementById("rankedToggleKnob");
+        if (rankedOnly) {
+          rankedBtn.className = "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-sm cursor-pointer bg-amber-400 text-slate-900 border-amber-500";
+          pill.className = "w-7 h-4 rounded-full bg-slate-900 relative inline-flex items-center transition";
+          knob.className = "w-3 h-3 rounded-full bg-amber-300 shadow transform translate-x-3.5 transition";
+        } else {
+          rankedBtn.className = "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-xs cursor-pointer bg-white text-amber-900 border-amber-300 hover:bg-amber-50";
+          pill.className = "w-7 h-4 rounded-full bg-stone-300 relative inline-flex items-center transition";
+          knob.className = "w-3 h-3 rounded-full bg-white shadow transform translate-x-0.5 transition";
+        }
+        updateUI();
+      });
+
+      // Dropdowns & Search
+      document.getElementById("conferenceSelect").addEventListener("change", (e) => {
+        selectedConference = e.target.value;
+        updateUI();
+      });
+      document.getElementById("schoolSelect").addEventListener("change", (e) => {
+        selectedSchool = e.target.value;
+        updateUI();
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("clearSearchBtn");
+      searchInput.addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        clearBtn.classList.toggle("hidden", !searchQuery);
+        updateUI();
+      });
+      clearBtn.addEventListener("click", () => {
+        searchQuery = "";
+        searchInput.value = "";
+        clearBtn.classList.add("hidden");
+        updateUI();
+      });
+
+      document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+        selectedConference = "All";
+        selectedSchool = "All";
+        searchQuery = "";
+        searchInput.value = "";
+        clearBtn.classList.add("hidden");
+        document.getElementById("conferenceSelect").value = "All";
+        document.getElementById("schoolSelect").value = "All";
+        if (rankedOnly) rankedBtn.click();
+        else updateUI();
+      });
+
+      // Modals
+      const teamModal = document.getElementById("teamModal");
+      const closeTeamModalBtn = document.getElementById("closeTeamModalBtn");
+      if (teamModal && closeTeamModalBtn) {
+        closeTeamModalBtn.addEventListener("click", () => teamModal.classList.add("hidden"));
+        teamModal.addEventListener("click", (e) => { if (e.target === teamModal) teamModal.classList.add("hidden"); });
+      }
+
+      const dataModal = document.getElementById("dataModal");
+      const openData = () => dataModal.classList.remove("hidden");
+      document.getElementById("openDataModalBtn").addEventListener("click", openData);
+      document.getElementById("footerDataBtn").addEventListener("click", openData);
+      document.getElementById("closeDataModalBtn").addEventListener("click", () => dataModal.classList.add("hidden"));
+      dataModal.addEventListener("click", (e) => { if (e.target === dataModal) dataModal.classList.add("hidden"); });
+    }
+
+    // Boot
+    window.addEventListener("DOMContentLoaded", () => {
+      populateDropdowns();
+      initMap();
+      bindEvents();
+      updateUI();
+      loadLiveGames();
+    });
+  </script>
+</body>
+</html>
