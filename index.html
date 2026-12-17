@@ -181,11 +181,22 @@
         </a>
         <button id="openDataModalBtn" type="button"
                 class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold px-3 py-1.5 rounded-lg shadow-sm transition cursor-pointer">
-          About Data &amp; Live Sync
+          About
         </button>
       </div>
     </div>
   </header>
+
+  <!-- FRONT-PAGE AI & SCHEDULE DISCLAIMER BANNER -->
+  <div id="disclaimerBanner" class="bg-amber-100 border-b-2 border-amber-400 text-amber-950">
+    <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-2.5 flex items-start sm:items-center gap-2.5 text-xs sm:text-sm">
+      <span class="text-base leading-none shrink-0 mt-0.5 sm:mt-0">⚠️</span>
+      <p class="leading-snug">
+        <strong class="font-bold">Heads Up — AI-Built Map &amp; Schedule Disclaimer:</strong>
+        This site was created with the help of AI, and schedules are pulled from <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="underline font-semibold hover:text-hoosier-crimson">John Harrell's site</a> (thank you, John!). Because of AI and automated updates, <strong>game times, matchups, locations, or rankings may occasionally be wrong</strong>. Always double-check with official school schedules before you travel!
+      </p>
+    </div>
+  </div>
 
   <!-- ===================================================================== -->
   <!-- 2. CALENDAR TOOLBAR & RANKED FILTER                                   -->
@@ -346,116 +357,68 @@
       </div>
       <div class="flex items-center gap-3">
         <span>Map tiles © Esri &amp; OpenStreetMap contributors</span>
-        <button id="footerDataBtn" class="text-hoosier-crimson font-semibold hover:underline cursor-pointer">Scraper &amp; JSON Guide</button>
+        <button id="footerDataBtn" class="text-hoosier-crimson font-semibold hover:underline cursor-pointer">About</button>
       </div>
     </div>
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- 4. TEAM SCHEDULE MODAL                                                -->
-  <!-- ===================================================================== -->
-  <div id="teamModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
-    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-2xl w-full max-h-[88vh] flex flex-col overflow-hidden">
-      <div id="teamModalHeader" class="bg-hoosier-crimson text-white px-5 py-4 flex items-start justify-between gap-4">
-        <div>
-          <div class="flex flex-wrap items-center gap-2">
-            <h2 id="modalTeamName" class="font-display text-2xl font-bold tracking-wide">School Name</h2>
-            <span id="modalTeamClass" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-white/20 uppercase">4A</span>
-            <span id="modalTeamRank" class="hidden text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-slate-900">★ #1</span>
-          </div>
-          <p id="modalTeamMeta" class="text-xs text-red-100 mt-1">Conference • Record • City</p>
-        </div>
-        <button id="closeTeamModalBtn" class="text-white/80 hover:text-white p-1 rounded-lg hover:bg-white/10 transition cursor-pointer">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
-        </button>
-      </div>
-
-      <div class="bg-hoosier-parchment px-5 py-2.5 border-b border-stone-200 flex flex-wrap items-center justify-between gap-2 text-xs">
-        <div>
-          <span class="font-bold text-stone-700">Home Gym:</span>
-          <span id="modalGymInfo" class="text-stone-600 ml-1"></span>
-        </div>
-        <a id="modalDirectionsLink" href="#" target="_blank" rel="noopener noreferrer"
-           class="inline-flex items-center gap-1 font-semibold text-hoosier-crimson hover:underline">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          Google Maps Directions
-        </a>
-      </div>
-
-      <div class="p-5 overflow-y-auto custom-scroll flex-1">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-3">2026-27 Season Schedule &amp; Results</h3>
-        <div class="border border-stone-200 rounded-xl overflow-hidden">
-          <table class="w-full text-sm text-left">
-            <thead class="bg-stone-100 text-[11px] uppercase text-stone-600 font-bold">
-              <tr>
-                <th class="px-3 py-2">Date</th>
-                <th class="px-3 py-2">Opponent</th>
-                <th class="px-3 py-2">Site</th>
-                <th class="px-3 py-2 text-right">Time / Result</th>
-              </tr>
-            </thead>
-            <tbody id="modalScheduleBody" class="divide-y divide-stone-200 text-xs sm:text-sm"></tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- 5. ABOUT DATA & LIVE SYNC MODAL                                       -->
+  <!-- 5. ABOUT MODAL                                                        -->
   <!-- ===================================================================== -->
   <div id="dataModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs">
-    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-2xl w-full max-h-[88vh] flex flex-col overflow-hidden">
+    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-lg w-full max-h-[88vh] flex flex-col overflow-hidden">
       <div class="bg-slate-800 text-white px-5 py-4 flex items-center justify-between">
         <div>
-          <h2 class="font-display text-xl font-bold tracking-wide">About Data &amp; Live Sync Guide</h2>
-          <p class="text-xs text-slate-300 mt-0.5">How to pull live schedules from John Harrell's database</p>
+          <h2 class="font-display text-xl font-bold tracking-wide">About Indiana High School Hoops Map</h2>
+          <p class="text-xs text-slate-300 mt-0.5">2026-27 Indiana Boys Basketball Venue &amp; Schedule Explorer</p>
         </div>
         <button id="closeDataModalBtn" class="text-slate-300 hover:text-white p-1 rounded-lg hover:bg-white/10 transition cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
-      <div class="p-5 overflow-y-auto custom-scroll space-y-4 text-sm text-stone-700">
+      <div class="p-5 overflow-y-auto custom-scroll space-y-3 text-sm text-stone-700 leading-relaxed">
         <p>
-          <strong>Indiana High School Hoops Map</strong> automatically looks for <code class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-mono">games_2026_27.json</code> in the same folder. When hosted on GitHub Pages with your 30-minute GitHub Action (<code class="bg-stone-100 px-1.5 py-0.5 rounded text-xs font-mono">sync_games.yml</code>), it stays synced automatically.
+          <strong>Indiana High School Hoops Map</strong> makes it easy to explore nightly high school boys basketball matchups, gyms, and neutral-site tournaments across the state.
         </p>
-
-        <div>
-          <div class="flex items-center justify-between mb-1.5">
-            <span class="text-xs font-bold uppercase tracking-wider text-stone-500">Python Scraper Snippet (BeautifulSoup)</span>
-            <button id="copyScraperBtn" class="text-xs font-semibold bg-stone-100 hover:bg-stone-200 text-slate-800 px-2.5 py-1 rounded-lg border border-stone-300 transition cursor-pointer">
-              Copy Snippet
-            </button>
-          </div>
-          <pre id="scraperCode" class="bg-slate-900 text-slate-100 p-3.5 rounded-xl text-xs font-mono overflow-x-auto leading-relaxed"><code>import json, requests
-from bs4 import BeautifulSoup
-
-# 1. Fetch John Harrell's Boys Basketball Hub or Team Schedules
-URL = "https://indianahsbasketball.homestead.com/boys.html"
-resp = requests.get(URL, timeout=15)
-soup = BeautifulSoup(resp.text, "html.parser")
-
-# 2. Extract rows (adjust selectors to match current HTML tables)
-games = []
-for row in soup.select("table tr"):
-    cols = [td.get_text(strip=True) for td in row.find_all("td")]
-    if len(cols) >= 3:
-        games.append({
-            "date": "2026-12-17",
-            "away": cols[0],
-            "home": cols[1],
-            "time": cols[2]
-        })
-
-# 3. Export JSON matching Hoosier Hoops Map schema
-with open("games_2026_27.json", "w") as f:
-    json.dump(games, f, indent=2)
-print(f"Exported {len(games)} games.")</code></pre>
-        </div>
-
+        <p>
+          Schedule and ranking data is pulled from <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="text-hoosier-crimson font-semibold hover:underline">John Harrell's Indiana High School Basketball</a> site. A huge thank you to John Harrell for maintaining such an incredible resource for Indiana basketball fans!
+        </p>
         <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900">
-          <strong>Tip:</strong> Your GitHub Action runs every 30 minutes and commits the latest <code class="font-mono">games_2026_27.json</code> right next to this page.
+          <strong>Note:</strong> This site was created with the help of AI, so there may occasionally be mistakes in game times, locations, or matchups. Please double-check with official school schedules before hitting the road.
         </div>
+        <div class="bg-stone-50 border border-stone-200 rounded-xl p-3 text-xs text-stone-600">
+          <strong>Tip:</strong> Click any game card to zoom to the gym on the map, or click a school name to view its full season schedule and Google Maps directions.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STARTUP DISCLAIMER POPUP MODAL (Users must X out to close) -->
+  <div id="disclaimerModal" class="fixed inset-0 z-[55] flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border-2 border-amber-400 max-w-md w-full overflow-hidden">
+      <div class="bg-amber-400 text-amber-950 px-5 py-3.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="text-lg leading-none">⚠️</span>
+          <h2 class="font-display text-lg font-bold tracking-wide">Heads Up — AI &amp; Schedule Disclaimer</h2>
+        </div>
+        <button id="closeDisclaimerModalBtn" type="button" aria-label="Close disclaimer"
+                class="text-amber-950 hover:bg-amber-500/30 p-1 rounded-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4 text-sm text-stone-700 leading-relaxed">
+        <p>
+          This site was created with the help of AI, and schedules are pulled from
+          <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-hoosier-crimson hover:text-hoosier-dark">John Harrell's site</a>
+          (thank you, John!).
+        </p>
+        <p class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-amber-950 text-xs sm:text-sm">
+          Because of AI and automated updates, <strong>game times, matchups, locations, or rankings may occasionally be wrong</strong>. Always double-check with official school schedules before you travel!
+        </p>
+        <button id="dismissDisclaimerBtn" type="button"
+                class="w-full bg-hoosier-crimson hover:bg-hoosier-dark text-white font-bold py-2.5 px-4 rounded-xl shadow-sm transition cursor-pointer">
+          Got It — Enter Map
+        </button>
       </div>
     </div>
   </div>
@@ -1031,7 +994,8 @@ print(f"Exported {len(games)} games.")</code></pre>
     // -----------------------------------------------------------------------
     window.openTeamModal = function(teamId) {
       const s = SCHOOLS[teamId];
-      if (!s) return;
+      const modal = document.getElementById("teamModal");
+      if (!s || !modal) return;
 
       document.getElementById("modalTeamName").textContent = s.name;
       document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
@@ -1067,7 +1031,7 @@ print(f"Exported {len(games)} games.")</code></pre>
         tbody.appendChild(tr);
       });
 
-      document.getElementById("teamModal").classList.remove("hidden");
+      modal.classList.remove("hidden");
     };
 
     // -----------------------------------------------------------------------
@@ -1175,8 +1139,11 @@ print(f"Exported {len(games)} games.")</code></pre>
 
       // Modals
       const teamModal = document.getElementById("teamModal");
-      document.getElementById("closeTeamModalBtn").addEventListener("click", () => teamModal.classList.add("hidden"));
-      teamModal.addEventListener("click", (e) => { if (e.target === teamModal) teamModal.classList.add("hidden"); });
+      const closeTeamModalBtn = document.getElementById("closeTeamModalBtn");
+      if (teamModal && closeTeamModalBtn) {
+        closeTeamModalBtn.addEventListener("click", () => teamModal.classList.add("hidden"));
+        teamModal.addEventListener("click", (e) => { if (e.target === teamModal) teamModal.classList.add("hidden"); });
+      }
 
       const dataModal = document.getElementById("dataModal");
       const openData = () => dataModal.classList.remove("hidden");
@@ -1185,15 +1152,11 @@ print(f"Exported {len(games)} games.")</code></pre>
       document.getElementById("closeDataModalBtn").addEventListener("click", () => dataModal.classList.add("hidden"));
       dataModal.addEventListener("click", (e) => { if (e.target === dataModal) dataModal.classList.add("hidden"); });
 
-      document.getElementById("copyScraperBtn").addEventListener("click", () => {
-        const ta = document.createElement("textarea");
-        ta.value = document.getElementById("scraperCode").innerText;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        document.body.removeChild(ta);
-        showToast("Python scraper snippet copied!");
-      });
+      // Startup Disclaimer Popup (must click X or button to close)
+      const disclaimerModal = document.getElementById("disclaimerModal");
+      const closeDisclaimer = () => disclaimerModal.classList.add("hidden");
+      document.getElementById("closeDisclaimerModalBtn").addEventListener("click", closeDisclaimer);
+      document.getElementById("dismissDisclaimerBtn").addEventListener("click", closeDisclaimer);
     }
 
     // Boot
