@@ -1,5 +1,5 @@
 name: Sync Indiana Basketball Games
-on: schedule: # Runs automatically every 30 minutes - cron: '*/30 * * * *' workflow_dispatch: # Also lets you click "Run workflow" manually anytime
+on: schedule: - cron: '*/30 * * * *' workflow_dispatch:
 permissions: contents: write
 jobs: scrape: runs-on: ubuntu-latest steps: - name: Checkout repository uses: actions/checkout@v4
   - name: Set up Python
