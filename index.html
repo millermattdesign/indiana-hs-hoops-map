@@ -860,7 +860,7 @@
     function formatSagarin(overall, classRank, schoolClass) {
       const ovLabel = overall ? `#${overall}` : "—";
       const clsLabel = classRank ? `#${classRank}` : "—";
-      return `<div class="text-[10px] font-medium text-stone-500 mt-0.5"><span class="font-semibold text-stone-700">Sagarin:</span> ${ovLabel} Overall • ${clsLabel} ${schoolClass || "Class"}</div>`;
+      return `<span class="inline-flex items-center text-[10px] font-semibold bg-stone-100 text-stone-600 border border-stone-200 px-1.5 py-0.5 rounded ml-1.5 align-middle whitespace-nowrap" title="Sagarin Rating">Sag: ${ovLabel} Ov • ${clsLabel} ${schoolClass || ""}</span>`;
     }
 
     function updateUI() {
@@ -1012,20 +1012,18 @@
             </div>
             <div class="space-y-1">
               <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
-                <div>
+                <div class="flex items-center flex-wrap gap-y-0.5 min-w-0">
                   <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
                     <span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>${away.name}
-                  </button>
-                  ${awaySagarinHtml}
+                  </button>${awaySagarinHtml}
                 </div>
                 <span class="text-xs font-normal text-stone-500 shrink-0">${away.record}</span>
               </div>
               <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
-                <div>
+                <div class="flex items-center flex-wrap gap-y-0.5 min-w-0">
                   <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
                     <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span><span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>${home.name}
-                  </button>
-                  ${homeSagarinHtml}
+                  </button>${homeSagarinHtml}
                 </div>
                 <span class="text-xs font-normal text-stone-500 shrink-0">${home.record}</span>
               </div>
