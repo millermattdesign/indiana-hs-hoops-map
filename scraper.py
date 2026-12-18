@@ -1,27 +1,20 @@
 import json
 import re
 from datetime import datetime
-from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
-# John Harrell's Boys Basketball Hub & Scoreboard
-HUB_URL = "https://indianahsbasketball.homestead.com/boys.html"
 CANDIDATE_URLS = [
-    "https://scoreboard.homestead.com/boys/scores.htm",
-    "https://scoreboard.homestead.com/boys/schedule.htm",
-    "https://scoreboard.homestead.com/boys/teams.htm",
-    HUB_URL,
+    "https://scoreboard.homestead.com/boys/daysked.htm",
+    "https://scoreboard.homestead.com/files/boysscores1.htm",
 ]
 OUTPUT_FILE = "games_2026_27.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; IndianaHSHoopsMap/1.0)"}
 
-# Words that indicate a layout cell / header rather than a real team name
 BAD_WORDS = ("score", "schedule", "teams", "ranking", "home", "visitor", "away", "date")
 
 
 def is_valid_team_name(text: str) -> bool:
-    """Reject empty cells, giant layout-table dumps, and header labels."""
     if not text:
         return False
     if len(text) < 2 or len(text) > 45:
@@ -34,16 +27,14 @@ def is_valid_team_name(text: str) -> bool:
 
 
 def normalize_date(raw_date: str) -> str:
-    """Convert dates like '12/18' or 'Dec 18' to 'YYYY-MM-DD' when possible."""
     raw = raw_date.strip()
     if re.match(r"^\d{4}-\d{2}-\d{2}$", raw):
         return raw
 
-    for fmt in ("%m/%d/%Y", "%m/%d/%y", "%m/%d", "%b %d, %Y", "%b %d"):
+    for fmt in ("%m/%d/%Y", "%m/%d/%y", "%m/%d", "%b %d, %Y", "%b %d", "%B %d"):
         try:
             dt = datetime.strptime(raw, fmt)
             if dt.year == 1900:
-                # 2026-27 season: Nov/Dec = 2026, Jan-Mar = 2027
                 year = 2026 if dt.month >= 10 else 2027
                 dt = dt.replace(year=year)
             return dt.strftime("%Y-%m-%d")
@@ -54,10 +45,10 @@ def normalize_date(raw_date: str) -> str:
 
 
 def parse_schedule_rows(soup: BeautifulSoup) -> list:
-    """Extract clean game rows without flattening nested layout tables."""
     games = []
     seen = set()
 
+    # 1. Try standard table rows
     for table in soup.find_all("table"):
         for row in table.find_all("tr", recursive=False):
             cols = [
@@ -67,11 +58,9 @@ def parse_schedule_rows(soup: BeautifulSoup) -> list:
             if len(cols) < 3:
                 continue
 
-            # Common 3-column format: [Away, Home, Time/Result]
             away, home, info = cols[0], cols[1], cols[2]
             date_str = datetime.utcnow().strftime("%Y-%m-%d")
 
-            # Common 4+ column format: [Date, Away, Home, Time/Result]
             if len(cols) >= 4 and re.search(r"\d", cols[0]):
                 date_str = normalize_date(cols[0])
                 away, home, info = cols[1], cols[2], cols[3]
@@ -86,12 +75,13 @@ def parse_schedule_rows(soup: BeautifulSoup) -> list:
                 continue
             seen.add(key)
 
+            has_score = bool(re.search(r"\b\d+-\d+\b", info))
             games.append({
                 "date": date_str,
                 "away": away,
                 "home": home,
-                "time": info if not re.search(r"\b\d+-\d+\b", info) else "FINAL",
-                "result": info if re.search(r"\b\d+-\d+\b", info) else None,
+                "time": "FINAL" if has_score else info,
+                "result": info if has_score else None,
                 "tag": "Live Sync",
                 "scraped_at": datetime.utcnow().isoformat() + "Z",
             })
@@ -101,7 +91,7 @@ def parse_schedule_rows(soup: BeautifulSoup) -> list:
 
 def fetch_games():
     games = []
-    source_used = HUB_URL
+    source_used = CANDIDATE_URLS[0]
 
     for target_url in CANDIDATE_URLS:
         try:
@@ -122,17 +112,11 @@ def fetch_games():
                 source_used = target_url
                 break
 
-            # Print sample links so we can pinpoint the exact schedule page if needed
-            links = []
-            for a in soup.find_all("a", href=True):
-                text = a.get_text(" ", strip=True)
-                href = urljoin(target_url, a["href"])
-                if any(k in (text + href).lower() for k in ("sched", "score", "daily", "game")):
-                    links.append(f"{text} -> {href}")
-            if links:
-                print("  Sample links found on page:")
-                for item in links[:12]:
-                    print("   ", item)
+            # Print a short sample of the page's text so we can see its exact layout
+            lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
+            print(f"  Sample lines from {target_url}:")
+            for line in lines[:25]:
+                print("   ", line)
         except Exception as exc:
             print(f"Error fetching {target_url}: {exc}")
 
