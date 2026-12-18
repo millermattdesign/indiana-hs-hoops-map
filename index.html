@@ -667,29 +667,87 @@
     // -----------------------------------------------------------------------
     // B2. LIVE JSON LOADER (READS games_2026_27.json IF AVAILABLE)
     // -----------------------------------------------------------------------
-    function matchSchoolId(nameOrId) {
+    function normalizeKey(str) {
+      return String(str || "")
+        .trim()
+        .toLowerCase()
+        .replace(/\b(high school|hs)\b/g, "")
+        .replace(/[^a-z0-9]+/g, "");
+    }
+
+    function matchOrCreateSchool(nameOrId, extra = {}) {
       if (!nameOrId) return null;
-      const lower = String(nameOrId).trim().toLowerCase();
-      if (SCHOOLS[lower]) return lower;
+      const rawName = String(nameOrId).trim();
+      const norm = normalizeKey(rawName);
+      if (!norm) return null;
+
+      if (SCHOOLS[norm]) return norm;
       for (const s of Object.values(SCHOOLS)) {
-        if (s.name.toLowerCase() === lower) return s.id;
+        if (normalizeKey(s.name) === norm || normalizeKey(s.id) === norm) return s.id;
       }
-      return null;
+
+      // Auto-register schools from the live JSON so no games are silently dropped
+      const id = norm;
+      SCHOOLS[id] = {
+        id,
+        name: rawName,
+        cls: extra.cls || "4A",
+        rank: null,
+        isRanked: false,
+        record: extra.record || "—",
+        conf: extra.conf || "Indiana",
+        city: extra.city || "Indiana",
+        lat: Number(extra.lat) || 39.82 + (Math.random() - 0.5) * 2.2,
+        lng: Number(extra.lng) || -86.12 + (Math.random() - 0.5) * 2.2,
+        gym: extra.gym || `${rawName} Gymnasium`,
+        address: extra.address || `${rawName}, IN`,
+        sagarin_overall: extra.sagarin_overall || null,
+        sagarin_class: extra.sagarin_class || null
+      };
+      return id;
     }
 
     async function loadLiveGames() {
       const badge = document.getElementById("liveSyncBadge");
       try {
         const res = await fetch("games_2026_27.json", { cache: "no-store" });
-        if (!res.ok) return;
+        if (!res.ok) {
+          if (badge) {
+            badge.textContent = `● Sample Data (JSON HTTP ${res.status})`;
+          }
+          return;
+        }
         const data = await res.json();
         const rows = Array.isArray(data) ? data : (data.games || []);
-        if (!rows.length) return;
+        if (!rows.length) {
+          if (badge) {
+            badge.textContent = "● Sample Data (JSON empty)";
+          }
+          return;
+        }
 
         const mapped = [];
         rows.forEach(r => {
-          const homeId = matchSchoolId(r.home);
-          const awayId = matchSchoolId(r.away);
+          const homeId = matchOrCreateSchool(r.home, {
+            cls: r.home_class || r.cls,
+            conf: r.home_conf,
+            city: r.home_city || r.city,
+            lat: r.home_lat || r.lat,
+            lng: r.home_lng || r.lng,
+            gym: r.home_gym || r.gym,
+            address: r.home_address || r.address,
+            record: r.home_record,
+            sagarin_overall: r.home_sagarin_overall,
+            sagarin_class: r.home_sagarin_class
+          });
+          const awayId = matchOrCreateSchool(r.away, {
+            cls: r.away_class || r.cls,
+            conf: r.away_conf,
+            city: r.away_city,
+            record: r.away_record,
+            sagarin_overall: r.away_sagarin_overall,
+            sagarin_class: r.away_sagarin_class
+          });
           if (homeId && awayId) {
             mapped.push({
               date: r.date || selectedDate,
@@ -715,10 +773,16 @@
             badge.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold text-[10px] border border-emerald-300";
             badge.textContent = `● Live JSON (${mapped.length} games • synced ${stamp})`;
           }
+          populateDropdowns();
           updateUI();
+        } else if (badge) {
+          badge.textContent = "● Sample Data (0 games mapped)";
         }
       } catch (err) {
-        // Silently keep built-in sample data when games_2026_27.json isn't present yet
+        if (badge) {
+          badge.textContent = "● Sample Data (JSON load error)";
+        }
+        console.warn("Could not load games_2026_27.json:", err);
       }
     }
 
