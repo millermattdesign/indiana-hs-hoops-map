@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Indiana High School Hoops Map — 2026-27 Indiana Boys Basketball</title>
-<link rel="icon" type="image/png" href="logo.png" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
@@ -54,6 +55,47 @@
     .custom-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
     .custom-scroll::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
 
+    /* Custom Logo Pin Marker */
+    .logo-pin-marker {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .logo-pin-marker img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 3px 6px rgba(15, 23, 42, 0.42));
+    }
+    .logo-pin-marker.top-matchup-pin img {
+      filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.95)) drop-shadow(0 4px 8px rgba(15, 23, 42, 0.5));
+    }
+    .logo-pin-marker:hover {
+      transform: scale(1.18);
+      z-index: 1000 !important;
+    }
+    .logo-pin-marker .top-badge,
+    .gym-marker .top-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      background: #FBBF24;
+      color: #78350F;
+      border: 1.5px solid #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      line-height: 1;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+
+    /* Tournament / Neutral Venue Marker */
     .gym-marker {
       position: relative;
       display: flex;
@@ -68,34 +110,6 @@
       font-size: 11px;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
-    .gym-marker.top-matchup-pin {
-      border: 3px solid #FBBF24;
-      box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.4), 0 5px 14px rgba(15, 23, 42, 0.45);
-    }
-    .gym-marker .top-badge {
-      position: absolute;
-      top: -6px;
-      right: -6px;
-      width: 15px;
-      height: 15px;
-      border-radius: 9999px;
-      background: #FBBF24;
-      color: #78350F;
-      border: 1.5px solid #FFFFFF;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 9px;
-      line-height: 1;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.3);
-    }
-    .gym-marker.tourney-pin .top-badge {
-      transform: rotate(-45deg);
-      top: -8px;
-      right: -8px;
-    }
-    .gym-marker:hover { transform: scale(1.2); z-index: 1000 !important; }
-
     .gym-marker.tourney-pin {
       background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
       border: 2.5px solid #FBBF24;
@@ -110,6 +124,11 @@
       justify-content: center;
       font-size: 13px;
       line-height: 1;
+    }
+    .gym-marker.tourney-pin .top-badge {
+      transform: rotate(-45deg);
+      top: -8px;
+      right: -8px;
     }
     .gym-marker.tourney-pin:hover { transform: rotate(45deg) scale(1.18); z-index: 1000 !important; }
 
@@ -130,12 +149,8 @@
   <header class="bg-hoosier-crimson text-white shadow-md border-b-4 border-amber-400">
     <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-full bg-white text-hoosier-crimson flex items-center justify-center shadow-sm shrink-0">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="9"></circle>
-            <path d="M3.6 9h16.8M3.6 15h16.8M12 3v18M8 3.8a11 11 0 0 0 0 16.4M16 3.8a11 11 0 0 1 0 16.4"></path>
-          </svg>
-        </div>
+        <img src="logo.png" alt="Indiana High School Hoops Map Logo"
+             class="w-11 h-11 sm:w-12 sm:h-12 object-contain shrink-0 drop-shadow-sm" />
         <div>
           <h1 class="font-display text-2xl sm:text-3xl font-bold tracking-wide leading-none">INDIANA HIGH SCHOOL HOOPS MAP</h1>
           <p class="text-[11px] sm:text-xs text-sky-50 mt-0.5">2026-27 Indiana High School Boys Basketball • Daily Venue &amp; Schedule Explorer</p>
@@ -582,7 +597,6 @@
     async function loadLiveGames() {
       const badge = document.getElementById("liveSyncBadge");
       try {
-        // Load school_coords.json if it exists
         let coordMap = {};
         try {
           const cRes = await fetch("school_coords.json", { cache: "no-store" });
@@ -814,10 +828,10 @@
             className: "",
             html: isTourney
               ? `<div class="gym-marker tourney-pin ${topMatchup ? "top-matchup-pin" : ""}" style="width:32px;height:32px;"><span class="pin-inner">🏆</span>${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`
-              : `<div class="gym-marker ${topMatchup ? "top-matchup-pin" : ""}" style="width:30px;height:30px;background:${pinColor};font-size:13px;">🏀${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`,
-            iconSize: [32, 32],
-            iconAnchor: [16, 16],
-            popupAnchor: [0, -18]
+              : `<div class="logo-pin-marker ${topMatchup ? "top-matchup-pin" : ""}" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`,
+            iconSize: isTourney ? [32, 32] : [34, 40],
+            iconAnchor: isTourney ? [16, 16] : [17, 39],
+            popupAnchor: isTourney ? [0, -18] : [0, -36]
           });
           const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(gymName + ", " + gymAddr)}`;
           const popupHtml = `
