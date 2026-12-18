@@ -1,132 +1,148 @@
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 import requests
 from bs4 import BeautifulSoup
 
-CANDIDATE_URLS = [
-    "https://scoreboard.homestead.com/boys/daysked.htm",
-    "https://scoreboard.homestead.com/files/boysscores1.htm",
-]
+SCORES_URL = "https://scoreboard.homestead.com/files/boysscores1.htm"
 OUTPUT_FILE = "games_2026_27.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; IndianaHSHoopsMap/1.0)"}
 
-BAD_WORDS = ("score", "schedule", "teams", "ranking", "home", "visitor", "away", "date")
+DAYS_MAP = {
+    "MONDAY": 0,
+    "TUESDAY": 1,
+    "WEDNESDAY": 2,
+    "THURSDAY": 3,
+    "FRIDAY": 4,
+    "SATURDAY": 5,
+    "SUNDAY": 6,
+}
 
 
-def is_valid_team_name(text: str) -> bool:
-    if not text:
+def resolve_weekday_date(day_name: str) -> str:
+    """Turn 'THURSDAY' into the most recent matching YYYY-MM-DD date."""
+    today = datetime.now()
+    target_wd = DAYS_MAP.get(day_name.upper())
+    if target_wd is None:
+        return today.strftime("%Y-%m-%d")
+    delta = (today.weekday() - target_wd) % 7
+    dt = today - timedelta(days=delta)
+    return dt.strftime("%Y-%m-%d")
+
+
+def is_score(text: str) -> bool:
+    return bool(re.match(r"^\d{1,3}$", text.strip()))
+
+
+def is_team_name(text: str) -> bool:
+    t = text.strip()
+    if len(t) < 2 or len(t) > 45:
         return False
-    if len(text) < 2 or len(text) > 45:
+    if is_score(t):
         return False
-    if not any(ch.isalpha() for ch in text):
+    if t.upper() in DAYS_MAP:
         return False
-    if text.lower().strip() in BAD_WORDS:
+    skip = (
+        "MOBILE LIST",
+        "POST SCORES",
+        "PREDICTIONS",
+        "GIRLS' SCORES",
+        "LAST UPDATED",
+        "ALL TIMES",
+        "BOYS' BASKETBALL",
+        "INDIANA HIGH SCHOOL SCORES",
+    )
+    if any(t.upper().startswith(s) for s in skip):
         return False
-    return True
+    return any(ch.isalpha() for ch in t)
 
 
-def normalize_date(raw_date: str) -> str:
-    raw = raw_date.strip()
-    if re.match(r"^\d{4}-\d{2}-\d{2}$", raw):
-        return raw
+def parse_boys_scores(html_text: str) -> list:
+    soup = BeautifulSoup(html_text, "html.parser")
+    lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
 
-    for fmt in ("%m/%d/%Y", "%m/%d/%y", "%m/%d", "%b %d, %Y", "%b %d", "%B %d"):
-        try:
-            dt = datetime.strptime(raw, fmt)
-            if dt.year == 1900:
-                year = 2026 if dt.month >= 10 else 2027
-                dt = dt.replace(year=year)
-            return dt.strftime("%Y-%m-%d")
-        except ValueError:
-            continue
-
-    return datetime.utcnow().strftime("%Y-%m-%d")
-
-
-def parse_schedule_rows(soup: BeautifulSoup) -> list:
     games = []
     seen = set()
+    current_date = datetime.now().strftime("%Y-%m-%d")
 
-    # 1. Try standard table rows
-    for table in soup.find_all("table"):
-        for row in table.find_all("tr", recursive=False):
-            cols = [
-                td.get_text(" ", strip=True)
-                for td in row.find_all("td", recursive=False)
-            ]
-            if len(cols) < 3:
-                continue
+    i = 0
+    while i < len(lines):
+        line = lines[i]
 
-            away, home, info = cols[0], cols[1], cols[2]
-            date_str = datetime.utcnow().strftime("%Y-%m-%d")
+        # Update date whenever we hit a day header like THURSDAY
+        if line.upper() in DAYS_MAP:
+            current_date = resolve_weekday_date(line)
+            i += 1
+            continue
 
-            if len(cols) >= 4 and re.search(r"\d", cols[0]):
-                date_str = normalize_date(cols[0])
-                away, home, info = cols[1], cols[2], cols[3]
+        # Pattern 1: [Team 1, Score 1, Team 2, Score 2]
+        if (
+            i + 3 < len(lines)
+            and is_team_name(lines[i])
+            and is_score(lines[i + 1])
+            and is_team_name(lines[i + 2])
+            and is_score(lines[i + 3])
+        ):
+            away, away_score = lines[i], lines[i + 1]
+            home, home_score = lines[i + 2], lines[i + 3]
+            result_str = f"{away_score}-{home_score}"
+            key = (current_date, away.lower(), home.lower())
+            if key not in seen:
+                seen.add(key)
+                games.append({
+                    "date": current_date,
+                    "away": away,
+                    "home": home,
+                    "time": "FINAL",
+                    "result": result_str,
+                    "tag": "Live Sync",
+                    "scraped_at": datetime.utcnow().isoformat() + "Z",
+                })
+            i += 4
+            continue
 
-            if not (is_valid_team_name(away) and is_valid_team_name(home)):
-                continue
-            if away.lower() == home.lower():
-                continue
+        # Pattern 2: [Team 1, Team 2, Time/Status] for upcoming games without scores yet
+        if (
+            i + 2 < len(lines)
+            and is_team_name(lines[i])
+            and is_team_name(lines[i + 1])
+            and re.search(r"(\d:\d{2}|PM|AM|EST|CST|TBD|PPD)", lines[i + 2], re.I)
+        ):
+            away, home, game_time = lines[i], lines[i + 1], lines[i + 2]
+            key = (current_date, away.lower(), home.lower())
+            if key not in seen:
+                seen.add(key)
+                games.append({
+                    "date": current_date,
+                    "away": away,
+                    "home": home,
+                    "time": game_time,
+                    "result": None,
+                    "tag": "Live Sync",
+                    "scraped_at": datetime.utcnow().isoformat() + "Z",
+                })
+            i += 3
+            continue
 
-            key = (date_str, away.lower(), home.lower())
-            if key in seen:
-                continue
-            seen.add(key)
-
-            has_score = bool(re.search(r"\b\d+-\d+\b", info))
-            games.append({
-                "date": date_str,
-                "away": away,
-                "home": home,
-                "time": "FINAL" if has_score else info,
-                "result": info if has_score else None,
-                "tag": "Live Sync",
-                "scraped_at": datetime.utcnow().isoformat() + "Z",
-            })
+        i += 1
 
     return games
 
 
 def fetch_games():
-    games = []
-    source_used = CANDIDATE_URLS[0]
+    response = requests.get(SCORES_URL, headers=HEADERS, timeout=20)
+    response.raise_for_status()
 
-    for target_url in CANDIDATE_URLS:
-        try:
-            response = requests.get(target_url, headers=HEADERS, timeout=20)
-            if response.status_code != 200:
-                print(f"Skipped {target_url} (HTTP {response.status_code})")
-                continue
-
-            soup = BeautifulSoup(response.text, "html.parser")
-            found = parse_schedule_rows(soup)
-            print(
-                f"Checked {target_url} ({len(response.text)} bytes) | "
-                f"Clean game rows parsed: {len(found)}"
-            )
-
-            if found:
-                games = found
-                source_used = target_url
-                break
-
-            # Print a short sample of the page's text so we can see its exact layout
-            lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
-            print(f"  Sample lines from {target_url}:")
-            for line in lines[:25]:
-                print("   ", line)
-        except Exception as exc:
-            print(f"Error fetching {target_url}: {exc}")
+    games = parse_boys_scores(response.text)
+    print(f"Checked {SCORES_URL} ({len(response.text)} bytes) | Clean games parsed: {len(games)}")
 
     if not games:
-        print("0 valid game rows found — keeping existing games_2026_27.json intact.")
+        print("0 games parsed — keeping existing games_2026_27.json intact.")
         return
 
     payload = {
         "last_updated": datetime.utcnow().isoformat() + "Z",
-        "source": source_used,
+        "source": SCORES_URL,
         "count": len(games),
         "games": games,
     }
@@ -135,6 +151,8 @@ def fetch_games():
         json.dump(payload, f, indent=2)
 
     print(f"Saved {len(games)} clean games to {OUTPUT_FILE}")
+    for g in games[:5]:
+        print(f"  {g['date']}: {g['away']} vs {g['home']} ({g['result'] or g['time']})")
 
 
 if __name__ == "__main__":
