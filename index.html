@@ -675,36 +675,15 @@
         .replace(/[^a-z0-9]+/g, "");
     }
 
-    function matchOrCreateSchool(nameOrId, extra = {}) {
-      if (!nameOrId) return null;
-      const rawName = String(nameOrId).trim();
-      const norm = normalizeKey(rawName);
+    function matchSchoolId(nameOrId) {
+      if (typeof nameOrId !== "string") return null;
+      const norm = normalizeKey(nameOrId);
       if (!norm) return null;
-
       if (SCHOOLS[norm]) return norm;
       for (const s of Object.values(SCHOOLS)) {
         if (normalizeKey(s.name) === norm || normalizeKey(s.id) === norm) return s.id;
       }
-
-      // Auto-register schools from the live JSON so no games are silently dropped
-      const id = norm;
-      SCHOOLS[id] = {
-        id,
-        name: rawName,
-        cls: extra.cls || "4A",
-        rank: null,
-        isRanked: false,
-        record: extra.record || "—",
-        conf: extra.conf || "Indiana",
-        city: extra.city || "Indiana",
-        lat: Number(extra.lat) || 39.82 + (Math.random() - 0.5) * 2.2,
-        lng: Number(extra.lng) || -86.12 + (Math.random() - 0.5) * 2.2,
-        gym: extra.gym || `${rawName} Gymnasium`,
-        address: extra.address || `${rawName}, IN`,
-        sagarin_overall: extra.sagarin_overall || null,
-        sagarin_class: extra.sagarin_class || null
-      };
-      return id;
+      return null;
     }
 
     async function loadLiveGames() {
@@ -728,27 +707,10 @@
 
         const mapped = [];
         rows.forEach(r => {
-          const homeId = matchOrCreateSchool(r.home, {
-            cls: r.home_class || r.cls,
-            conf: r.home_conf,
-            city: r.home_city || r.city,
-            lat: r.home_lat || r.lat,
-            lng: r.home_lng || r.lng,
-            gym: r.home_gym || r.gym,
-            address: r.home_address || r.address,
-            record: r.home_record,
-            sagarin_overall: r.home_sagarin_overall,
-            sagarin_class: r.home_sagarin_class
-          });
-          const awayId = matchOrCreateSchool(r.away, {
-            cls: r.away_class || r.cls,
-            conf: r.away_conf,
-            city: r.away_city,
-            record: r.away_record,
-            sagarin_overall: r.away_sagarin_overall,
-            sagarin_class: r.away_sagarin_class
-          });
-          if (homeId && awayId) {
+          if (!r || typeof r !== "object") return;
+          const homeId = matchSchoolId(r.home);
+          const awayId = matchSchoolId(r.away);
+          if (homeId && awayId && homeId !== awayId) {
             mapped.push({
               date: r.date || selectedDate,
               away: awayId,
@@ -791,6 +753,9 @@
     // -----------------------------------------------------------------------
     function populateDropdowns() {
       const confSelect = document.getElementById("conferenceSelect");
+      confSelect.innerHTML = '<option value="All">All Conferences</option>';
+      const schoolSelect = document.getElementById("schoolSelect");
+      schoolSelect.innerHTML = '<option value="All">All Schools</option>';
       const conferences = [...new Set(Object.values(SCHOOLS).map(s => s.conf))].sort();
       conferences.forEach(c => {
         const opt = document.createElement("option");
@@ -799,7 +764,6 @@
         confSelect.appendChild(opt);
       });
 
-      const schoolSelect = document.getElementById("schoolSelect");
       Object.values(SCHOOLS)
         .sort((a, b) => a.name.localeCompare(b.name))
         .forEach(s => {
