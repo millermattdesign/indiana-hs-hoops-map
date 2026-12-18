@@ -1049,3 +1049,23 @@
       teamModal.addEventListener("click", (e) => { if (e.target === teamModal) teamModal.classList.add("hidden"); });
       const dataModal = document.getElementById("dataModal");
       document.getElementById("openDataModalBtn").addEventListener("click", () => dataModal.classList.remove("hidden"));
+      document.getElementById("footerDataBtn").addEventListener("click", () => dataModal.classList.remove("hidden"));
+      document.getElementById("closeDataModalBtn").addEventListener("click", () => dataModal.classList.add("hidden"));
+      dataModal.addEventListener("click", (e) => { if (e.target === dataModal) dataModal.classList.add("hidden"); });
+      document.getElementById("closeDisclaimerModalBtn").addEventListener("click", () => document.getElementById("disclaimerModal").classList.add("hidden"));
+      document.getElementById("dismissDisclaimerBtn").addEventListener("click", () => document.getElementById("disclaimerModal").classList.add("hidden"));
+      document.getElementById("closeConstructionModalBtn").addEventListener("click", () => document.getElementById("constructionModal").classList.add("hidden"));
+      document.getElementById("dismissConstructionBtn").addEventListener("click", () => document.getElementById("constructionModal").classList.add("hidden"));
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("nativeDatePicker").value = selectedDate;
+      populateDropdowns();
+      initMap();
+      bindEvents();
+      updateUI();
+      loadLiveGames();
+    });
+  </script>
+</body>
+</html>
