@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:25:46.424411Z",
+  "last_updated": "2026-12-18T17:35:57.893405Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4342,
@@ -1886,6 +1886,14 @@
     },
     {
       "date": "2026-11-28",
+      "away": "West Central",
+      "home": "Sullivan",
+      "time": "FINAL",
+      "result": "71-56",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-28",
       "away": "Lawrenceburg",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -1915,14 +1923,6 @@
       "time": "FINAL",
       "result": "56-47",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-28",
-      "away": "Sullivan",
-      "home": "West Central",
-      "time": "FINAL",
-      "result": "56-71",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-28",
@@ -4534,19 +4534,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "South Bend St. Joseph",
-      "home": "Silver Creek",
-      "time": "FINAL",
-      "result": "64-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Silver Creek",
+      "home": "South Bend St. Joseph",
+      "time": "FINAL",
+      "result": "76-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -4606,19 +4606,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10638,8 +10638,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "10:45 AM",
       "result": null,
       "tag": "Neutral"
@@ -11278,17 +11278,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Bethesda Christian",
+      "home": "Believe Circle City",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Believe Circle City",
-      "home": "Bethesda Christian",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11318,14 +11318,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Columbus East",
-      "home": "Christian Academy",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11339,6 +11331,14 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Christian Academy",
+      "home": "Columbus East",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -12134,19 +12134,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -28750,7 +28750,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -28758,7 +28758,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
