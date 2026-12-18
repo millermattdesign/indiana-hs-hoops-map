@@ -1,0 +1,3644 @@
+{
+  "adamscentral": {
+    "address": "Adams Central High School, Park Street, Adams County 4-H Fairgrounds, Monroe, Adams County, Indiana, 46772, United States",
+    "lat": 40.74759,
+    "lng": -84.94401,
+    "name": "Adams Central"
+  },
+  "alexandria": {
+    "address": "Alexandria-Monroe High School, West 11th Street, Alexandria, Madison County, Indiana, 46001, United States",
+    "lat": 40.24948,
+    "lng": -85.67692,
+    "name": "Alexandria"
+  },
+  "alexandria2a": {
+    "address": "Alexandria, Madison County, Indiana, 46001, United States",
+    "lat": 40.26355,
+    "lng": -85.67448,
+    "name": "Alexandria 2A \u00a9"
+  },
+  "anderson": {
+    "address": "Anderson High School, 4610, Madison Avenue, Harmeson Heights, Anderson, Madison County, Indiana, 46013, United States",
+    "lat": 40.06604,
+    "lng": -85.69082,
+    "name": "Anderson"
+  },
+  "anderson4a": {
+    "address": "Anderson, Madison County, Indiana, United States",
+    "lat": 40.10532,
+    "lng": -85.68025,
+    "name": "Anderson 4A \u00a9"
+  },
+  "andrean": {
+    "address": "Andrean High School, 5959, Broadway, Merrillville, Ross Township, Lake County, Indiana, 46410, United States",
+    "lat": 41.51033,
+    "lng": -87.33105,
+    "name": "Andrean"
+  },
+  "angola": {
+    "address": "Angola High School, John McBride Avenue, Angola, Steuben County, Indiana, 46703, United States",
+    "lat": 41.63185,
+    "lng": -84.97157,
+    "name": "Angola"
+  },
+  "angola3a": {
+    "address": "Angola, Steuben County, Indiana, United States",
+    "lat": 41.63487,
+    "lng": -84.99928,
+    "name": "Angola 3A \u00a9"
+  },
+  "argos": {
+    "address": "Argos Community Junior-Senior High School, Yearick Street, Argos, Marshall County, Indiana, 46501, United States",
+    "lat": 41.24161,
+    "lng": -86.25044,
+    "name": "Argos"
+  },
+  "argos1a": {
+    "address": "Argos, Marshall County, Indiana, United States",
+    "lat": 41.2373,
+    "lng": -86.24522,
+    "name": "Argos 1A \u00a9"
+  },
+  "attica": {
+    "address": "Attica Jr-Sr High School, High School Drive, Attica, Fountain County, Indiana, 47918, United States",
+    "lat": 40.27702,
+    "lng": -87.25145,
+    "name": "Attica"
+  },
+  "attica1a": {
+    "address": "Attica, Fountain County, Indiana, United States",
+    "lat": 40.29416,
+    "lng": -87.24881,
+    "name": "Attica 1A \u00a9"
+  },
+  "austin": {
+    "address": "Austin High School, US 31, Austin, Scott County, Indiana, 47102, United States",
+    "lat": 38.73894,
+    "lng": -85.79986,
+    "name": "Austin"
+  },
+  "austin2a": {
+    "address": "Austin, Scott County, Indiana, 47102, United States",
+    "lat": 38.74234,
+    "lng": -85.8048,
+    "name": "Austin 2A \u00a9"
+  },
+  "avon": {
+    "address": "Avon High School, 7575, East County Road 150 South, Avon, Hendricks County, Indiana, 46123, United States",
+    "lat": 39.73887,
+    "lng": -86.38795,
+    "name": "Avon"
+  },
+  "avon4a": {
+    "address": "Avon, Hendricks County, Indiana, 46123, United States",
+    "lat": 39.76282,
+    "lng": -86.39972,
+    "name": "Avon 4A \u00a9"
+  },
+  "barrreeve": {
+    "address": "Barr Reeve Cross Country Course, Daviess County, Indiana, 47558, United States",
+    "lat": 38.67471,
+    "lng": -87.04318,
+    "name": "Barr-Reeve"
+  },
+  "barrreeve1a": {
+    "address": "Barr Reeve Cross Country Course, Daviess County, Indiana, 47558, United States",
+    "lat": 38.67471,
+    "lng": -87.04318,
+    "name": "Barr-Reeve 1A \u00a9"
+  },
+  "batesville": {
+    "address": "Batesville High School, 1, Bulldog Boulevard West, Huntersville, Batesville, Franklin County, Indiana, 47006, United States",
+    "lat": 39.31099,
+    "lng": -85.2338,
+    "name": "Batesville"
+  },
+  "batesville3a": {
+    "address": "Batesville, Ripley County, Indiana, 47006, United States",
+    "lat": 39.30001,
+    "lng": -85.22218,
+    "name": "Batesville 3A \u00a9"
+  },
+  "bedfordnorthlawrence": {
+    "address": "Bedford North Lawrence High School, 595, Vocational School Road, Bedford, Lawrence County, Indiana, 47421, United States",
+    "lat": 38.88103,
+    "lng": -86.44413,
+    "name": "Bedford North Lawrence"
+  },
+  "beechgrove": {
+    "address": "Beech Grove High School, 5330, Hornet Avenue, Beech Grove, Franklin Township, Marion County, Indiana, 46107, United States",
+    "lat": 39.71147,
+    "lng": -86.07619,
+    "name": "Beech Grove"
+  },
+  "beechgrove3a": {
+    "address": "Beech Grove, Perry Township, Marion County, Indiana, 46107, United States",
+    "lat": 39.72219,
+    "lng": -86.08942,
+    "name": "Beech Grove 3A \u00a9"
+  },
+  "bellmont": {
+    "address": "Bellmont High School, 625, Stadium Drive, Decatur, Adams County, Indiana, 46733, United States",
+    "lat": 40.83542,
+    "lng": -84.91124,
+    "name": "Bellmont"
+  },
+  "bellmont3a": {
+    "address": "East Bellmont Road, Decatur, Adams County, Indiana, 46733, United States",
+    "lat": 40.84329,
+    "lng": -84.90656,
+    "name": "Bellmont 3A \u00a9"
+  },
+  "bendavis": {
+    "address": "Ben Davis High School, North Girls School Road, Chapel Hill, Indianapolis, Wayne Township, Marion County, Indiana, 46214, United States",
+    "lat": 39.78477,
+    "lng": -86.29055,
+    "name": "Ben Davis"
+  },
+  "bendavis4a": {
+    "address": "Ben Davis, Indianapolis, Wayne Township, Marion County, Indiana, 46241, United States",
+    "lat": 39.7481,
+    "lng": -86.26943,
+    "name": "Ben Davis 4A \u00a9"
+  },
+  "bentoncentral": {
+    "address": "Benton Central Junior-Senior High School, SR 55, Atkinson, Benton County, Indiana, 47971, United States",
+    "lat": 40.56426,
+    "lng": -87.24187,
+    "name": "Benton Central"
+  },
+  "bethanychristian": {
+    "address": "Bethany Independent Christian Church, Cherry Blossom Boulevard, Indianapolis, Perry Township, Marion County, Indiana, 46237, United States",
+    "lat": 39.68754,
+    "lng": -86.10165,
+    "name": "Bethany Christian"
+  },
+  "bethesdachristian": {
+    "address": "Bethesda Christian Ministry, North Walnut Street, South Bend, Saint Joseph County, Indiana, 46616, United States",
+    "lat": 41.68168,
+    "lng": -86.27102,
+    "name": "Bethesda Christian"
+  },
+  "blackford": {
+    "address": "Blackford High School, North Walnut Street, Hoover Park, Hartford City, Blackford County, Indiana, 47348, United States",
+    "lat": 40.48397,
+    "lng": -85.37432,
+    "name": "Blackford"
+  },
+  "blackford2a": {
+    "address": "Blackford Street, Indianapolis, Center Township, Marion County, Indiana, 46282, United States",
+    "lat": 39.77262,
+    "lng": -86.1701,
+    "name": "Blackford 2A \u00a9"
+  },
+  "bloomfield": {
+    "address": "Bloomfield Middle and High School, 501, West Spring Street, Bloomfield, Greene County, Indiana, 47424, United States",
+    "lat": 39.0257,
+    "lng": -86.94623,
+    "name": "Bloomfield"
+  },
+  "bloomfield1a": {
+    "address": "Bloomfield, Greene County, Indiana, 47424, United States",
+    "lat": 39.02631,
+    "lng": -86.9379,
+    "name": "Bloomfield 1A \u00a9"
+  },
+  "bloomingtonnorth": {
+    "address": "Bloomington High School North, 3901, North Kinser Pike, Bloomington, Monroe County, Indiana, 47404, United States",
+    "lat": 39.19862,
+    "lng": -86.54962,
+    "name": "Bloomington North"
+  },
+  "bloomingtonsouth": {
+    "address": "Bloomington High School South, 1965, South Walnut Street, Sunny Slopes, Bloomington, Monroe County, Indiana, 47401, United States",
+    "lat": 39.14135,
+    "lng": -86.52896,
+    "name": "Bloomington South"
+  },
+  "bluffton": {
+    "address": "Bluffton High School, Wayne Street, Bluffton, Wells County, Indiana, 46714, United States",
+    "lat": 40.7241,
+    "lng": -85.16246,
+    "name": "Bluffton"
+  },
+  "bluffton3a": {
+    "address": "Bluffton, Wells County, Indiana, 46714, United States",
+    "lat": 40.73866,
+    "lng": -85.17164,
+    "name": "Bluffton 3A \u00a9"
+  },
+  "boonegrove": {
+    "address": "Boone Grove High School, 260, South 500 West, Porter Crossroads, Porter County, Indiana, 46385, United States",
+    "lat": 41.39319,
+    "lng": -87.16421,
+    "name": "Boone Grove"
+  },
+  "boonegrove2a": {
+    "address": "Boone Grove, Porter County, Indiana, 46302, United States",
+    "lat": 41.35476,
+    "lng": -87.12947,
+    "name": "Boone Grove 2A \u00a9"
+  },
+  "boonville": {
+    "address": "Boonville High School, Vine Street, Boonville, Warrick County, Indiana, 47601, United States",
+    "lat": 38.05313,
+    "lng": -87.27927,
+    "name": "Boonville"
+  },
+  "boonville3a": {
+    "address": "Boonville, Warrick County, Indiana, 47601, United States",
+    "lat": 38.04933,
+    "lng": -87.27466,
+    "name": "Boonville 3A \u00a9"
+  },
+  "borden": {
+    "address": "William W Borden High School, Summit Street, Borden, Clark County, Indiana, 47106, United States",
+    "lat": 38.46945,
+    "lng": -85.94731,
+    "name": "Borden"
+  },
+  "borden1a": {
+    "address": "Borden, Clark County, Indiana, United States",
+    "lat": 38.46673,
+    "lng": -85.9458,
+    "name": "Borden 1A \u00a9"
+  },
+  "bowmanacademy": {
+    "address": "Thea Bowman Leadership Academy, 3401, West 5th Avenue, Brunswick, Gary, Calumet Township, Lake County, Indiana, 46402, United States",
+    "lat": 41.60121,
+    "lng": -87.38374,
+    "name": "Bowman Academy"
+  },
+  "bremen": {
+    "address": "Bremen Senior High School, West Grant Street, Bremen, Marshall County, Indiana, 46506, United States",
+    "lat": 41.44377,
+    "lng": -86.15316,
+    "name": "Bremen"
+  },
+  "bremen2a": {
+    "address": "Bremen, Marshall County, Indiana, 46506, United States",
+    "lat": 41.44644,
+    "lng": -86.14806,
+    "name": "Bremen 2A \u00a9"
+  },
+  "browncounty": {
+    "address": "Brown County High School, Old State Road 46, Nashville, Brown County, Indiana, 47448, United States",
+    "lat": 39.20445,
+    "lng": -86.24284,
+    "name": "Brown County"
+  },
+  "browncounty2a": {
+    "address": "Brown County \"D\", Brown County, Indiana, United States",
+    "lat": 39.08941,
+    "lng": -86.27299,
+    "name": "Brown County 2A \u00a9"
+  },
+  "brownsburg": {
+    "address": "Brownsburg High School, 1000, South Odell Street, Brownsburg, Hendricks County, Indiana, 46112, United States",
+    "lat": 39.82977,
+    "lng": -86.38805,
+    "name": "Brownsburg"
+  },
+  "brownsburg4a": {
+    "address": "Brownsburg, Hendricks County, Indiana, 46112, United States",
+    "lat": 39.84444,
+    "lng": -86.3969,
+    "name": "Brownsburg 4A \u00a9"
+  },
+  "calumet": {
+    "address": "Calumet High School, 3900, Calhoun Street, Black Oak, Gary, Calumet Township, Lake County, Indiana, 46408, United States",
+    "lat": 41.54769,
+    "lng": -87.41067,
+    "name": "Calumet"
+  },
+  "calumet3a": {
+    "address": "Calumet, East Chicago, North Township, Lake County, Indiana, 46312, United States",
+    "lat": 41.62658,
+    "lng": -87.46399,
+    "name": "Calumet 3A \u00a9"
+  },
+  "cannelton": {
+    "address": "Cannelton, Perry County, Indiana, United States",
+    "lat": 37.91144,
+    "lng": -86.74443,
+    "name": "Cannelton"
+  },
+  "careeracademy": {
+    "address": "Theodore Roosevelt College and Career Academy, 730, Midtown, Gary, Calumet Township, Lake County, Indiana, 46407, United States",
+    "lat": 41.57575,
+    "lng": -87.34525,
+    "name": "Career Academy"
+  },
+  "carmel": {
+    "address": "Carmel High School, CHS Access Road 3, Carmel, Hamilton County, Indiana, 46033, United States",
+    "lat": 39.98136,
+    "lng": -86.11923,
+    "name": "Carmel"
+  },
+  "carmel4a": {
+    "address": "Carmel, Hamilton County, Indiana, United States",
+    "lat": 39.97842,
+    "lng": -86.12837,
+    "name": "Carmel 4A \u00a9"
+  },
+  "carrollflora": {
+    "address": "Carroll Jr-Sr High School, 2362, State Road 18, Wheeling, Flora, Carroll County, Indiana, 46929, United States",
+    "lat": 40.54563,
+    "lng": -86.47988,
+    "name": "Carroll (Flora)"
+  },
+  "carrollfortwayne": {
+    "address": "Carroll High School, Carroll Road, Lakes of Carroll Creek, Huntertown, Allen County, Indiana, 46818, United States",
+    "lat": 41.19038,
+    "lng": -85.19372,
+    "name": "Carroll (Fort Wayne)"
+  },
+  "carrollfortwayne4a": {
+    "address": "Carroll Estates, Fort Wayne, Allen County, Indiana, United States",
+    "lat": 41.19016,
+    "lng": -85.17358,
+    "name": "Carroll (Fort Wayne) 4A \u00a9"
+  },
+  "cascade": {
+    "address": "Silver Cascade Falls, Montgomery County, Indiana, United States",
+    "lat": 39.93705,
+    "lng": -87.06956,
+    "name": "Cascade"
+  },
+  "cascade2a": {
+    "address": "North Cascade Drive, Cascades, Arlington, Bloomington, Monroe County, Indiana, 47404, United States",
+    "lat": 39.19175,
+    "lng": -86.53905,
+    "name": "Cascade 2A \u00a9"
+  },
+  "castle": {
+    "address": "Castle High School, State Road 261, Paradise, Warrick County, Indiana, 47630, United States",
+    "lat": 37.98495,
+    "lng": -87.38428,
+    "name": "Castle"
+  },
+  "castle4a": {
+    "address": "New Castle, Henry County, Indiana, 47362, United States",
+    "lat": 39.92894,
+    "lng": -85.37025,
+    "name": "Castle 4A \u00a9"
+  },
+  "caston": {
+    "address": "Caston High School, SR 25, Fulton County, Indiana, 46975, United States",
+    "lat": 40.91134,
+    "lng": -86.28116,
+    "name": "Caston"
+  },
+  "centergrove": {
+    "address": "Center Grove High School, 2717, South Morgantown Road, Waterloo, Greenwood, Johnson County, Indiana, 46143, United States",
+    "lat": 39.57541,
+    "lng": -86.19335,
+    "name": "Center Grove"
+  },
+  "centerville": {
+    "address": "Centerville, Wayne County, Indiana, United States",
+    "lat": 39.81782,
+    "lng": -84.99635,
+    "name": "Centerville"
+  },
+  "centerville2a": {
+    "address": "Centerville, Wayne County, Indiana, United States",
+    "lat": 39.81782,
+    "lng": -84.99635,
+    "name": "Centerville 2A \u00a9"
+  },
+  "centralchristian": {
+    "address": "Central Christian Church, 701, North Delaware Street, St. Joseph, Indianapolis, Center Township, Marion County, Indiana, 46204, United States",
+    "lat": 39.77706,
+    "lng": -86.15336,
+    "name": "Central Christian"
+  },
+  "centralnoble": {
+    "address": "Central Noble High School, Cougar Court, Albion, Noble County, Indiana, 46701, United States",
+    "lat": 41.3981,
+    "lng": -85.41887,
+    "name": "Central Noble"
+  },
+  "charlestown": {
+    "address": "Charlestown High School, 1, Pirate Place, Charlestown, Clark County, Indiana, 47111, United States",
+    "lat": 38.45588,
+    "lng": -85.66736,
+    "name": "Charlestown"
+  },
+  "charlestown3a": {
+    "address": "Charlestown, Clark County, Indiana, 47111, United States",
+    "lat": 38.44286,
+    "lng": -85.66203,
+    "name": "Charlestown 3A \u00a9"
+  },
+  "chesterton": {
+    "address": "Chesterton High School, North Meridian Road, Chesterton, Porter County, Indiana, 46304, United States",
+    "lat": 41.58845,
+    "lng": -87.06445,
+    "name": "Chesterton"
+  },
+  "chesterton4a": {
+    "address": "Chesterton, Porter County, Indiana, 46304, United States",
+    "lat": 41.61072,
+    "lng": -87.05227,
+    "name": "Chesterton 4A \u00a9"
+  },
+  "christelhouse": {
+    "address": "Christel House Academy West, Steeples Boulevard, Mount Jackson, Indianapolis, Wayne Township, Marion County, Indiana, 46222, United States",
+    "lat": 39.76647,
+    "lng": -86.21262,
+    "name": "Christel House"
+  },
+  "christianacademy": {
+    "address": "Victory Christian Academy, Porter County, Indiana, United States",
+    "lat": 41.48661,
+    "lng": -87.00531,
+    "name": "Christian Academy"
+  },
+  "christianacademymadison": {
+    "address": "Christian Academy of Madison, Indiana, 477, West Hutchinson Lane, Ringwald, Madison, Jefferson County, Indiana, 47250, United States",
+    "lat": 38.78424,
+    "lng": -85.39597,
+    "name": "Christian Academy Madison"
+  },
+  "churubusco": {
+    "address": "Churubusco High School, Eagle Drive, Churubusco, Whitley County, Indiana, 46723, United States",
+    "lat": 41.23094,
+    "lng": -85.32351,
+    "name": "Churubusco"
+  },
+  "churubusco2a": {
+    "address": "Churubusco, Whitley County, Indiana, United States",
+    "lat": 41.2306,
+    "lng": -85.31943,
+    "name": "Churubusco 2A \u00a9"
+  },
+  "clarksville": {
+    "address": "Clarksville High School, 800, High School Drive, Clarksville, Clark County, Indiana, 47129, United States",
+    "lat": 38.29879,
+    "lng": -85.7684,
+    "name": "Clarksville"
+  },
+  "clarksville2a": {
+    "address": "Clarksville, Clark County, Indiana, United States",
+    "lat": 38.29678,
+    "lng": -85.76021,
+    "name": "Clarksville 2A \u00a9"
+  },
+  "claycity": {
+    "address": "Clay City Jr./Sr. High School, 601, Lankford Street, Clay City, Harrison Township, Clay County, Indiana, 47841, United States",
+    "lat": 39.27993,
+    "lng": -87.11018,
+    "name": "Clay City"
+  },
+  "claycity1a": {
+    "address": "Clay City, Harrison Township, Clay County, Indiana, 47841, United States",
+    "lat": 39.27671,
+    "lng": -87.11279,
+    "name": "Clay City 1A \u00a9"
+  },
+  "clintoncentral": {
+    "address": "Clinton Central Junior / Senior High School, 815, East Michigan Town Road, Michigantown, Clinton County, Indiana, 46057, United States",
+    "lat": 40.29939,
+    "lng": -86.39076,
+    "name": "Clinton Central"
+  },
+  "clintoncentral1a": {
+    "address": "Clinton Street, Fort Wayne Downtown District, West Central, Fort Wayne, Allen County, Indiana, 46802, United States",
+    "lat": 41.08484,
+    "lng": -85.13955,
+    "name": "Clinton Central 1A \u00a9"
+  },
+  "clintonchristian": {
+    "address": "Clinton Christian Day School, County Road 35, Elkhart County, Indiana, 46540, United States",
+    "lat": 41.59897,
+    "lng": -85.73455,
+    "name": "Clinton Christian"
+  },
+  "clintonprairie": {
+    "address": "Clinton Prairie Junior-Senior High School, 2400, South County Road 450 West, Manson, Frankfort, Clinton County, Indiana, 46041, United States",
+    "lat": 40.249,
+    "lng": -86.59272,
+    "name": "Clinton Prairie"
+  },
+  "cloverdale": {
+    "address": "Cloverdale Junior/Senior High School, Brown Avenue, Cloverdale, Putnam County, Indiana, 46120, United States",
+    "lat": 39.51199,
+    "lng": -86.79084,
+    "name": "Cloverdale"
+  },
+  "cloverdale1a": {
+    "address": "Cloverdale, Putnam County, Indiana, 46120, United States",
+    "lat": 39.51477,
+    "lng": -86.7939,
+    "name": "Cloverdale 1A \u00a9"
+  },
+  "columbiacity": {
+    "address": "Columbia City High School, 1600, Blue River Trail, Walnut Corners, Columbia City, Whitley County, Indiana, 46725, United States",
+    "lat": 41.13866,
+    "lng": -85.48384,
+    "name": "Columbia City"
+  },
+  "columbiacity3a": {
+    "address": "Columbia City, Whitley County, Indiana, 46725, United States",
+    "lat": 41.15693,
+    "lng": -85.48846,
+    "name": "Columbia City 3A \u00a9"
+  },
+  "columbuschristian": {
+    "address": "Columbus Christian School, Indiana Avenue, Columbus, Bartholomew County, Indiana, 47203, United States",
+    "lat": 39.19874,
+    "lng": -85.88616,
+    "name": "Columbus Christian"
+  },
+  "columbuseast": {
+    "address": "Columbus East High School, South Marr Road, Columbus, Bartholomew County, Indiana, 47203, United States",
+    "lat": 39.195,
+    "lng": -85.88611,
+    "name": "Columbus East"
+  },
+  "columbusnorth": {
+    "address": "Columbus North High School, Bull Dog Boulevard, Columbus, Bartholomew County, Indiana, 47203, United States",
+    "lat": 39.22531,
+    "lng": -85.91038,
+    "name": "Columbus North"
+  },
+  "concord": {
+    "address": "Concord High School, Center Drive, Elkhart, Elkhart County, Indiana, 46517, United States",
+    "lat": 41.63468,
+    "lng": -85.92835,
+    "name": "Concord"
+  },
+  "concord4a": {
+    "address": "Concord, Tippecanoe County, Indiana, United States",
+    "lat": 40.29337,
+    "lng": -86.83751,
+    "name": "Concord 4A \u00a9"
+  },
+  "connersville": {
+    "address": "Connersville Senior High School, Spartan Drive, Connersville, Fayette County, Indiana, 47331, United States",
+    "lat": 39.63615,
+    "lng": -85.16049,
+    "name": "Connersville"
+  },
+  "connersville3a": {
+    "address": "Connersville, Fayette County, Indiana, 47331, United States",
+    "lat": 39.64116,
+    "lng": -85.14107,
+    "name": "Connersville 3A \u00a9"
+  },
+  "covenantchristian": {
+    "address": "Covenant Christian High School, B&O Trail, Farleys Addition, Indianapolis, Wayne Township, Marion County, Indiana, 46214, United States",
+    "lat": 39.79283,
+    "lng": -86.29322,
+    "name": "Covenant Christian"
+  },
+  "covington": {
+    "address": "Covington High School, 1017, 6th Street, Covington, Fountain County, Indiana, 47932, United States",
+    "lat": 40.14326,
+    "lng": -87.3959,
+    "name": "Covington"
+  },
+  "covington1a": {
+    "address": "Covington, Fountain County, Indiana, United States",
+    "lat": 40.13703,
+    "lng": -87.39709,
+    "name": "Covington 1A \u00a9"
+  },
+  "cowan": {
+    "address": "Cowan, Delaware County, Indiana, 47367, United States",
+    "lat": 40.10588,
+    "lng": -85.38858,
+    "name": "Cowan"
+  },
+  "cowan1a": {
+    "address": "Cowan, Delaware County, Indiana, 47367, United States",
+    "lat": 40.10588,
+    "lng": -85.38858,
+    "name": "Cowan 1A \u00a9"
+  },
+  "crawfordcounty": {
+    "address": "Crawford County, Indiana, United States",
+    "lat": 38.30443,
+    "lng": -86.44402,
+    "name": "Crawford County"
+  },
+  "crawfordcounty2a": {
+    "address": "Crawford, Lawrence County, Indiana, United States",
+    "lat": 38.84588,
+    "lng": -86.39721,
+    "name": "Crawford County 2A \u00a9"
+  },
+  "crawfordsville": {
+    "address": "Crawfordsville High School, SR 47, Crawfordsville, Montgomery County, Indiana, 47933, United States",
+    "lat": 40.02047,
+    "lng": -86.90856,
+    "name": "Crawfordsville"
+  },
+  "crawfordsville3a": {
+    "address": "Crawfordsville, Montgomery County, Indiana, 47933, United States",
+    "lat": 40.04086,
+    "lng": -86.89974,
+    "name": "Crawfordsville 3A \u00a9"
+  },
+  "crothersville": {
+    "address": "Crothersville, Jackson County, Indiana, United States",
+    "lat": 38.80061,
+    "lng": -85.84164,
+    "name": "Crothersville"
+  },
+  "crothersville1a": {
+    "address": "Crothersville, Jackson County, Indiana, United States",
+    "lat": 38.80061,
+    "lng": -85.84164,
+    "name": "Crothersville 1A \u00a9"
+  },
+  "crownpoint": {
+    "address": "Crown Point High School, West 129th Avenue, Crown Point, Center Township, Lake County, Indiana, 46307, United States",
+    "lat": 41.38744,
+    "lng": -87.36063,
+    "name": "Crown Point"
+  },
+  "crownpoint4a": {
+    "address": "Crown Point, Center Township, Lake County, Indiana, 46307, United States",
+    "lat": 41.41698,
+    "lng": -87.36531,
+    "name": "Crown Point 4A \u00a9"
+  },
+  "culver": {
+    "address": "Culver Community Junior-Senior High School, Academy Road, Culver, Marshall County, Indiana, 46511, United States",
+    "lat": 41.22396,
+    "lng": -86.42524,
+    "name": "Culver"
+  },
+  "culver1a": {
+    "address": "Culver, Marshall County, Indiana, 46511, United States",
+    "lat": 41.21893,
+    "lng": -86.42306,
+    "name": "Culver 1A \u00a9"
+  },
+  "culveracademy": {
+    "address": "Culver Academies, 1300, Academy Road, Culver, Marshall County, Indiana, 46511, United States",
+    "lat": 41.22477,
+    "lng": -86.40281,
+    "name": "Culver Academy"
+  },
+  "daleville": {
+    "address": "Daleville High School, South Bronco Drive, Daleville, Delaware County, Indiana, 47334, United States",
+    "lat": 40.11792,
+    "lng": -85.55351,
+    "name": "Daleville"
+  },
+  "daleville1a": {
+    "address": "Daleville, Delaware County, Indiana, United States",
+    "lat": 40.12115,
+    "lng": -85.55803,
+    "name": "Daleville 1A \u00a9"
+  },
+  "danville": {
+    "address": "Danville Community High School, 100, Warrior Way, Danville, Hendricks County, Indiana, 46122, United States",
+    "lat": 39.75696,
+    "lng": -86.54016,
+    "name": "Danville"
+  },
+  "danville3a": {
+    "address": "Danville, Hendricks County, Indiana, 46122, United States",
+    "lat": 39.7606,
+    "lng": -86.52639,
+    "name": "Danville 3A \u00a9"
+  },
+  "decaturcentral": {
+    "address": "Decatur Central High School, 5251, Kentucky Avenue, Valley Mills, Indianapolis, Decatur Township, Marion County, Indiana, 46221, United States",
+    "lat": 39.68786,
+    "lng": -86.27596,
+    "name": "Decatur Central"
+  },
+  "dekalb": {
+    "address": "Dekalb High School, County Road 427, DeKalb County, Indiana, 46793, United States",
+    "lat": 41.40677,
+    "lng": -85.04039,
+    "name": "DeKalb"
+  },
+  "dekalb3a": {
+    "address": "Dekalb Street, Aetna, Gary, Calumet Township, Lake County, Indiana, 46403, United States",
+    "lat": 41.59263,
+    "lng": -87.27539,
+    "name": "DeKalb 3A \u00a9"
+  },
+  "delphi": {
+    "address": "Delphi Community High School, South Washington Street, Delphi, Carroll County, Indiana, 46923, United States",
+    "lat": 40.57517,
+    "lng": -86.66537,
+    "name": "Delphi"
+  },
+  "delphi2a": {
+    "address": "Delphi, Carroll County, Indiana, 46923, United States",
+    "lat": 40.58754,
+    "lng": -86.67501,
+    "name": "Delphi 2A \u00a9"
+  },
+  "delta": {
+    "address": "Delta High School, 3400, East County Road 600 North, Muncie, Delaware County, Indiana, 47303, United States",
+    "lat": 40.27858,
+    "lng": -85.34693,
+    "name": "Delta"
+  },
+  "delta3a": {
+    "address": "Delta Drive, Indianapolis, Wayne Township, Marion County, Indiana, 46241, United States",
+    "lat": 39.72137,
+    "lng": -86.24782,
+    "name": "Delta 3A \u00a9"
+  },
+  "demottechristian": {
+    "address": "DeMotte Christian School, Carnation Street Southeast, De Motte, Jasper County, Indiana, United States",
+    "lat": 41.18931,
+    "lng": -87.19503,
+    "name": "DeMotte Christian"
+  },
+  "eastbrook": {
+    "address": "Eastbrook High School, North 900 East, Arcana, Grant County, Indiana, 46952, United States",
+    "lat": 40.54556,
+    "lng": -85.50598,
+    "name": "Eastbrook"
+  },
+  "eastbrook2a": {
+    "address": "Eastbrook Plaza, Columbus, Bartholomew County, Indiana, United States",
+    "lat": 39.22463,
+    "lng": -85.89387,
+    "name": "Eastbrook 2A \u00a9"
+  },
+  "eastcentral": {
+    "address": "East Central High School, 1, Trojan Road, Kelso Township, Dearborn County, Indiana, 47012, United States",
+    "lat": 39.27955,
+    "lng": -84.97382,
+    "name": "East Central"
+  },
+  "eastcentral4a": {
+    "address": "Downtown / East Central, Fort Wayne, Allen County, Indiana, United States",
+    "lat": 41.07827,
+    "lng": -85.12606,
+    "name": "East Central 4A \u00a9"
+  },
+  "eastchicagocentral": {
+    "address": "East Chicago Central High School, 1100, West Columbus Drive, Northside, East Chicago, North Township, Lake County, Indiana, 46312, United States",
+    "lat": 41.64215,
+    "lng": -87.48724,
+    "name": "East Chicago Central"
+  },
+  "easterngreene": {
+    "address": "Eastern Greene High School, Craig Lane, Greene County, Indiana, United States",
+    "lat": 39.03119,
+    "lng": -86.73979,
+    "name": "Eastern Greene"
+  },
+  "easterngreentown": {
+    "address": "Eastern Junior and Senior High School, South Meridian Street, Greentown, Howard County, Indiana, 46936, United States",
+    "lat": 40.47559,
+    "lng": -85.96749,
+    "name": "Eastern (Greentown)"
+  },
+  "easternhancock": {
+    "address": "Eastern Hancock Junior-Senior High School, East 250 North, Jackson Township, Hancock County, Indiana, 46117, United States",
+    "lat": 39.8241,
+    "lng": -85.61083,
+    "name": "Eastern Hancock"
+  },
+  "easternpekin": {
+    "address": "Eastern High School, 1100, North Eastern School Road, New Pekin, Washington County, Indiana, 47165, United States",
+    "lat": 38.51474,
+    "lng": -86.00099,
+    "name": "Eastern (Pekin)"
+  },
+  "eastnoble": {
+    "address": "East Noble High School, Garden Street, Kendallville, Noble County, Indiana, 46755, United States",
+    "lat": 41.43537,
+    "lng": -85.25668,
+    "name": "East Noble"
+  },
+  "eastnoble3a": {
+    "address": "East Haven at Noble West, Noblesville, Hamilton County, Indiana, United States",
+    "lat": 40.01211,
+    "lng": -86.06428,
+    "name": "East Noble 3A \u00a9"
+  },
+  "eastside": {
+    "address": "Eastside Junior-Senior High School, Maple Street, Butler, DeKalb County, Indiana, 46721, United States",
+    "lat": 41.4324,
+    "lng": -84.86298,
+    "name": "Eastside"
+  },
+  "eastside2a": {
+    "address": "Eastside, Bloomington, Monroe County, Indiana, United States",
+    "lat": 39.16082,
+    "lng": -86.51145,
+    "name": "Eastside 2A \u00a9"
+  },
+  "edgewood": {
+    "address": "Edgewood High School (EHS), 601, Edgewood Drive, Ellettsville, Monroe County, Indiana, 47429, United States",
+    "lat": 39.23565,
+    "lng": -86.63447,
+    "name": "Edgewood"
+  },
+  "edgewood3a": {
+    "address": "Edgewood, Madison County, Indiana, United States",
+    "lat": 40.10337,
+    "lng": -85.73414,
+    "name": "Edgewood 3A \u00a9"
+  },
+  "edinburgh": {
+    "address": "Edinburgh Community High School, Eisenhower Drive, Cuba, Edinburgh, Johnson County, Indiana, 46124, United States",
+    "lat": 39.35162,
+    "lng": -85.97082,
+    "name": "Edinburgh"
+  },
+  "edinburgh1a": {
+    "address": "Edinburgh, Johnson County, Indiana, United States",
+    "lat": 39.35422,
+    "lng": -85.96666,
+    "name": "Edinburgh 1A \u00a9"
+  },
+  "elkhart": {
+    "address": "Elkhart Central High School, Blazer Boulevard, Elkhart, Elkhart County, Indiana, 46516, United States",
+    "lat": 41.68483,
+    "lng": -85.95898,
+    "name": "Elkhart"
+  },
+  "elkhart4a": {
+    "address": "Elkhart, Elkhart County, Indiana, United States",
+    "lat": 41.68199,
+    "lng": -85.97667,
+    "name": "Elkhart 4A \u00a9"
+  },
+  "elkhartchristian": {
+    "address": "Elkhart Christian Academy, County Road 22, Elkhart County, Indiana, 46517, United States",
+    "lat": 41.63885,
+    "lng": -85.96264,
+    "name": "Elkhart Christian"
+  },
+  "elwood": {
+    "address": "Elwood Junior-Senior High School, 1137, North 19th Street, Elwood, Madison County, Indiana, 46036, United States",
+    "lat": 40.28981,
+    "lng": -85.83543,
+    "name": "Elwood"
+  },
+  "elwood2a": {
+    "address": "Elwood, Madison County, Indiana, 46036, United States",
+    "lat": 40.27698,
+    "lng": -85.84192,
+    "name": "Elwood 2A \u00a9"
+  },
+  "eminence": {
+    "address": "Eminence, Morgan County, Indiana, 46125, United States",
+    "lat": 39.52144,
+    "lng": -86.64139,
+    "name": "Eminence"
+  },
+  "eminence1a": {
+    "address": "Eminence, Morgan County, Indiana, 46125, United States",
+    "lat": 39.52144,
+    "lng": -86.64139,
+    "name": "Eminence 1A \u00a9"
+  },
+  "evansvillecentral": {
+    "address": "Evansville-Vanderburgh County Central Dispatch, 1331, Harmony Way, Independence, Evansville, Vanderburgh County, Indiana, 47720, United States",
+    "lat": 37.99066,
+    "lng": -87.61415,
+    "name": "Evansville Central"
+  },
+  "evansvillechristian": {
+    "address": "Evansville Christian School, Lincoln Avenue, Evansville, Vanderburgh County, Indiana, 47715, United States",
+    "lat": 37.97006,
+    "lng": -87.49729,
+    "name": "Evansville Christian"
+  },
+  "evansvilleday": {
+    "address": "Evansville Day School, Great Lakes Drive, Evansville, Vanderburgh County, Indiana, 47715, United States",
+    "lat": 38.01028,
+    "lng": -87.49442,
+    "name": "Evansville Day"
+  },
+  "evansvillememorial": {
+    "address": "Evansville Museum Transportation Center, Veterans Memorial Parkway, Riverside, Evansville, Vanderburgh County, Indiana, 47734, United States",
+    "lat": 37.9642,
+    "lng": -87.57284,
+    "name": "Evansville Memorial"
+  },
+  "evansvillenorth": {
+    "address": "Super 8 by Wyndham Evansville North, 19601, Elpers Road, Evansville, Vanderburgh County, Indiana, 47725, United States",
+    "lat": 38.15649,
+    "lng": -87.5516,
+    "name": "Evansville North"
+  },
+  "fairfield": {
+    "address": "Fairfield Junior/Senior High School, US 33, Benton, Elkhart County, Indiana, United States",
+    "lat": 41.51807,
+    "lng": -85.76585,
+    "name": "Fairfield"
+  },
+  "fairfield3a": {
+    "address": "New Fairfield, Franklin County, Indiana, United States",
+    "lat": 39.50699,
+    "lng": -84.97246,
+    "name": "Fairfield 3A \u00a9"
+  },
+  "faithchristian": {
+    "address": "Cathedral of Faith Christian Life Center, 2815, East 25th Street, Friends and Neighbors, Indianapolis, Center Township, Marion County, Indiana, 46218, United States",
+    "lat": 39.80316,
+    "lng": -86.1165,
+    "name": "Faith Christian"
+  },
+  "fishers": {
+    "address": "Fishers High School, 13000, Promise Road, Fishers, Hamilton County, Indiana, 46038, United States",
+    "lat": 39.97727,
+    "lng": -85.96561,
+    "name": "Fishers"
+  },
+  "fishers4a": {
+    "address": "Fishers, Hamilton County, Indiana, United States",
+    "lat": 39.95559,
+    "lng": -86.01387,
+    "name": "Fishers 4A \u00a9"
+  },
+  "floydcentral": {
+    "address": "Floyd Central High School, 6575, Old Vincennes Road, Floyd County, Indiana, 47119, United States",
+    "lat": 38.33352,
+    "lng": -85.93359,
+    "name": "Floyd Central"
+  },
+  "forestpark": {
+    "address": "Forest Park High School, East 14th Street, Ferdinand, Dubois County, Indiana, 47532, United States",
+    "lat": 38.22756,
+    "lng": -86.85777,
+    "name": "Forest Park"
+  },
+  "forestpark2a": {
+    "address": "Forest Park, Hamilton, Steuben County, Indiana, 46742, United States",
+    "lat": 41.55061,
+    "lng": -84.92524,
+    "name": "Forest Park 2A \u00a9"
+  },
+  "fortwaynenorth": {
+    "address": "ChargePoint, Ring Road North, Cross Creek, Fort Wayne, Allen County, Indiana, 46825, United States",
+    "lat": 41.13841,
+    "lng": -85.16352,
+    "name": "Fort Wayne North"
+  },
+  "fortwaynesouth": {
+    "address": "Courtyard Fort Wayne, 1150, South Harrison Street, Fort Wayne Downtown District, West Central, Fort Wayne, Allen County, Indiana, 46802, United States",
+    "lat": 41.07537,
+    "lng": -85.14067,
+    "name": "Fort Wayne South"
+  },
+  "fortwaynewayne": {
+    "address": "Murphy USA, Southtown Crossing, Fort Wayne, Allen County, Indiana, 48606, United States",
+    "lat": 41.01583,
+    "lng": -85.11983,
+    "name": "Fort Wayne Wayne"
+  },
+  "fortwaynewayne4a": {
+    "address": "Fort Wayne Avenue, Richmond, Wayne County, Indiana, 47374, United States",
+    "lat": 39.83548,
+    "lng": -84.89028,
+    "name": "Fort Wayne Wayne 4A \u00a9"
+  },
+  "fountaincentral": {
+    "address": "Fountain Central Junior-Senior High School, West Main Street, Fountain County, Indiana, 47987, United States",
+    "lat": 40.10618,
+    "lng": -87.22668,
+    "name": "Fountain Central"
+  },
+  "frankfort": {
+    "address": "Frankfort Senior High School, 1, South Maish Road, Frankfort, Clinton County, Indiana, 46041, United States",
+    "lat": 40.28082,
+    "lng": -86.48404,
+    "name": "Frankfort"
+  },
+  "frankfort3a": {
+    "address": "Frankfort, Clinton County, Indiana, 46041, United States",
+    "lat": 40.27977,
+    "lng": -86.51082,
+    "name": "Frankfort 3A \u00a9"
+  },
+  "franklin": {
+    "address": "Franklin High School, Cumberland Drive, Franklin, Johnson County, Indiana, 46131, United States",
+    "lat": 39.51191,
+    "lng": -86.08802,
+    "name": "Franklin"
+  },
+  "franklin4a": {
+    "address": "Franklin, Johnson County, Indiana, 46131, United States",
+    "lat": 39.48061,
+    "lng": -86.05499,
+    "name": "Franklin 4A \u00a9"
+  },
+  "franklincentral": {
+    "address": "Franklin Central High School, 6215, South Franklin Road, Galader Station, Indianapolis, Franklin Township, Marion County, Indiana, 46259, United States",
+    "lat": 39.67783,
+    "lng": -86.01588,
+    "name": "Franklin Central"
+  },
+  "franklincounty": {
+    "address": "Franklin County High School, 1, Wildcat Lane, Brookville, Franklin County, Indiana, 47024, United States",
+    "lat": 39.4288,
+    "lng": -84.99881,
+    "name": "Franklin County"
+  },
+  "franklincounty3a": {
+    "address": "Franklin Street, Freedom, Owen County, Indiana, 47431, United States",
+    "lat": 39.20937,
+    "lng": -86.86977,
+    "name": "Franklin County 3A \u00a9"
+  },
+  "frankton": {
+    "address": "Frankton High School, Plum Street, Frankton, Madison County, Indiana, 46044, United States",
+    "lat": 40.22048,
+    "lng": -85.77321,
+    "name": "Frankton"
+  },
+  "frankton2a": {
+    "address": "Frankton, Madison County, Indiana, United States",
+    "lat": 40.22282,
+    "lng": -85.77887,
+    "name": "Frankton 2A \u00a9"
+  },
+  "fremont": {
+    "address": "Fremont Junior-Senior High School, Toledo Street, Fremont, Steuben County, Indiana, 46737, United States",
+    "lat": 41.72965,
+    "lng": -84.94015,
+    "name": "Fremont"
+  },
+  "fremont1a": {
+    "address": "Fremont, Steuben County, Indiana, 46737, United States",
+    "lat": 41.73088,
+    "lng": -84.93274,
+    "name": "Fremont 1A \u00a9"
+  },
+  "frontier": {
+    "address": "Frontier High School, East Columbia Street, Chalmers, White County, Indiana, 47929, United States",
+    "lat": 40.6644,
+    "lng": -86.86234,
+    "name": "Frontier"
+  },
+  "frontier1a": {
+    "address": "Frontier Avenue, Arlington Heights, Fort Wayne, Allen County, Indiana, 46835, United States",
+    "lat": 41.13214,
+    "lng": -85.04324,
+    "name": "Frontier 1A \u00a9"
+  },
+  "garrett": {
+    "address": "Garrett High School, South Britton Street, Garrett, DeKalb County, Indiana, 46738, United States",
+    "lat": 41.34729,
+    "lng": -85.12863,
+    "name": "Garrett"
+  },
+  "garrett3a": {
+    "address": "Garrett, DeKalb County, Indiana, 46738, United States",
+    "lat": 41.34949,
+    "lng": -85.13553,
+    "name": "Garrett 3A \u00a9"
+  },
+  "gary21stcentury": {
+    "address": "21st Century Charter School of Gary, 556, Washington Street, Horace Mann Apartments, Downtown West, Gary, Calumet Township, Lake County, Indiana, 46402, United States",
+    "lat": 41.60077,
+    "lng": -87.33881,
+    "name": "Gary 21st Century"
+  },
+  "garylighthouse": {
+    "address": "Gary Harbor Breakwater Lighthouse, East Ore Docks Road, U.S. Steel Gary Works, Gary, Calumet Township, Lake County, Indiana, 46401, United States",
+    "lat": 41.63038,
+    "lng": -87.32033,
+    "name": "Gary Lighthouse"
+  },
+  "garywest": {
+    "address": "Gary, Broadway, Downtown West, Gary, Calumet Township, Lake County, Indiana, 46410, United States",
+    "lat": 41.60451,
+    "lng": -87.33735,
+    "name": "Gary West"
+  },
+  "gibsonsouthern": {
+    "address": "Gibson Southern High School, Co Road, Gibson County, Indiana, 47648, United States",
+    "lat": 38.23596,
+    "lng": -87.6352,
+    "name": "Gibson Southern"
+  },
+  "goshen": {
+    "address": "Goshen High School, 401, Lincolnway East, Goshen, Elkhart County, Indiana, 46526, United States",
+    "lat": 41.58036,
+    "lng": -85.82329,
+    "name": "Goshen"
+  },
+  "goshen4a": {
+    "address": "Goshen, Elkhart County, Indiana, United States",
+    "lat": 41.58504,
+    "lng": -85.83445,
+    "name": "Goshen 4A \u00a9"
+  },
+  "greencastle": {
+    "address": "Greencastle High School, East Washington Street, Greencastle City Council Ward 3, Greencastle, Putnam County, Indiana, 46135, United States",
+    "lat": 39.64321,
+    "lng": -86.84301,
+    "name": "Greencastle"
+  },
+  "greencastle2a": {
+    "address": "Greencastle, Putnam County, Indiana, 46135, United States",
+    "lat": 39.64449,
+    "lng": -86.86473,
+    "name": "Greencastle 2A \u00a9"
+  },
+  "greenfieldcentral": {
+    "address": "Greenfield-Central High School, 810, North Broadway Street, Greenfield, Center Township, Hancock County, Indiana, 46140, United States",
+    "lat": 39.79255,
+    "lng": -85.78128,
+    "name": "Greenfield-Central"
+  },
+  "greensburg": {
+    "address": "Greensburg Community High School, East Central Avenue, Greensburg, Decatur County, Indiana, 47240, United States",
+    "lat": 39.34132,
+    "lng": -85.46828,
+    "name": "Greensburg"
+  },
+  "greensburg3a": {
+    "address": "Greensburg, Decatur County, Indiana, 47240, United States",
+    "lat": 39.33727,
+    "lng": -85.48358,
+    "name": "Greensburg 3A \u00a9"
+  },
+  "greenwood": {
+    "address": "Greenwood Community High School, Woodman Boulevard, Greenwood, Johnson County, Indiana, 46143, United States",
+    "lat": 39.60274,
+    "lng": -86.11729,
+    "name": "Greenwood"
+  },
+  "greenwood4a": {
+    "address": "Greenwood, Johnson County, Indiana, 46143, United States",
+    "lat": 39.6137,
+    "lng": -86.10954,
+    "name": "Greenwood 4A \u00a9"
+  },
+  "greenwoodchristian": {
+    "address": "Greenwood Christian Academy, Longleaf Drive, Greenwood, Johnson County, Indiana, 46143, United States",
+    "lat": 39.5841,
+    "lng": -86.12276,
+    "name": "Greenwood Christian"
+  },
+  "griffith": {
+    "address": "Griffith Senior High School, 600, North Wiggs Street, Griffith, North Township, Lake County, Indiana, 46319, United States",
+    "lat": 41.53205,
+    "lng": -87.43702,
+    "name": "Griffith"
+  },
+  "griffith3a": {
+    "address": "Griffith, North Township, Lake County, Indiana, 46319, United States",
+    "lat": 41.53451,
+    "lng": -87.42553,
+    "name": "Griffith 3A \u00a9"
+  },
+  "guerincatholic": {
+    "address": "St. Theodore Guerin Catholic High School, Gray Road, Westfield, Hamilton County, Indiana, 46062, United States",
+    "lat": 40.00968,
+    "lng": -86.08606,
+    "name": "Guerin Catholic"
+  },
+  "hagerstown": {
+    "address": "Hagerstown Jr.-Sr. High School, Baker Road, Hagerstown, Wayne County, Indiana, 47346, United States",
+    "lat": 39.92072,
+    "lng": -85.16103,
+    "name": "Hagerstown"
+  },
+  "hagerstown2a": {
+    "address": "Hagerstown, Wayne County, Indiana, 47346, United States",
+    "lat": 39.91116,
+    "lng": -85.16163,
+    "name": "Hagerstown 2A \u00a9"
+  },
+  "hamilton": {
+    "address": "Hamilton Southeastern High School, 13910, East 126th Street, Fishers, Hamilton County, Indiana, 46037, United States",
+    "lat": 39.96872,
+    "lng": -85.91528,
+    "name": "Hamilton"
+  },
+  "hamilton1a": {
+    "address": "Hamilton, Steuben County, Indiana, United States",
+    "lat": 41.5336,
+    "lng": -84.91237,
+    "name": "Hamilton 1A \u00a9"
+  },
+  "hamiltonheights": {
+    "address": "Hamilton Heights High School, South Rollins Street, Arcadia, Hamilton County, Indiana, 46061, United States",
+    "lat": 40.1654,
+    "lng": -86.01649,
+    "name": "Hamilton Heights"
+  },
+  "hamiltonheights3a": {
+    "address": "Hamilton Street, Getty Heights, White Township, Indiana County, Pennsylvania, 15701, United States",
+    "lat": 40.61648,
+    "lng": -79.18261,
+    "name": "Hamilton Heights 3A \u00a9"
+  },
+  "hamiltonsoutheastern": {
+    "address": "Hamilton Southeastern High School, 13910, East 126th Street, Fishers, Hamilton County, Indiana, 46037, United States",
+    "lat": 39.96872,
+    "lng": -85.91528,
+    "name": "Hamilton Southeastern"
+  },
+  "hammondcentral": {
+    "address": "Hammond Central High School, 5926, Calumet Avenue, East Hammond, Hammond, North Township, Lake County, Indiana, 46320, United States",
+    "lat": 41.60713,
+    "lng": -87.51222,
+    "name": "Hammond Central"
+  },
+  "hammondcentral4a": {
+    "address": "Central Hammond, Hammond, North Township, Lake County, Indiana, 46320, United States",
+    "lat": 41.61634,
+    "lng": -87.50942,
+    "name": "Hammond Central 4A \u00a9"
+  },
+  "hanovercentral": {
+    "address": "Hanover Central High School, 10120, West 133rd Avenue, Cook, Cedar Lake, Hanover Township, Lake County, Indiana, 46303, United States",
+    "lat": 41.37871,
+    "lng": -87.45669,
+    "name": "Hanover Central"
+  },
+  "hanovercentral3a": {
+    "address": "Hanover Street, Downtown / East Central, Fort Wayne, Allen County, Indiana, 46803, United States",
+    "lat": 41.08042,
+    "lng": -85.11851,
+    "name": "Hanover Central 3A \u00a9"
+  },
+  "harrisonwestlafayette": {
+    "address": "William Henry Harrison High School, 5701, North 50 West, West Lafayette, Tippecanoe County, Indiana, 47906, United States",
+    "lat": 40.49891,
+    "lng": -86.91405,
+    "name": "Harrison (West Lafayette)"
+  },
+  "harrisonwestlafayette4a": {
+    "address": "Harrison Street, West Lafayette, Tippecanoe County, Indiana, 47907, United States",
+    "lat": 40.42034,
+    "lng": -86.92053,
+    "name": "Harrison (West Lafayette) 4A \u00a9"
+  },
+  "hauser": {
+    "address": "Hope Elementary / Hauser Junior-Senior High School, County Road 775 East, Hope, Bartholomew County, Indiana, 47246, United States",
+    "lat": 39.29352,
+    "lng": -85.76902,
+    "name": "Hauser"
+  },
+  "hauser1a": {
+    "address": "Hauser Drive, Hope, Bartholomew County, Indiana, 47246, United States",
+    "lat": 39.29125,
+    "lng": -85.76905,
+    "name": "Hauser 1A \u00a9"
+  },
+  "hebron": {
+    "address": "Hebron High School, 509, South Main Street, Hebron, Porter County, Indiana, 46341, United States",
+    "lat": 41.3158,
+    "lng": -87.19391,
+    "name": "Hebron"
+  },
+  "hebron1a": {
+    "address": "Hebron, Porter County, Indiana, United States",
+    "lat": 41.31865,
+    "lng": -87.20031,
+    "name": "Hebron 1A \u00a9"
+  },
+  "henryville": {
+    "address": "Henryville Junior and Senior High School, US Highway 31 North, Henryville, Clark County, Indiana, 47126, United States",
+    "lat": 38.54385,
+    "lng": -85.76912,
+    "name": "Henryville"
+  },
+  "henryville2a": {
+    "address": "Henryville, Clark County, Indiana, 47126, United States",
+    "lat": 38.54173,
+    "lng": -85.76774,
+    "name": "Henryville 2A \u00a9"
+  },
+  "heritage": {
+    "address": "Heritage Christian High School, 10790, Calumet Avenue, Dyer, Hanover Township, Lake County, Indiana, 46311, United States",
+    "lat": 41.42351,
+    "lng": -87.50989,
+    "name": "Heritage"
+  },
+  "heritage3a": {
+    "address": "Heritage, Franklin, Johnson County, Indiana, United States",
+    "lat": 39.50582,
+    "lng": -86.04242,
+    "name": "Heritage 3A \u00a9"
+  },
+  "heritagechristian": {
+    "address": "Heritage Christian High School, 10790, Calumet Avenue, Dyer, Hanover Township, Lake County, Indiana, 46311, United States",
+    "lat": 41.42351,
+    "lng": -87.50989,
+    "name": "Heritage Christian"
+  },
+  "heritagechristiandyer": {
+    "address": "Heritage Christian High School, 10790, Calumet Avenue, Dyer, Hanover Township, Lake County, Indiana, 46311, United States",
+    "lat": 41.42351,
+    "lng": -87.50989,
+    "name": "Heritage Christian (Dyer)"
+  },
+  "heritagehills": {
+    "address": "Heritage Hills Campground, County Road 550 South, Union County, Indiana, 47353, United States",
+    "lat": 39.54835,
+    "lng": -84.94287,
+    "name": "Heritage Hills"
+  },
+  "highland": {
+    "address": "Highland High School, 9135, Erie Street, Southgate, Highland, North Township, Lake County, Indiana, 46322, United States",
+    "lat": 41.54646,
+    "lng": -87.45907,
+    "name": "Highland"
+  },
+  "highland3a": {
+    "address": "Highland, Vanderburgh County, Indiana, United States",
+    "lat": 38.04506,
+    "lng": -87.56293,
+    "name": "Highland 3A \u00a9"
+  },
+  "hobart": {
+    "address": "Hobart High School, 2211, East 10th Street, Hobart, Hobart Township, Lake County, Indiana, 46342, United States",
+    "lat": 41.51815,
+    "lng": -87.23249,
+    "name": "Hobart"
+  },
+  "hobart4a": {
+    "address": "Hobart, Hobart Township, Lake County, Indiana, 46342, United States",
+    "lat": 41.53226,
+    "lng": -87.25504,
+    "name": "Hobart 4A \u00a9"
+  },
+  "homestead": {
+    "address": "Homestead High School, 4310, Homestead Road, Fort Wayne, Allen County, Indiana, 46814, United States",
+    "lat": 41.04355,
+    "lng": -85.28615,
+    "name": "Homestead"
+  },
+  "homestead4a": {
+    "address": "Homestead, Highland, North Township, Lake County, Indiana, 46322, United States",
+    "lat": 41.56567,
+    "lng": -87.45433,
+    "name": "Homestead 4A \u00a9"
+  },
+  "horizonchristian": {
+    "address": "Horizon Christian School, Indian Lake Road, Fall Creek Highland, Rainbow Highlands, Lawrence, Lawrence Township, Marion County, Indiana, 46236, United States",
+    "lat": 39.89556,
+    "lng": -85.9867,
+    "name": "Horizon Christian"
+  },
+  "huntingtonnorth": {
+    "address": "Huntington North High School, US 24;SR 9, Huntington, Huntington County, Indiana, 46750, United States",
+    "lat": 40.8929,
+    "lng": -85.51146,
+    "name": "Huntington North"
+  },
+  "huntingtonnorth4a": {
+    "address": "North Huntington Street, Miller Beach, Gary, Calumet Township, Lake County, Indiana, 46403, United States",
+    "lat": 41.6131,
+    "lng": -87.26391,
+    "name": "Huntington North 4A \u00a9"
+  },
+  "illianachristian": {
+    "address": "Illiana Christian High School, 10904, Calumet Avenue, Fair Ridge Estates, Brunswick, Dyer, Hanover Township, Lake County, Indiana, 46311, United States",
+    "lat": 41.41893,
+    "lng": -87.51071,
+    "name": "Illiana Christian"
+  },
+  "indianachristian": {
+    "address": "Southeast Christian Indiana Campus, Charlestown New Albany Road, Jeffersonville, Clark County, Indiana, 47130, United States",
+    "lat": 38.3219,
+    "lng": -85.75033,
+    "name": "Indiana Christian"
+  },
+  "indianadeaf": {
+    "address": "Indiana School for the Deaf, 1200, East 42nd Street, Meridian Kessler, Indianapolis, Washington Township, Marion County, Indiana, 46205, United States",
+    "lat": 39.83535,
+    "lng": -86.13586,
+    "name": "Indiana Deaf"
+  },
+  "indianamathscience": {
+    "address": "Indiana Math and Science Academy, 7435, North Keystone Avenue, Ravenswood, Indianapolis, Washington Township, Marion County, Indiana, 46240, United States",
+    "lat": 39.88992,
+    "lng": -86.12095,
+    "name": "Indiana Math & Science"
+  },
+  "indianapolisherron": {
+    "address": "Family Promise of Greater Indianapolis, East 19th Street, Herron-Morton Place, Indianapolis, Center Township, Marion County, Indiana, 46202, United States",
+    "lat": 39.79191,
+    "lng": -86.13454,
+    "name": "Indianapolis Herron"
+  },
+  "indianapolislutheran": {
+    "address": "Cornerstone Lutheran Church Indianapolis, New York Street PBL, Englewood, Near Eastside, Indianapolis, Center Township, Marion County, Indiana, 46201, United States",
+    "lat": 39.7716,
+    "lng": -86.11498,
+    "name": "Indianapolis Lutheran"
+  },
+  "indianapolismetropolitan": {
+    "address": "Indianapolis Metropolitan Airport, South Ridge Trail, Fishers, Hamilton County, Indiana, 09764, United States",
+    "lat": 39.93539,
+    "lng": -86.04678,
+    "name": "Indianapolis Metropolitan"
+  },
+  "indianapolisriverside": {
+    "address": "Cook Medical-Indianapolis, 1102, Indiana Avenue, Riverside, Indianapolis, Center Township, Marion County, Indiana, 46202, United States",
+    "lat": 39.78238,
+    "lng": -86.17843,
+    "name": "Indianapolis Riverside"
+  },
+  "indianapoliswashington": {
+    "address": "East Washington Branch Indianapolis-Marion County Public Library, 2822, East Washington Street, Englewood, Near Eastside, Indianapolis, Center Township, Marion County, Indiana, 46201, United States",
+    "lat": 39.76863,
+    "lng": -86.11578,
+    "name": "Indianapolis Washington"
+  },
+  "indiancreek": {
+    "address": "Indian Creek, Harrison County, Indiana, United States",
+    "lat": 38.2635,
+    "lng": -86.10323,
+    "name": "Indian Creek"
+  },
+  "indiancreek3a": {
+    "address": "Indian Creek, Franklin County, Indiana, 47030, United States",
+    "lat": 39.39654,
+    "lng": -85.09881,
+    "name": "Indian Creek 3A \u00a9"
+  },
+  "international": {
+    "address": "Indianapolis International Airport, 7800, Colonel H. Weir Cook Memorial Drive, Indianapolis, Decatur Township, Marion County, Indiana, 46241, United States",
+    "lat": 39.71625,
+    "lng": -86.29508,
+    "name": "International"
+  },
+  "international1a": {
+    "address": "International Marketplace, Indianapolis, Pike Township, Marion County, Indiana, 46254, United States",
+    "lat": 39.8317,
+    "lng": -86.24546,
+    "name": "International 1A \u00a9"
+  },
+  "jaccendel": {
+    "address": "Jac-Cen-Del Junior-Senior High School, US 421, Osgood, Ripley County, Indiana, 47037, United States",
+    "lat": 39.142,
+    "lng": -85.29496,
+    "name": "Jac-Cen-Del"
+  },
+  "jaccendel1a": {
+    "address": "Indiana, United States",
+    "lat": 40.32701,
+    "lng": -86.17469,
+    "name": "Jac-Cen-Del 1A \u00a9"
+  },
+  "jasper": {
+    "address": "Jasper High School, 1600, Saint Charles Street, Jasper, Dubois County, Indiana, 47546, United States",
+    "lat": 38.40265,
+    "lng": -86.94721,
+    "name": "Jasper"
+  },
+  "jasper3a": {
+    "address": "Jasper, Dubois County, Indiana, 47546, United States",
+    "lat": 38.39142,
+    "lng": -86.93087,
+    "name": "Jasper 3A \u00a9"
+  },
+  "jaycounty": {
+    "address": "Jay County High School, River Road, Portland, Jay County, Indiana, 47371, United States",
+    "lat": 40.43139,
+    "lng": -84.97568,
+    "name": "Jay County"
+  },
+  "jaycounty3a": {
+    "address": "Jay City, Jay County, Indiana, United States",
+    "lat": 40.56727,
+    "lng": -84.84858,
+    "name": "Jay County 3A \u00a9"
+  },
+  "jeffersonville": {
+    "address": "Jeffersonville High School, 5878, Allison Lane, Jeffersonville, Clark County, Indiana, 47130, United States",
+    "lat": 38.3162,
+    "lng": -85.71213,
+    "name": "Jeffersonville"
+  },
+  "jeffersonville4a": {
+    "address": "Jeffersonville, Clark County, Indiana, United States",
+    "lat": 38.27702,
+    "lng": -85.73716,
+    "name": "Jeffersonville 4A \u00a9"
+  },
+  "jenningscounty": {
+    "address": "Jennings County High School, Hayden Pike, North Vernon, Jennings County, Indiana, 47265, United States",
+    "lat": 38.99842,
+    "lng": -85.64225,
+    "name": "Jennings County"
+  },
+  "jenningscounty3a": {
+    "address": "Jennings County Public Library Walking Path, North Vernon, Jennings County, Indiana, 47625, United States",
+    "lat": 39.02104,
+    "lng": -85.64329,
+    "name": "Jennings County 3A \u00a9"
+  },
+  "jimtown": {
+    "address": "Jimtown, Gibson County, Indiana, United States",
+    "lat": 38.2731,
+    "lng": -87.85309,
+    "name": "Jimtown"
+  },
+  "jimtown2a": {
+    "address": "Jimtown, Gibson County, Indiana, United States",
+    "lat": 38.2731,
+    "lng": -87.85309,
+    "name": "Jimtown 2A \u00a9"
+  },
+  "johnglenn": {
+    "address": "John Glenn High School, Gemini Lane, Walkerton, Saint Joseph County, Indiana, 46574, United States",
+    "lat": 41.45671,
+    "lng": -86.47884,
+    "name": "John Glenn"
+  },
+  "johnglenn3a": {
+    "address": "John Glenn Court, Indianapolis, Warren Township, Marion County, Indiana, 46229, United States",
+    "lat": 39.80068,
+    "lng": -85.99157,
+    "name": "John Glenn 3A \u00a9"
+  },
+  "kankakeevalley": {
+    "address": "Kankakee Valley High School, County Road 1200, Stoutsburg, Jasper County, Indiana, 46392, United States",
+    "lat": 41.18391,
+    "lng": -87.11964,
+    "name": "Kankakee Valley"
+  },
+  "kippindylegacy": {
+    "address": "KIPP Indy Legacy High, 2255, Ralston Avenue, Indianapolis, Center Township, Marion County, Indiana, 46218, United States",
+    "lat": 39.79805,
+    "lng": -86.13034,
+    "name": "KIPP Indy Legacy"
+  },
+  "knightstown": {
+    "address": "Knightstown High School, National Road, Knightstown, Henry County, Indiana, 46148, United States",
+    "lat": 39.7926,
+    "lng": -85.54211,
+    "name": "Knightstown"
+  },
+  "knightstown2a": {
+    "address": "Knightstown, Henry County, Indiana, United States",
+    "lat": 39.7956,
+    "lng": -85.52636,
+    "name": "Knightstown 2A \u00a9"
+  },
+  "knox": {
+    "address": "North Knox High School, SR 159, Bicknell, Knox County, Indiana, 47528, United States",
+    "lat": 38.83513,
+    "lng": -87.31376,
+    "name": "Knox"
+  },
+  "knox2a": {
+    "address": "Knox, Starke County, Indiana, United States",
+    "lat": 41.29744,
+    "lng": -86.62331,
+    "name": "Knox 2A \u00a9"
+  },
+  "kokomo": {
+    "address": "Kokomo High School, 2501, South Berkley Road, Kokomo, Howard County, Indiana, 46902, United States",
+    "lat": 40.45797,
+    "lng": -86.15966,
+    "name": "Kokomo"
+  },
+  "kokomo4a": {
+    "address": "Kokomo, Howard County, Indiana, United States",
+    "lat": 40.48644,
+    "lng": -86.13364,
+    "name": "Kokomo 4A \u00a9"
+  },
+  "kouts": {
+    "address": "Kouts Middle High School, 302, East College Avenue, Kouts, Porter County, Indiana, 46347, United States",
+    "lat": 41.31417,
+    "lng": -87.02138,
+    "name": "Kouts"
+  },
+  "kouts1a": {
+    "address": "Kouts, Porter County, Indiana, 46347, United States",
+    "lat": 41.31671,
+    "lng": -87.02586,
+    "name": "Kouts 1A \u00a9"
+  },
+  "lakecentral": {
+    "address": "Lake Central High School, 8400, Wicker Avenue, St. John, Lake County, Indiana, 46373, United States",
+    "lat": 41.46779,
+    "lng": -87.47295,
+    "name": "Lake Central"
+  },
+  "lakecentral4a": {
+    "address": "Lake Central Drive, St. John, Lake County, Indiana, 46375, United States",
+    "lat": 41.46719,
+    "lng": -87.47003,
+    "name": "Lake Central 4A \u00a9"
+  },
+  "lakeland": {
+    "address": "Lakeland Jr/Sr High School, 805, East 75 North, Lagrange, LaGrange County, Indiana, 46761, United States",
+    "lat": 41.65418,
+    "lng": -85.40934,
+    "name": "Lakeland"
+  },
+  "lakeland2a": {
+    "address": "Lakeland Trails, Indianapolis, Franklin Township, Marion County, Indiana, United States",
+    "lat": 39.6566,
+    "lng": -86.04089,
+    "name": "Lakeland 2A \u00a9"
+  },
+  "lakelandchristian": {
+    "address": "Lakeland Christian Academy, South Buffalo Street, Warsaw, Kosciusko County, Indiana, 46580, United States",
+    "lat": 41.22742,
+    "lng": -85.85501,
+    "name": "Lakeland Christian"
+  },
+  "lakestation": {
+    "address": "Lake Station, Hobart Township, Lake County, Indiana, 46405, United States",
+    "lat": 41.57504,
+    "lng": -87.23892,
+    "name": "Lake Station"
+  },
+  "lakestation2a": {
+    "address": "Lake Station, Hobart Township, Lake County, Indiana, 46405, United States",
+    "lat": 41.57504,
+    "lng": -87.23892,
+    "name": "Lake Station 2A \u00a9"
+  },
+  "lakewoodpark": {
+    "address": "Lakewood Park, Burns Harbor, Porter County, Indiana, United States",
+    "lat": 41.60882,
+    "lng": -87.11301,
+    "name": "Lakewood Park"
+  },
+  "lanesville": {
+    "address": "Lanesville, Harrison County, Indiana, United States",
+    "lat": 38.23691,
+    "lng": -85.98603,
+    "name": "Lanesville"
+  },
+  "lanesville1a": {
+    "address": "Lanesville, Harrison County, Indiana, United States",
+    "lat": 38.23691,
+    "lng": -85.98603,
+    "name": "Lanesville 1A \u00a9"
+  },
+  "lapel": {
+    "address": "Lapel High School, West 200 South, Lapel, Madison County, Indiana, 46011, United States",
+    "lat": 40.07742,
+    "lng": -85.84054,
+    "name": "Lapel"
+  },
+  "lapel2a": {
+    "address": "Lapel, Madison County, Indiana, 46051, United States",
+    "lat": 40.06872,
+    "lng": -85.84791,
+    "name": "Lapel 2A \u00a9"
+  },
+  "laporte": {
+    "address": "LaPorte County, Indiana, United States",
+    "lat": 41.57189,
+    "lng": -86.74901,
+    "name": "LaPorte"
+  },
+  "laporte4a": {
+    "address": "South LaPorte, LaPorte County, Indiana, 46350, United States",
+    "lat": 41.57504,
+    "lng": -86.73974,
+    "name": "LaPorte 4A \u00a9"
+  },
+  "laville": {
+    "address": "LaVille Junior-Senior High School, Tyler Road; North County Line Road, Saint Joseph County, Indiana, 46536, United States",
+    "lat": 41.47977,
+    "lng": -86.30412,
+    "name": "LaVille"
+  },
+  "lawrenceburg": {
+    "address": "Lawrenceburg High School, 100, Tiger Boulevard, Oldtown, Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, 47025, United States",
+    "lat": 39.09968,
+    "lng": -84.85308,
+    "name": "Lawrenceburg"
+  },
+  "lawrenceburg3a": {
+    "address": "Lawrenceburg, Lawrenceburg Township, Dearborn County, Indiana, United States",
+    "lat": 39.09089,
+    "lng": -84.84995,
+    "name": "Lawrenceburg 3A \u00a9"
+  },
+  "lawrencecentral": {
+    "address": "Lawrence Central High School, 7300, East 56th Street, Lawrence, Lawrence Township, Marion County, Indiana, 46226, United States",
+    "lat": 39.85773,
+    "lng": -86.03928,
+    "name": "Lawrence Central"
+  },
+  "lawrencenorth": {
+    "address": "Lawrence North High School, Castleton Farms West Drive, Castleton Farms, Fairwood Hills, Indianapolis, Lawrence Township, Marion County, Indiana, 46256, United States",
+    "lat": 39.89591,
+    "lng": -86.03748,
+    "name": "Lawrence North"
+  },
+  "lawrencenorth4a": {
+    "address": "North Lawrence Street, Harter Heights, South Bend, Saint Joseph County, Indiana, 46617, United States",
+    "lat": 41.69011,
+    "lng": -86.24408,
+    "name": "Lawrence North 4A \u00a9"
+  },
+  "lebanon": {
+    "address": "Lebanon Senior High School, Tiger Way, Brendan Wood, Lebanon, Boone County, Indiana, 46052, United States",
+    "lat": 40.05837,
+    "lng": -86.4625,
+    "name": "Lebanon"
+  },
+  "lebanon3a": {
+    "address": "Lebanon, Boone County, Indiana, 46052, United States",
+    "lat": 40.04837,
+    "lng": -86.46917,
+    "name": "Lebanon 3A \u00a9"
+  },
+  "leo": {
+    "address": "Leo Junior/Senior High School, 14600, Amstutz Road, Leo-Cedarville, Allen County, Indiana, 46765, United States",
+    "lat": 41.2199,
+    "lng": -85.0178,
+    "name": "Leo"
+  },
+  "leo3a": {
+    "address": "Leo-Cedarville, Allen County, Indiana, 46765, United States",
+    "lat": 41.21255,
+    "lng": -85.01664,
+    "name": "Leo 3A \u00a9"
+  },
+  "lewiscass": {
+    "address": "Lewis Cass Junior-Senior High School, Howard Street, Walton, Cass County, Indiana, 46994, United States",
+    "lat": 40.66278,
+    "lng": -86.25243,
+    "name": "Lewis Cass"
+  },
+  "libertychristian": {
+    "address": "Liberty Christian High School, Columbus Avenue, Lowmandale, Anderson, Madison County, Indiana, 46013, United States",
+    "lat": 40.09294,
+    "lng": -85.66748,
+    "name": "Liberty Christian"
+  },
+  "lighthousechristian": {
+    "address": "Victory Lighthouse Christian Church, Lincolnway West, Ardmore, Saint Joseph County, Indiana, 46628, United States",
+    "lat": 41.69543,
+    "lng": -86.30958,
+    "name": "Lighthouse Christian"
+  },
+  "linton": {
+    "address": "Linton-Stockton High School, Northwest I Street, Linton, Greene County, Indiana, 47441, United States",
+    "lat": 39.04181,
+    "lng": -87.16683,
+    "name": "Linton"
+  },
+  "linton2a": {
+    "address": "Linton, Greene County, Indiana, 47441, United States",
+    "lat": 39.03477,
+    "lng": -87.16585,
+    "name": "Linton 2A \u00a9"
+  },
+  "logansport": {
+    "address": "Logansport Community High School, 1, Berry Lane, Logansport, Cass County, Indiana, 46947, United States",
+    "lat": 40.75002,
+    "lng": -86.33081,
+    "name": "Logansport"
+  },
+  "logansport3a": {
+    "address": "Logansport, Cass County, Indiana, 46947, United States",
+    "lat": 40.75424,
+    "lng": -86.36252,
+    "name": "Logansport 3A \u00a9"
+  },
+  "loogootee": {
+    "address": "Loogootee Junior/Senior High School, A Street, Loogootee, Martin County, Indiana, 47553, United States",
+    "lat": 38.67665,
+    "lng": -86.92136,
+    "name": "Loogootee"
+  },
+  "loogootee1a": {
+    "address": "Loogootee, Martin County, Indiana, 47553, United States",
+    "lat": 38.67699,
+    "lng": -86.91417,
+    "name": "Loogootee 1A \u00a9"
+  },
+  "lowell": {
+    "address": "Lowell Senior High School, 2051, East Commercial Avenue, Lowell, Cedar Creek Township, Lake County, Indiana, 46356, United States",
+    "lat": 41.29399,
+    "lng": -87.39377,
+    "name": "Lowell"
+  },
+  "lowell3a": {
+    "address": "Lowell, Cedar Creek Township, Lake County, Indiana, 46356, United States",
+    "lat": 41.29142,
+    "lng": -87.42059,
+    "name": "Lowell 3A \u00a9"
+  },
+  "maconaquah": {
+    "address": "Maconaquah High School, Miami Central Trail, Bunker Hill, Miami County, Indiana, 46914, United States",
+    "lat": 40.65171,
+    "lng": -86.06689,
+    "name": "Maconaquah"
+  },
+  "maconaquah2a": {
+    "address": "South Maconaquah Drive, Miami County, Indiana, 46970, United States",
+    "lat": 40.72828,
+    "lng": -86.0707,
+    "name": "Maconaquah 2A \u00a9"
+  },
+  "madison": {
+    "address": "Madison-Grant High School, South East 00 West, Grant County, Indiana, 46928, United States",
+    "lat": 40.38472,
+    "lng": -85.67527,
+    "name": "Madison"
+  },
+  "madison3a": {
+    "address": "Madison, Jefferson County, Indiana, 47052, United States",
+    "lat": 38.73589,
+    "lng": -85.37996,
+    "name": "Madison 3A \u00a9"
+  },
+  "madisongrant": {
+    "address": "Madison-Grant High School, South East 00 West, Grant County, Indiana, 46928, United States",
+    "lat": 40.38472,
+    "lng": -85.67527,
+    "name": "Madison-Grant"
+  },
+  "madisongrant1a": {
+    "address": "East Madison Street, Fairmount, Grant County, Indiana, 46928, United States",
+    "lat": 40.41296,
+    "lng": -85.64408,
+    "name": "Madison-Grant 1A \u00a9"
+  },
+  "manchester": {
+    "address": "Manchester Junior Senior High School, 1, West 9th Street, Peabody Retirement Community, North Manchester, Wabash County, Indiana, 46962, United States",
+    "lat": 41.00946,
+    "lng": -85.77279,
+    "name": "Manchester"
+  },
+  "manchester2a": {
+    "address": "Manchester, Manchester Township, Dearborn County, Indiana, United States",
+    "lat": 39.15172,
+    "lng": -85.01218,
+    "name": "Manchester 2A \u00a9"
+  },
+  "marion": {
+    "address": "Marion High School, West 24th Street, Marion, Grant County, Indiana, 46953, United States",
+    "lat": 40.53931,
+    "lng": -85.66867,
+    "name": "Marion"
+  },
+  "marion3a": {
+    "address": "Marion, Grant County, Indiana, United States",
+    "lat": 40.55837,
+    "lng": -85.65914,
+    "name": "Marion 3A \u00a9"
+  },
+  "martinsville": {
+    "address": "Martinsville High School, 1360, East Gray Street, Martinsville, Morgan County, Indiana, 46151, United States",
+    "lat": 39.42006,
+    "lng": -86.41178,
+    "name": "Martinsville"
+  },
+  "martinsville4a": {
+    "address": "Martinsville, Morgan County, Indiana, United States",
+    "lat": 39.42783,
+    "lng": -86.42833,
+    "name": "Martinsville 4A \u00a9"
+  },
+  "mccutcheon": {
+    "address": "McCutcheon High School, 4951, Old US Hwy 231, West Lafayette, Lafayette, Tippecanoe County, Indiana, 47909, United States",
+    "lat": 40.35115,
+    "lng": -86.90321,
+    "name": "McCutcheon"
+  },
+  "mccutcheon4a": {
+    "address": "McCutcheon Heights, Tippecanoe County, Indiana, United States",
+    "lat": 40.35445,
+    "lng": -86.90253,
+    "name": "McCutcheon 4A \u00a9"
+  },
+  "medora": {
+    "address": "Medora Elementary and High School, West Riley Street, Medora, Jackson County, Indiana, 47260, United States",
+    "lat": 38.8245,
+    "lng": -86.17221,
+    "name": "Medora"
+  },
+  "medora1a": {
+    "address": "Medora, Jackson County, Indiana, United States",
+    "lat": 38.82505,
+    "lng": -86.16998,
+    "name": "Medora 1A \u00a9"
+  },
+  "merrillville": {
+    "address": "Merrillville High School, 276, East 68th Place, Merrillville, Ross Township, Lake County, Indiana, 46410, United States",
+    "lat": 41.4949,
+    "lng": -87.32561,
+    "name": "Merrillville"
+  },
+  "merrillville4a": {
+    "address": "Merrillville, Ross Township, Lake County, Indiana, 46410, United States",
+    "lat": 41.48281,
+    "lng": -87.33281,
+    "name": "Merrillville 4A \u00a9"
+  },
+  "michigancity": {
+    "address": "Michigan City High School, 8466, Pahs Road, Michigan City, LaPorte County, Indiana, 46360, United States",
+    "lat": 41.67662,
+    "lng": -86.86474,
+    "name": "Michigan City"
+  },
+  "michigancity4a": {
+    "address": "Michigan City, LaPorte County, Indiana, United States",
+    "lat": 41.70754,
+    "lng": -86.89503,
+    "name": "Michigan City 4A \u00a9"
+  },
+  "milan": {
+    "address": "Milan High School, East County Road 375 North, Milan, Ripley County, Indiana, 47031, United States",
+    "lat": 39.12983,
+    "lng": -85.12798,
+    "name": "Milan"
+  },
+  "milan1a": {
+    "address": "Milan, Ripley County, Indiana, United States",
+    "lat": 39.12117,
+    "lng": -85.13135,
+    "name": "Milan 1A \u00a9"
+  },
+  "mishawaka": {
+    "address": "Mishawaka High School, Studebaker Street, Mishawaka, Saint Joseph County, Indiana, 46544, United States",
+    "lat": 41.66315,
+    "lng": -86.16192,
+    "name": "Mishawaka"
+  },
+  "mishawaka4a": {
+    "address": "Mishawaka, Saint Joseph County, Indiana, United States",
+    "lat": 41.66116,
+    "lng": -86.1807,
+    "name": "Mishawaka 4A \u00a9"
+  },
+  "missionchristian": {
+    "address": "Lifeline Christian Mission: Indianapolis, 2002, Stafford Road, Plainfield, Hendricks County, Indiana, 46168, United States",
+    "lat": 39.69796,
+    "lng": -86.37316,
+    "name": "Mission Christian"
+  },
+  "mississinewa": {
+    "address": "Mississinewa High School, Colony Way, Gas City, Grant County, Indiana, 46933, United States",
+    "lat": 40.49642,
+    "lng": -85.61177,
+    "name": "Mississinewa"
+  },
+  "mississinewa3a": {
+    "address": "Mississinewa Court, Coolwood Acres, Porter County, Indiana, 46385, United States",
+    "lat": 41.45516,
+    "lng": -87.08603,
+    "name": "Mississinewa 3A \u00a9"
+  },
+  "mitchell": {
+    "address": "Mitchell High School, Lehigh Street, Mitchell, Lawrence County, Indiana, 47446, United States",
+    "lat": 38.73672,
+    "lng": -86.47694,
+    "name": "Mitchell"
+  },
+  "mitchell2a": {
+    "address": "Mitchell, Lawrence County, Indiana, 47446, United States",
+    "lat": 38.73283,
+    "lng": -86.4736,
+    "name": "Mitchell 2A \u00a9"
+  },
+  "monroecentral": {
+    "address": "Monroe Central Junior-Senior High School, North 1000 West, Randolph County, Indiana, 47380, United States",
+    "lat": 40.19135,
+    "lng": -85.1684,
+    "name": "Monroe Central"
+  },
+  "monroecentral1a": {
+    "address": "South Monroe Street, Downtown / East Central, Fort Wayne, Allen County, Indiana, 46805, United States",
+    "lat": 41.0764,
+    "lng": -85.13042,
+    "name": "Monroe Central 1A \u00a9"
+  },
+  "monrovia": {
+    "address": "Monrovia Junior-Senior High School, 205, South Chestnut Street, Monrovia, Morgan County, Indiana, 46157, United States",
+    "lat": 39.57573,
+    "lng": -86.47812,
+    "name": "Monrovia"
+  },
+  "monrovia2a": {
+    "address": "Monrovia, Morgan County, Indiana, United States",
+    "lat": 39.57894,
+    "lng": -86.48222,
+    "name": "Monrovia 2A \u00a9"
+  },
+  "mooresville": {
+    "address": "Mooresville High School, 550, North Indiana Street, Mooresville, Morgan County, Indiana, 46158, United States",
+    "lat": 39.61944,
+    "lng": -86.37649,
+    "name": "Mooresville"
+  },
+  "mooresville4a": {
+    "address": "Mooresville, Morgan County, Indiana, United States",
+    "lat": 39.61282,
+    "lng": -86.37416,
+    "name": "Mooresville 4A \u00a9"
+  },
+  "mooresvillechristian": {
+    "address": "Mooresville Christian Academy, SR 144, Five Points, Morgan County, Indiana, 46158, United States",
+    "lat": 39.59911,
+    "lng": -86.35182,
+    "name": "Mooresville Christian"
+  },
+  "morgantwp": {
+    "address": "Morgan Twp. Volunteer Fire Department, South State Road 49, Malden, Porter County, Indiana, 46383, United States",
+    "lat": 41.39257,
+    "lng": -87.02536,
+    "name": "Morgan Twp."
+  },
+  "morgantwp1a": {
+    "address": "Morgan Drive, Rosedale Hills, Indianapolis, Perry Township, Marion County, Indiana, 46227, United States",
+    "lat": 39.69583,
+    "lng": -86.13986,
+    "name": "Morgan Twp. 1A \u00a9"
+  },
+  "morristown": {
+    "address": "Morristown, Shelby County, Indiana, 46161, United States",
+    "lat": 39.67321,
+    "lng": -85.69897,
+    "name": "Morristown"
+  },
+  "morristown1a": {
+    "address": "Morristown, Shelby County, Indiana, 46161, United States",
+    "lat": 39.67321,
+    "lng": -85.69897,
+    "name": "Morristown 1A \u00a9"
+  },
+  "mountvernonfortville": {
+    "address": "Mount Vernon Community School Corporation, Cumberland, Buck Creek Township, Hancock County, Indiana, United States",
+    "lat": 39.86319,
+    "lng": -85.89751,
+    "name": "Mount Vernon (Fortville)"
+  },
+  "mountvernonposey": {
+    "address": "Mount Vernon, Posey County, Indiana, United States",
+    "lat": 37.9318,
+    "lng": -87.89478,
+    "name": "Mount Vernon (Posey)"
+  },
+  "mountvernonposey3a": {
+    "address": "Mount Vernon, Posey County, Indiana, United States",
+    "lat": 37.9318,
+    "lng": -87.89478,
+    "name": "Mount Vernon (Posey) 3A \u00a9"
+  },
+  "munciecentral": {
+    "address": "Muncie Central High School, West University Avenue, Muncie, Delaware County, Indiana, 47304, United States",
+    "lat": 40.2007,
+    "lng": -85.38853,
+    "name": "Muncie Central"
+  },
+  "munster": {
+    "address": "Munster High School, 8808, Columbia Avenue, Munster, North Township, Lake County, Indiana, 46321, United States",
+    "lat": 41.55385,
+    "lng": -87.50301,
+    "name": "Munster"
+  },
+  "munster4a": {
+    "address": "Munster, North Township, Lake County, Indiana, 46321, United States",
+    "lat": 41.56448,
+    "lng": -87.51254,
+    "name": "Munster 4A \u00a9"
+  },
+  "newalbany": {
+    "address": "New Albany High School, 1020, Vincennes Street, New Albany, Floyd County, Indiana, 47150, United States",
+    "lat": 38.29882,
+    "lng": -85.81122,
+    "name": "New Albany"
+  },
+  "newalbany4a": {
+    "address": "New Albany, Floyd County, Indiana, 47150, United States",
+    "lat": 38.28562,
+    "lng": -85.82413,
+    "name": "New Albany 4A \u00a9"
+  },
+  "newcastle": {
+    "address": "New Castle High School, Ross Street, New Castle, Henry County, Indiana, 47362, United States",
+    "lat": 39.91211,
+    "lng": -85.37659,
+    "name": "New Castle"
+  },
+  "newcastle3a": {
+    "address": "New Castle, Henry County, Indiana, 47362, United States",
+    "lat": 39.92894,
+    "lng": -85.37025,
+    "name": "New Castle 3A \u00a9"
+  },
+  "newhaven": {
+    "address": "New Haven High School, Green Road, Tanglewood, New Haven, Allen County, Indiana, 46774, United States",
+    "lat": 41.06549,
+    "lng": -85.01246,
+    "name": "New Haven"
+  },
+  "newhaven3a": {
+    "address": "New Haven, Allen County, Indiana, 46774, United States",
+    "lat": 41.07331,
+    "lng": -85.01731,
+    "name": "New Haven 3A \u00a9"
+  },
+  "newpalestine": {
+    "address": "New Palestine High School, S School St, New Palestine, Sugar Creek Township, Hancock County, Indiana, 46163, United States",
+    "lat": 39.71714,
+    "lng": -85.88967,
+    "name": "New Palestine"
+  },
+  "newpalestine4a": {
+    "address": "New Palestine, Sugar Creek Township, Hancock County, Indiana, United States",
+    "lat": 39.72199,
+    "lng": -85.88915,
+    "name": "New Palestine 4A \u00a9"
+  },
+  "newprairie": {
+    "address": "New Prairie High School, 5333, North Cougar Road, New Carlisle, LaPorte County, Indiana, 46552, United States",
+    "lat": 41.68437,
+    "lng": -86.56275,
+    "name": "New Prairie"
+  },
+  "newwashington": {
+    "address": "New Washington, Clark County, Indiana, United States",
+    "lat": 38.56312,
+    "lng": -85.53968,
+    "name": "New Washington"
+  },
+  "newwashington1a": {
+    "address": "New Washington, Clark County, Indiana, United States",
+    "lat": 38.56312,
+    "lng": -85.53968,
+    "name": "New Washington 1A \u00a9"
+  },
+  "noblesville": {
+    "address": "Noblesville High School, 18111, Cumberland Road, Noblesville, Hamilton County, Indiana, 46060, United States",
+    "lat": 40.05488,
+    "lng": -85.99844,
+    "name": "Noblesville"
+  },
+  "noblesville4a": {
+    "address": "Noblesville, Hamilton County, Indiana, 46060, United States",
+    "lat": 40.04609,
+    "lng": -86.01399,
+    "name": "Noblesville 4A \u00a9"
+  },
+  "northcentralindianapolis": {
+    "address": "North Central High School, 1901, East 86th Street, Nora, Indianapolis, Washington Township, Marion County, Indiana, 46240, United States",
+    "lat": 39.91036,
+    "lng": -86.12958,
+    "name": "North Central (Indianapolis)"
+  },
+  "northdaviess": {
+    "address": "North Daviess Junior-Senior High School, SR 58, Odon, Daviess County, Indiana, 47562, United States",
+    "lat": 38.84727,
+    "lng": -87.06168,
+    "name": "North Daviess"
+  },
+  "northdaviess1a": {
+    "address": "North Meridian Street, Washington, Daviess County, Indiana, 47501, United States",
+    "lat": 38.66081,
+    "lng": -87.17553,
+    "name": "North Daviess 1A \u00a9"
+  },
+  "northdecatur": {
+    "address": "North Decatur High School, SR 3, Decatur County, Indiana, United States",
+    "lat": 39.38335,
+    "lng": -85.4777,
+    "name": "North Decatur"
+  },
+  "northeastdubois": {
+    "address": "Northeast Dubois High School, East Main Street, Dubois, Dubois County, Indiana, 47527, United States",
+    "lat": 38.44589,
+    "lng": -86.80138,
+    "name": "Northeast Dubois"
+  },
+  "northeastdubois1a": {
+    "address": "North Dubois Road Northeast, Dubois, Dubois County, Indiana, 47527, United States",
+    "lat": 38.44819,
+    "lng": -86.79805,
+    "name": "Northeast Dubois 1A \u00a9"
+  },
+  "northeastern": {
+    "address": "Northeastern Avenue, New Bethel Subdivision, Wanamaker, Indianapolis, Franklin Township, Marion County, Indiana, 46239, United States",
+    "lat": 39.7084,
+    "lng": -86.00112,
+    "name": "Northeastern"
+  },
+  "northeastern2a": {
+    "address": "Northeastern Avenue, New Bethel Subdivision, Wanamaker, Indianapolis, Franklin Township, Marion County, Indiana, 46239, United States",
+    "lat": 39.7084,
+    "lng": -86.00112,
+    "name": "Northeastern 2A \u00a9"
+  },
+  "northfield": {
+    "address": "Northfield Junior-Senior High School, 154, West 200 North, Speicherville, Wabash County, Indiana, 46992, United States",
+    "lat": 40.85569,
+    "lng": -85.79526,
+    "name": "Northfield"
+  },
+  "northfield1a": {
+    "address": "Northfield, Boone County, Indiana, United States",
+    "lat": 40.03087,
+    "lng": -86.28027,
+    "name": "Northfield 1A \u00a9"
+  },
+  "northharrison": {
+    "address": "North Harrison High School, SR 64, Fairdale, Milltown, Harrison County, Indiana, 47115, United States",
+    "lat": 38.32204,
+    "lng": -86.14423,
+    "name": "North Harrison"
+  },
+  "northharrison3a": {
+    "address": "North Harrison, Richland City, Spencer County, Indiana, 47634, United States",
+    "lat": 37.94332,
+    "lng": -87.16785,
+    "name": "North Harrison 3A \u00a9"
+  },
+  "northjudson": {
+    "address": "North Judson, Starke County, Indiana, 46366, United States",
+    "lat": 41.21579,
+    "lng": -86.77762,
+    "name": "North Judson"
+  },
+  "northjudson1a": {
+    "address": "North Judson, Starke County, Indiana, 46366, United States",
+    "lat": 41.21579,
+    "lng": -86.77762,
+    "name": "North Judson 1A \u00a9"
+  },
+  "northknox": {
+    "address": "North Knox High School, SR 159, Bicknell, Knox County, Indiana, 47528, United States",
+    "lat": 38.83513,
+    "lng": -87.31376,
+    "name": "North Knox"
+  },
+  "northknox2a": {
+    "address": "North Knox Street, Miller Beach, Gary, Calumet Township, Lake County, Indiana, 46403, United States",
+    "lat": 41.61301,
+    "lng": -87.25781,
+    "name": "North Knox 2A \u00a9"
+  },
+  "northmiami": {
+    "address": "North Miami Community Schools, East 900 North, Miami County, Indiana, 46926, United States",
+    "lat": 40.89729,
+    "lng": -86.06518,
+    "name": "North Miami"
+  },
+  "northmiami1a": {
+    "address": "North Miami Place, Miller Beach, Gary, Calumet Township, Lake County, Indiana, 46403, United States",
+    "lat": 41.61341,
+    "lng": -87.25289,
+    "name": "North Miami 1A \u00a9"
+  },
+  "northmontgomery": {
+    "address": "North Montgomery High School, 5945, West 580 North, Montgomery County, Indiana, 47933, United States",
+    "lat": 40.12466,
+    "lng": -86.90677,
+    "name": "North Montgomery"
+  },
+  "northmontgomery3a": {
+    "address": "North Montgomery Street, Spencer, Owen County, Indiana, 47460, United States",
+    "lat": 39.28791,
+    "lng": -86.76375,
+    "name": "North Montgomery 3A \u00a9"
+  },
+  "northnewton": {
+    "address": "North Newton High School, West 250 North, Newton County, Indiana, United States",
+    "lat": 41.03441,
+    "lng": -87.42496,
+    "name": "North Newton"
+  },
+  "northnewton1a": {
+    "address": "North Newton, Lawrence County, Indiana, 47421, United States",
+    "lat": 38.88948,
+    "lng": -86.48952,
+    "name": "North Newton 1A \u00a9"
+  },
+  "northposey": {
+    "address": "North Posey Senior High School, High School Road, Posey County, Indiana, 47633, United States",
+    "lat": 38.14112,
+    "lng": -87.8012,
+    "name": "North Posey"
+  },
+  "northposey2a": {
+    "address": "North Posey Street, Martin Heights, Salem, Washington County, Indiana, 47167, United States",
+    "lat": 38.60765,
+    "lng": -86.1047,
+    "name": "North Posey 2A \u00a9"
+  },
+  "northputnam": {
+    "address": "North Putnam High School, North County Road 250 East, Carpentersville, Putnam County, Indiana, 46172, United States",
+    "lat": 39.78859,
+    "lng": -86.80082,
+    "name": "North Putnam"
+  },
+  "northputnam2a": {
+    "address": "North Putnam County Road, Putnam County, Indiana, 46165, United States",
+    "lat": 39.84785,
+    "lng": -86.68684,
+    "name": "North Putnam 2A \u00a9"
+  },
+  "northridge": {
+    "address": "Northridge High School, 56779, Northridge Drive, Middlebury, Elkhart County, Indiana, 46540, United States",
+    "lat": 41.67002,
+    "lng": -85.73612,
+    "name": "Northridge"
+  },
+  "northridge4a": {
+    "address": "Northridge, Lawrence, Lawrence Township, Marion County, Indiana, United States",
+    "lat": 39.85769,
+    "lng": -85.96067,
+    "name": "Northridge 4A \u00a9"
+  },
+  "northvermillion": {
+    "address": "North Vermillion High School, North Falcon Drive, Eugene, Vermillion County, Indiana, 47928, United States",
+    "lat": 39.96794,
+    "lng": -87.45347,
+    "name": "North Vermillion"
+  },
+  "northvermillion1a": {
+    "address": "North Vermillion Street, Miller Beach, Gary, Calumet Township, Lake County, Indiana, 46403, United States",
+    "lat": 41.62011,
+    "lng": -87.22988,
+    "name": "North Vermillion 1A \u00a9"
+  },
+  "northview": {
+    "address": "Northview High School, North Kennedys Crossing Road, Bee Ridge, Posey Township, Clay County, Indiana, 47834, United States",
+    "lat": 39.51702,
+    "lng": -87.16595,
+    "name": "Northview"
+  },
+  "northview3a": {
+    "address": "Northview, Morgan County, Indiana, 46151, United States",
+    "lat": 39.40854,
+    "lng": -86.35119,
+    "name": "Northview 3A \u00a9"
+  },
+  "northwestern": {
+    "address": "Northwestern Junior-Senior High School, County Road West 350 North, Howard County, Indiana, 46901, United States",
+    "lat": 40.52534,
+    "lng": -86.20441,
+    "name": "Northwestern"
+  },
+  "northwestern3a": {
+    "address": "Northwestern Heights, West Lafayette, Tippecanoe County, Indiana, United States",
+    "lat": 40.44237,
+    "lng": -86.92196,
+    "name": "Northwestern 3A \u00a9"
+  },
+  "northwhite": {
+    "address": "North White High School, North Pine Street, Monon, White County, Indiana, 47959, United States",
+    "lat": 40.86716,
+    "lng": -86.87537,
+    "name": "North White"
+  },
+  "northwhite1a": {
+    "address": "North White River Parkway East Drive, Woodstock, Shooters Hill, Indianapolis, Center Township, Marion County, Indiana, 46208, United States",
+    "lat": 39.82037,
+    "lng": -86.18885,
+    "name": "North White 1A \u00a9"
+  },
+  "northwood": {
+    "address": "NorthWood High School, County Road 150, Nappanee, Elkhart County, Indiana, 46550, United States",
+    "lat": 41.46152,
+    "lng": -85.99911,
+    "name": "NorthWood"
+  },
+  "northwood3a": {
+    "address": "Northwood, LaGrange County, Indiana, 46761, United States",
+    "lat": 41.65449,
+    "lng": -85.42054,
+    "name": "NorthWood 3A \u00a9"
+  },
+  "norwell": {
+    "address": "Norwell High School, North 100 East, Murray, Wells County, Indiana, 46777, United States",
+    "lat": 40.8271,
+    "lng": -85.20059,
+    "name": "Norwell"
+  },
+  "norwell3a": {
+    "address": "Norwell St, West Creek Township, Lake County, Indiana, 46356, United States",
+    "lat": 41.27817,
+    "lng": -87.4373,
+    "name": "Norwell 3A \u00a9"
+  },
+  "oakhill": {
+    "address": "Oak Hill High School, East Marion Street, Mier, Grant County, Indiana, 46919, United States",
+    "lat": 40.57985,
+    "lng": -85.82134,
+    "name": "Oak Hill"
+  },
+  "oakhill2a": {
+    "address": "Oak Hill, Gibson County, Indiana, 47683, United States",
+    "lat": 38.30449,
+    "lng": -87.37446,
+    "name": "Oak Hill 2A \u00a9"
+  },
+  "oldenburgacademy": {
+    "address": "Oldenburg Academy of the Immaculate Conception, 1, Twister Circle, Oldenburg Historic District, Oldenburg, Franklin County, Indiana, 47036, United States",
+    "lat": 39.34291,
+    "lng": -85.20052,
+    "name": "Oldenburg Academy"
+  },
+  "orleans": {
+    "address": "Orleans Jr. Sr. High School, Eisenhower Street, Orleans, Orange County, Indiana, 47452, United States",
+    "lat": 38.66888,
+    "lng": -86.45521,
+    "name": "Orleans"
+  },
+  "orleans1a": {
+    "address": "Orleans, Orange County, Indiana, United States",
+    "lat": 38.66172,
+    "lng": -86.45166,
+    "name": "Orleans 1A \u00a9"
+  },
+  "owenvalley": {
+    "address": "Owen Valley High School, 622, West State Road 46, Spencer, Owen County, Indiana, 47460, United States",
+    "lat": 39.28884,
+    "lng": -86.78132,
+    "name": "Owen Valley"
+  },
+  "paoli": {
+    "address": "Paoli Junior and Senior High School, South Elm Street, Paoli, Orange County, Indiana, 47454, United States",
+    "lat": 38.55061,
+    "lng": -86.47665,
+    "name": "Paoli"
+  },
+  "paoli2a": {
+    "address": "Paoli, Orange County, Indiana, 47454, United States",
+    "lat": 38.55617,
+    "lng": -86.46832,
+    "name": "Paoli 2A \u00a9"
+  },
+  "parkeheritage": {
+    "address": "Parke Heritage Middle School, 1551, SR 47, Marshall, Parke County, Indiana, 47859, United States",
+    "lat": 39.87693,
+    "lng": -87.21198,
+    "name": "Parke Heritage"
+  },
+  "parktudor": {
+    "address": "Tudor Park Drive, Far Eastside, Indianapolis, Warren Township, Marion County, Indiana, 46235, United States",
+    "lat": 39.82465,
+    "lng": -85.99469,
+    "name": "Park Tudor"
+  },
+  "parktudor2a": {
+    "address": "Tudor Park Drive, Far Eastside, Indianapolis, Warren Township, Marion County, Indiana, 46235, United States",
+    "lat": 39.82465,
+    "lng": -85.99469,
+    "name": "Park Tudor 2A \u00a9"
+  },
+  "pendletonheights": {
+    "address": "Pendleton Heights High School, 1, Arabian Drive, Pendleton, Madison County, Indiana, 46064, United States",
+    "lat": 39.99732,
+    "lng": -85.73498,
+    "name": "Pendleton Heights"
+  },
+  "penn": {
+    "address": "Penn High School, Penn Road, Saint Joseph County, Indiana, 46561, United States",
+    "lat": 41.68167,
+    "lng": -86.1072,
+    "name": "Penn"
+  },
+  "penn4a": {
+    "address": "Penn Run, Cherryhill Township, Indiana County, Pennsylvania, 15765, United States",
+    "lat": 40.61868,
+    "lng": -79.01114,
+    "name": "Penn 4A \u00a9"
+  },
+  "perrycentral": {
+    "address": "Perry Central Junior-Senior High School, East French Ridge, Leopold, Perry County, Indiana, 47551, United States",
+    "lat": 38.11117,
+    "lng": -86.60415,
+    "name": "Perry Central"
+  },
+  "perrymeridian": {
+    "address": "Perry Meridian High School, 401, West Meridian School Road, Indianapolis, Perry Township, Marion County, Indiana, 46227, United States",
+    "lat": 39.64811,
+    "lng": -86.16643,
+    "name": "Perry Meridian"
+  },
+  "peru": {
+    "address": "Peru High School, Logan Street, Ridgeview, Peru, Miami County, Indiana, 46970, United States",
+    "lat": 40.76026,
+    "lng": -86.07235,
+    "name": "Peru"
+  },
+  "peru2a": {
+    "address": "Peru, Miami County, Indiana, 46970, United States",
+    "lat": 40.75373,
+    "lng": -86.06903,
+    "name": "Peru 2A \u00a9"
+  },
+  "pike": {
+    "address": "Pike High School, Robin Run Trail, Legendary Hills, Indianapolis, Pike Township, Marion County, Indiana, 46254, United States",
+    "lat": 39.8756,
+    "lng": -86.25444,
+    "name": "Pike"
+  },
+  "pike4a": {
+    "address": "Pike, Boone County, Indiana, United States",
+    "lat": 40.12421,
+    "lng": -86.48195,
+    "name": "Pike 4A \u00a9"
+  },
+  "pikecentral": {
+    "address": "Pike Central High School, East County Road 75 North, Pike County, Indiana, 47598, United States",
+    "lat": 38.43278,
+    "lng": -87.24128,
+    "name": "Pike Central"
+  },
+  "pioneer": {
+    "address": "Pioneer Junior-Senior High School, Kramer Street, Royal Center, Cass County, Indiana, 46978, United States",
+    "lat": 40.86079,
+    "lng": -86.49371,
+    "name": "Pioneer"
+  },
+  "pioneer1a": {
+    "address": "Pioneer, Wabash County, Indiana, 46970, United States",
+    "lat": 40.73782,
+    "lng": -85.89554,
+    "name": "Pioneer 1A \u00a9"
+  },
+  "plainfield": {
+    "address": "Plainfield High School, 1, Red Pride Drive, Plainfield, Hendricks County, Indiana, 46168, United States",
+    "lat": 39.68214,
+    "lng": -86.37855,
+    "name": "Plainfield"
+  },
+  "plainfield4a": {
+    "address": "Plainfield, Hendricks County, Indiana, 46168, United States",
+    "lat": 39.70387,
+    "lng": -86.39948,
+    "name": "Plainfield 4A \u00a9"
+  },
+  "plymouth": {
+    "address": "Plymouth High School, Berkley Street, Plymouth, Marshall County, Indiana, 46563, United States",
+    "lat": 41.34772,
+    "lng": -86.30072,
+    "name": "Plymouth"
+  },
+  "plymouth3a": {
+    "address": "Plymouth, Marshall County, Indiana, 46563, United States",
+    "lat": 41.34366,
+    "lng": -86.30973,
+    "name": "Plymouth 3A \u00a9"
+  },
+  "portage": {
+    "address": "Portage High School, 6450, Roswell Drive, Portage, Porter County, Indiana, 46368, United States",
+    "lat": 41.55398,
+    "lng": -87.16825,
+    "name": "Portage"
+  },
+  "portage4a": {
+    "address": "Portage, Porter County, Indiana, United States",
+    "lat": 41.57587,
+    "lng": -87.17615,
+    "name": "Portage 4A \u00a9"
+  },
+  "prairieheights": {
+    "address": "Prairie Heights High School, South 1150 East, Elmira, LaGrange County, Indiana, 46761, United States",
+    "lat": 41.63943,
+    "lng": -85.20028,
+    "name": "Prairie Heights"
+  },
+  "princeton": {
+    "address": "Princeton Community High School, East Emerson Street, Princeton, Gibson County, Indiana, 47670, United States",
+    "lat": 38.35669,
+    "lng": -87.56333,
+    "name": "Princeton"
+  },
+  "princeton3a": {
+    "address": "Princeton, Gibson County, Indiana, 47670, United States",
+    "lat": 38.35544,
+    "lng": -87.5678,
+    "name": "Princeton 3A \u00a9"
+  },
+  "providence": {
+    "address": "Our Lady of Providence High School, Gutford Road, Clarksville, Clark County, Indiana, 47129, United States",
+    "lat": 38.30684,
+    "lng": -85.78333,
+    "name": "Providence"
+  },
+  "providencecristorey": {
+    "address": "Providence Cristo Rey High School, West Ohio Street, Mount Jackson, Indianapolis, Wayne Township, Marion County, Indiana, 46222, United States",
+    "lat": 39.76742,
+    "lng": -86.20222,
+    "name": "Providence Cristo Rey"
+  },
+  "purdueenglewood": {
+    "address": "Purdue Polytechnic High School, South Gray Street, Englewood, Near Eastside, Indianapolis, Center Township, Marion County, Indiana, 46201, United States",
+    "lat": 39.76804,
+    "lng": -86.11193,
+    "name": "Purdue Englewood"
+  },
+  "randolphsouthern": {
+    "address": "Randolph Southern Junior-Senior High School, Enterprise Street, Lynn, Randolph County, Indiana, 47355, United States",
+    "lat": 40.05171,
+    "lng": -84.94552,
+    "name": "Randolph Southern"
+  },
+  "rensselaercentral": {
+    "address": "Rensselaer Central High School, 1106, East Grace Street, Rensselaer, Jasper County, Indiana, 47978, United States",
+    "lat": 40.93459,
+    "lng": -87.13639,
+    "name": "Rensselaer Central"
+  },
+  "richmond": {
+    "address": "Richmond High School, 380, Hub Etchinson Parkway, Richmond, Wayne County, Indiana, 47374, United States",
+    "lat": 39.82233,
+    "lng": -84.90223,
+    "name": "Richmond"
+  },
+  "richmond4a": {
+    "address": "Richmond, Wayne County, Indiana, 47374, United States",
+    "lat": 39.82869,
+    "lng": -84.88985,
+    "name": "Richmond 4A \u00a9"
+  },
+  "risingsun": {
+    "address": "Rising Sun High School, 210, South Henrietta Street, Rising Sun, Ohio County, Indiana, 47040, United States",
+    "lat": 38.94998,
+    "lng": -84.86004,
+    "name": "Rising Sun"
+  },
+  "risingsun1a": {
+    "address": "Rising Sun, Ohio County, Indiana, United States",
+    "lat": 38.9495,
+    "lng": -84.85384,
+    "name": "Rising Sun 1A \u00a9"
+  },
+  "riverforest": {
+    "address": "River Forest, Madison County, Indiana, United States",
+    "lat": 40.1104,
+    "lng": -85.72911,
+    "name": "River Forest"
+  },
+  "riverforest3a": {
+    "address": "River Forest, Madison County, Indiana, United States",
+    "lat": 40.1104,
+    "lng": -85.72911,
+    "name": "River Forest 3A \u00a9"
+  },
+  "rochester": {
+    "address": "Rochester High School Drive, Rochester, Fulton County, Indiana, 46975, United States",
+    "lat": 41.05688,
+    "lng": -86.22415,
+    "name": "Rochester"
+  },
+  "rochester2a": {
+    "address": "Rochester, Fulton County, Indiana, 46975, United States",
+    "lat": 41.06488,
+    "lng": -86.216,
+    "name": "Rochester 2A \u00a9"
+  },
+  "rockcreekacademy": {
+    "address": "Rock Creek Community Academy, Diefenbach Road, Speed, Clark County, Indiana, 47172, United States",
+    "lat": 38.40548,
+    "lng": -85.73964,
+    "name": "Rock Creek Academy"
+  },
+  "rossville": {
+    "address": "Rossville Middle/High School, Robert Egly Drive, Clinton County, Indiana, 46065, United States",
+    "lat": 40.41416,
+    "lng": -86.59761,
+    "name": "Rossville"
+  },
+  "rossville1a": {
+    "address": "Rossville, Clinton County, Indiana, United States",
+    "lat": 40.41698,
+    "lng": -86.59472,
+    "name": "Rossville 1A \u00a9"
+  },
+  "rushville": {
+    "address": "Rushville Consolidated High School, West 12th Street, Rushville, Rush County, Indiana, 46173, United States",
+    "lat": 39.62094,
+    "lng": -85.44882,
+    "name": "Rushville"
+  },
+  "rushville3a": {
+    "address": "Rushville, Rush County, Indiana, 46173, United States",
+    "lat": 39.60805,
+    "lng": -85.44537,
+    "name": "Rushville 3A \u00a9"
+  },
+  "salem": {
+    "address": "New Salem Elementary and Junior High School, US 52, New Salem, Rush County, Indiana, United States",
+    "lat": 39.54421,
+    "lng": -85.35997,
+    "name": "Salem"
+  },
+  "salem2a": {
+    "address": "Salem, Washington County, Indiana, 47167, United States",
+    "lat": 38.60561,
+    "lng": -86.10109,
+    "name": "Salem 2A \u00a9"
+  },
+  "scottsburg": {
+    "address": "Scottsburg High School, 500, South Gardner Street, Scottsburg, Scott County, Indiana, 47170, United States",
+    "lat": 38.68064,
+    "lng": -85.7809,
+    "name": "Scottsburg"
+  },
+  "scottsburg3a": {
+    "address": "Scottsburg, Scott County, Indiana, United States",
+    "lat": 38.68561,
+    "lng": -85.77025,
+    "name": "Scottsburg 3A \u00a9"
+  },
+  "seeger": {
+    "address": "Seeger Memorial Junior-Senior High School, West 100 South, Warren County, Indiana, 47993, United States",
+    "lat": 40.29899,
+    "lng": -87.38902,
+    "name": "Seeger"
+  },
+  "seeger2a": {
+    "address": "Seeger Street, Indianapolis, Franklin Township, Marion County, Indiana, 44623, United States",
+    "lat": 39.71044,
+    "lng": -86.0384,
+    "name": "Seeger 2A \u00a9"
+  },
+  "setoncatholic": {
+    "address": "Seton Catholic High School, South 5th Street, Richmond, Wayne County, Indiana, 47374, United States",
+    "lat": 39.825,
+    "lng": -84.89551,
+    "name": "Seton Catholic"
+  },
+  "sevenoaks": {
+    "address": "Seven Oaks, Lawrence, Lawrence Township, Marion County, Indiana, United States",
+    "lat": 39.88492,
+    "lng": -85.95358,
+    "name": "Seven Oaks"
+  },
+  "sevenoaks1a": {
+    "address": "Seven Oaks, Lawrence, Lawrence Township, Marion County, Indiana, United States",
+    "lat": 39.88492,
+    "lng": -85.95358,
+    "name": "Seven Oaks 1A \u00a9"
+  },
+  "seymour": {
+    "address": "Seymour High School, 1350, West 2nd Street, Sunset Parkway, Seymour, Jackson County, Indiana, 47274, United States",
+    "lat": 38.95502,
+    "lng": -85.90699,
+    "name": "Seymour"
+  },
+  "seymour4a": {
+    "address": "Seymour, Jackson County, Indiana, United States",
+    "lat": 38.95922,
+    "lng": -85.89025,
+    "name": "Seymour 4A \u00a9"
+  },
+  "shakamak": {
+    "address": "Shakamak High School, Shakamak School Road, Greene County, Indiana, 47438, United States",
+    "lat": 39.15981,
+    "lng": -87.21257,
+    "name": "Shakamak"
+  },
+  "shakamak1a": {
+    "address": "Shakamak Way, Wolf Run, Indianapolis, Franklin Township, Marion County, Indiana, 46239, United States",
+    "lat": 39.69743,
+    "lng": -85.98344,
+    "name": "Shakamak 1A \u00a9"
+  },
+  "shawememorial": {
+    "address": "Shawe Memorial High School, West State Street, North Madison, Madison, Jefferson County, Indiana, 47250, United States",
+    "lat": 38.75812,
+    "lng": -85.38829,
+    "name": "Shawe Memorial"
+  },
+  "shelbyville": {
+    "address": "Shelbyville High School, 2003, South Miller Street, Shelbyville, Shelby County, Indiana, 46176, United States",
+    "lat": 39.50613,
+    "lng": -85.78855,
+    "name": "Shelbyville"
+  },
+  "shelbyville3a": {
+    "address": "Shelbyville, Shelby County, Indiana, United States",
+    "lat": 39.52144,
+    "lng": -85.77692,
+    "name": "Shelbyville 3A \u00a9"
+  },
+  "shenandoah": {
+    "address": "Shenandoah Middle and High Schools, North Raider Road, Henry County, Indiana, 47356, United States",
+    "lat": 40.00687,
+    "lng": -85.52575,
+    "name": "Shenandoah"
+  },
+  "shenandoah2a": {
+    "address": "Shenandoah Court, Indianapolis, Warren Township, Marion County, Indiana, 46229, United States",
+    "lat": 39.79357,
+    "lng": -86.00337,
+    "name": "Shenandoah 2A \u00a9"
+  },
+  "sheridan": {
+    "address": "Sheridan, Hamilton County, Indiana, 46069, United States",
+    "lat": 40.13497,
+    "lng": -86.22027,
+    "name": "Sheridan"
+  },
+  "sheridan2a": {
+    "address": "Sheridan, Hamilton County, Indiana, 46069, United States",
+    "lat": 40.13497,
+    "lng": -86.22027,
+    "name": "Sheridan 2A \u00a9"
+  },
+  "shoals": {
+    "address": "Shoals Community High School, US 50, Shoals, Martin County, Indiana, 47581, United States",
+    "lat": 38.66658,
+    "lng": -86.77749,
+    "name": "Shoals"
+  },
+  "shoals1a": {
+    "address": "Shoals, Martin County, Indiana, 47581, United States",
+    "lat": 38.66644,
+    "lng": -86.79111,
+    "name": "Shoals 1A \u00a9"
+  },
+  "silvercreek": {
+    "address": "Silver Creek High School, 557, Renz Avenue, Sellersburg, Clark County, Indiana, 47172, United States",
+    "lat": 38.40767,
+    "lng": -85.75529,
+    "name": "Silver Creek"
+  },
+  "silvercreek3a": {
+    "address": "Silver Creek, Union County, Indiana, 47353, United States",
+    "lat": 39.54541,
+    "lng": -84.94388,
+    "name": "Silver Creek 3A \u00a9"
+  },
+  "southadams": {
+    "address": "South Adams Junior/Senior High School, Starfire Way, Berne, Adams County, Indiana, 46711, United States",
+    "lat": 40.6459,
+    "lng": -84.96058,
+    "name": "South Adams"
+  },
+  "southadams2a": {
+    "address": "South Adams Street, Bloomington, Monroe County, Indiana, 47403, United States",
+    "lat": 39.14008,
+    "lng": -86.5563,
+    "name": "South Adams 2A \u00a9"
+  },
+  "southbendstjoseph": {
+    "address": "Murphy USA, 3665, Portage Road, South Bend, Saint Joseph County, Indiana, 46628, United States",
+    "lat": 41.72668,
+    "lng": -86.29075,
+    "name": "South Bend St. Joseph"
+  },
+  "southbendstjoseph4a": {
+    "address": "South Bend, Saint Joseph County, Indiana, United States",
+    "lat": 41.68338,
+    "lng": -86.25001,
+    "name": "South Bend St. Joseph 4A \u00a9"
+  },
+  "southbendwashington": {
+    "address": "South Bend, 2702, West Washington Street, South Bend, Saint Joseph County, Indiana, 46628, United States",
+    "lat": 41.67826,
+    "lng": -86.2874,
+    "name": "South Bend Washington"
+  },
+  "southcentralelizabeth": {
+    "address": "South Central Jr-Sr High School, 6675, SR 11, Elizabeth, Harrison County, Indiana, 47117, United States",
+    "lat": 38.08175,
+    "lng": -86.00107,
+    "name": "South Central (Elizabeth)"
+  },
+  "southcentralunionmills": {
+    "address": "South Central Junior-Senior High School, 9808, South 600 West, LaPorte County, Indiana, 46382, United States",
+    "lat": 41.46442,
+    "lng": -86.81705,
+    "name": "South Central (Union Mills)"
+  },
+  "southdearborn": {
+    "address": "South Dearborn High School, 5770, Highlander Place, Aurora, Hogan Township, Dearborn County, Indiana, 47001, United States",
+    "lat": 39.06385,
+    "lng": -84.9292,
+    "name": "South Dearborn"
+  },
+  "southdearborn3a": {
+    "address": "South Dearborn Street, Indianapolis, Perry Township, Marion County, Indiana, 46107, United States",
+    "lat": 39.71148,
+    "lng": -86.10889,
+    "name": "South Dearborn 3A \u00a9"
+  },
+  "southdecatur": {
+    "address": "FedEx South Ramp, Old High School Road, Indianapolis, Decatur Township, Marion County, Indiana, 46251, United States",
+    "lat": 39.71746,
+    "lng": -86.27299,
+    "name": "South Decatur"
+  },
+  "southdecatur1a": {
+    "address": "South Decatur Street, Hobart, Hobart Township, Lake County, Indiana, 46342, United States",
+    "lat": 41.51995,
+    "lng": -87.27544,
+    "name": "South Decatur 1A \u00a9"
+  },
+  "southernwells": {
+    "address": "Southern Wells Community Schools, 9120, South 300 West, Poneto, Wells County, Indiana, 46781, United States",
+    "lat": 40.60917,
+    "lng": -85.28144,
+    "name": "Southern Wells"
+  },
+  "southknox": {
+    "address": "South Knox Junior and Senior High School, State Road 61, Vincennes, Knox County, Indiana, United States",
+    "lat": 38.63588,
+    "lng": -87.42141,
+    "name": "South Knox"
+  },
+  "southknox2a": {
+    "address": "South Knox Street, Lake Station, Hobart Township, Lake County, Indiana, 46405, United States",
+    "lat": 41.59288,
+    "lng": -87.2574,
+    "name": "South Knox 2A \u00a9"
+  },
+  "southmont": {
+    "address": "Southmont Street, Montgomery County, Indiana, 47965, United States",
+    "lat": 39.94859,
+    "lng": -86.90612,
+    "name": "Southmont"
+  },
+  "southmont2a": {
+    "address": "Southmont Street, Montgomery County, Indiana, 47965, United States",
+    "lat": 39.94859,
+    "lng": -86.90612,
+    "name": "Southmont 2A \u00a9"
+  },
+  "southnewton": {
+    "address": "South Newton Senior High School, 13102, South 50 East, Newton County, Indiana, 47922, United States",
+    "lat": 40.80719,
+    "lng": -87.38462,
+    "name": "South Newton"
+  },
+  "southnewton1a": {
+    "address": "South Newton Street, Jasper, Dubois County, Indiana, 47546, United States",
+    "lat": 38.37298,
+    "lng": -86.92567,
+    "name": "South Newton 1A \u00a9"
+  },
+  "southport": {
+    "address": "Southport High School, East Banta Road, Indianapolis, Perry Township, Marion County, Indiana, 46227, United States",
+    "lat": 39.67116,
+    "lng": -86.14221,
+    "name": "Southport"
+  },
+  "southputnam": {
+    "address": "South Putnam High School, Central Elementary Access Road, Putnam County, Indiana, United States",
+    "lat": 39.58306,
+    "lng": -86.81583,
+    "name": "South Putnam"
+  },
+  "southputnam2a": {
+    "address": "South Putnam Street, Lake Station, Hobart Township, Lake County, Indiana, 46405, United States",
+    "lat": 41.57222,
+    "lng": -87.24273,
+    "name": "South Putnam 2A \u00a9"
+  },
+  "southridge": {
+    "address": "Southridge High School, 1110, South Main Street, Huntingburg, Dubois County, Indiana, 47546, United States",
+    "lat": 38.2755,
+    "lng": -86.96377,
+    "name": "Southridge"
+  },
+  "southridge3a": {
+    "address": "Southridge Court, Southport, Perry Township, Marion County, Indiana, 46227, United States",
+    "lat": 39.65439,
+    "lng": -86.11703,
+    "name": "Southridge 3A \u00a9"
+  },
+  "southripley": {
+    "address": "South Ripley High School, 1589, South Benham Road, South Ripley Estates, Versailles, Ripley County, Indiana, 0, United States",
+    "lat": 39.05092,
+    "lng": -85.24912,
+    "name": "South Ripley"
+  },
+  "southripley2a": {
+    "address": "South Ripley Estates, Versailles, Ripley County, Indiana, United States",
+    "lat": 39.05979,
+    "lng": -85.25445,
+    "name": "South Ripley 2A \u00a9"
+  },
+  "southspencer": {
+    "address": "South Spencer Avenue, Christian Park, Indianapolis, Warren Township, Marion County, Indiana, 46129, United States",
+    "lat": 39.75858,
+    "lng": -86.08,
+    "name": "South Spencer"
+  },
+  "southspencer2a": {
+    "address": "South Spencer Avenue, Irvington, Indianapolis, Warren Township, Marion County, Indiana, 46129, United States",
+    "lat": 39.76223,
+    "lng": -86.08003,
+    "name": "South Spencer 2A \u00a9"
+  },
+  "southvermillion": {
+    "address": "South Vermillion Street, Newport, Vermillion County, Indiana, 47966, United States",
+    "lat": 39.88461,
+    "lng": -87.40963,
+    "name": "South Vermillion"
+  },
+  "southvermillion2a": {
+    "address": "South Vermillion Street, Newport, Vermillion County, Indiana, 47966, United States",
+    "lat": 39.88461,
+    "lng": -87.40963,
+    "name": "South Vermillion 2A \u00a9"
+  },
+  "southwesternhanover": {
+    "address": "Southwestern High School, Knowledge Court, Hanover, Jefferson County, Indiana, 47243, United States",
+    "lat": 38.71034,
+    "lng": -85.47329,
+    "name": "Southwestern (Hanover)"
+  },
+  "southwood": {
+    "address": "Southwood Junior-Senior High School, East 600 South, Wabash County, Indiana, 46992, United States",
+    "lat": 40.74009,
+    "lng": -85.78071,
+    "name": "Southwood"
+  },
+  "southwood1a": {
+    "address": "Southwood, Vigo County, Indiana, 47802, United States",
+    "lat": 39.40309,
+    "lng": -87.40169,
+    "name": "Southwood 1A \u00a9"
+  },
+  "speedway": {
+    "address": "Speedway Senior High School, West 25th Street, Speedway, Wayne Township, Marion County, Indiana, 46224, United States",
+    "lat": 39.79995,
+    "lng": -86.25574,
+    "name": "Speedway"
+  },
+  "speedway3a": {
+    "address": "Speedway, Wayne Township, Marion County, Indiana, 46224, United States",
+    "lat": 39.78812,
+    "lng": -86.24071,
+    "name": "Speedway 3A \u00a9"
+  },
+  "springsvalley": {
+    "address": "Springs Valley Schools, West College Street, French Lick, Orange County, Indiana, 47432, United States",
+    "lat": 38.55056,
+    "lng": -86.61551,
+    "name": "Springs Valley"
+  },
+  "springsvalley1a": {
+    "address": "Valley Springs Boulevard, Walnut Hills, Fishers, Hamilton County, Indiana, 46037, United States",
+    "lat": 39.94801,
+    "lng": -85.99521,
+    "name": "Springs Valley 1A \u00a9"
+  },
+  "stthomasmore": {
+    "address": "St. Thomas More University Parish, 1200, Oakland Avenue, Indiana, Indiana County, Pennsylvania, 15701, United States",
+    "lat": 40.61767,
+    "lng": -79.16289,
+    "name": "St. Thomas More"
+  },
+  "sullivan": {
+    "address": "Sullivan High School, 902, North Section Street, Sullivan, Sullivan County, Indiana, 47882, United States",
+    "lat": 39.10469,
+    "lng": -87.41131,
+    "name": "Sullivan"
+  },
+  "sullivan2a": {
+    "address": "Sullivan, Sullivan County, Indiana, 47882, United States",
+    "lat": 39.09526,
+    "lng": -87.40778,
+    "name": "Sullivan 2A \u00a9"
+  },
+  "switzerlandcounty": {
+    "address": "Switzerland County High School, West Main Street, Vevay, Switzerland County, Indiana, 41045, United States",
+    "lat": 38.74132,
+    "lng": -85.07969,
+    "name": "Switzerland County"
+  },
+  "tabernaclechristian": {
+    "address": "Christian Tabernacle, 4007, North Sherman Drive, Indianapolis, Washington Township, Marion County, Indiana, 46226, United States",
+    "lat": 39.8296,
+    "lng": -86.10189,
+    "name": "Tabernacle Christian"
+  },
+  "taylor": {
+    "address": "Taylor Junior-Senior High School, 300 S, Center, Howard County, Indiana, 46902, United States",
+    "lat": 40.43545,
+    "lng": -86.05471,
+    "name": "Taylor"
+  },
+  "taylor2a": {
+    "address": "Taylor, Shadeland, Tippecanoe County, Indiana, 47909, United States",
+    "lat": 40.34031,
+    "lng": -86.93362,
+    "name": "Taylor 2A \u00a9"
+  },
+  "tba": {
+    "address": "Mirror Lake, Fort Wayne, Allen County, Indiana, United States",
+    "lat": 41.0869,
+    "lng": -85.17469,
+    "name": "TBA"
+  },
+  "tecumseh": {
+    "address": "Tecumseh High School, West 4th Street, Lynnville, Warrick County, Indiana, 47619, United States",
+    "lat": 38.20199,
+    "lng": -87.29168,
+    "name": "Tecumseh"
+  },
+  "tecumseh1a": {
+    "address": "Tecumseh, Vigo County, Indiana, 47880, United States",
+    "lat": 39.56309,
+    "lng": -87.42169,
+    "name": "Tecumseh 1A \u00a9"
+  },
+  "tellcity": {
+    "address": "Tell City High School, 15th Street, Tell City, Perry County, Indiana, 47586, United States",
+    "lat": 37.95455,
+    "lng": -86.76219,
+    "name": "Tell City"
+  },
+  "tellcity2a": {
+    "address": "Tell City, Perry County, Indiana, United States",
+    "lat": 37.95085,
+    "lng": -86.7697,
+    "name": "Tell City 2A \u00a9"
+  },
+  "terrehautenorth": {
+    "address": "Terre Haute, North 6th Street, Terre Haute, Vigo County, Indiana, 47807, United States",
+    "lat": 39.47549,
+    "lng": -87.40997,
+    "name": "Terre Haute North"
+  },
+  "terrehautesouth": {
+    "address": "Ivy Tech Community College - Terre Haute, 8000, South Education Drive, Youngstown, Terre Haute, Vigo County, Indiana, 47802, United States",
+    "lat": 39.37061,
+    "lng": -87.39238,
+    "name": "Terre Haute South"
+  },
+  "tippecanoevalley": {
+    "address": "Tippecanoe Valley Woods, Kosciusko County, Indiana, United States",
+    "lat": 41.1089,
+    "lng": -86.04272,
+    "name": "Tippecanoe Valley"
+  },
+  "tipton": {
+    "address": "Tipton High School, 619, South Main Street, Tipton, Tipton County, Indiana, 46072, United States",
+    "lat": 40.27343,
+    "lng": -86.04004,
+    "name": "Tipton"
+  },
+  "tipton2a": {
+    "address": "Tipton, Tipton County, Indiana, 46072, United States",
+    "lat": 40.28226,
+    "lng": -86.0411,
+    "name": "Tipton 2A \u00a9"
+  },
+  "traderspointchristian": {
+    "address": "Traders Point Christian Church Midtown, 2350, Broad Ripple Avenue, Dawnbury, Indianapolis, Washington Township, Marion County, Indiana, 46220, United States",
+    "lat": 39.86979,
+    "lng": -86.12329,
+    "name": "Traders Point Christian"
+  },
+  "tri": {
+    "address": "Tri Junior-Senior High School, East 700 South, Henry County, Indiana, 47327, United States",
+    "lat": 39.83279,
+    "lng": -85.34895,
+    "name": "Tri"
+  },
+  "tri1a": {
+    "address": "Tri-Lakes, Whitley County, Indiana, United States",
+    "lat": 41.24588,
+    "lng": -85.44192,
+    "name": "Tri 1A \u00a9"
+  },
+  "tricentral": {
+    "address": "Tri Central Junior-Senior High School, West 500 N, Tipton County, Indiana, 46068, United States",
+    "lat": 40.37385,
+    "lng": -86.05424,
+    "name": "Tri-Central"
+  },
+  "tricounty": {
+    "address": "Tri-County Middle-Senior High School, West 100 South, White County, Indiana, 47995, United States",
+    "lat": 40.73479,
+    "lng": -87.08521,
+    "name": "Tri-County"
+  },
+  "trinitylutheran": {
+    "address": "Trinity Lutheran High School, North County Road 875 East, Jackson County, Indiana, 47274, United States",
+    "lat": 38.986,
+    "lng": -85.87773,
+    "name": "Trinity Lutheran"
+  },
+  "triton": {
+    "address": "Triton Central High School, West 600 N, Clover Village, Fairland, Shelby County, Indiana, 46126, United States",
+    "lat": 39.61167,
+    "lng": -85.87355,
+    "name": "Triton"
+  },
+  "triton1a": {
+    "address": "Triton Drive, Bourbon, Marshall County, Indiana, 46504, United States",
+    "lat": 41.30065,
+    "lng": -86.10995,
+    "name": "Triton 1A \u00a9"
+  },
+  "tritoncentral": {
+    "address": "Triton Central High School, West 600 N, Clover Village, Fairland, Shelby County, Indiana, 46126, United States",
+    "lat": 39.61167,
+    "lng": -85.87355,
+    "name": "Triton Central"
+  },
+  "tritownship": {
+    "address": "Tri-Township Water Corporation, State Line Road, Harrison Township, Dearborn County, Indiana, 47060, United States",
+    "lat": 39.22126,
+    "lng": -84.85644,
+    "name": "Tri-Township"
+  },
+  "tritownship1a": {
+    "address": "Tri-City Plaza, Brunswick, Gary, Calumet Township, Lake County, Indiana, United States",
+    "lat": 41.60012,
+    "lng": -87.39108,
+    "name": "Tri-Township 1A \u00a9"
+  },
+  "triwest": {
+    "address": "Tri-West High School, Lebanon Street, Lizton, Hendricks County, Indiana, 46149, United States",
+    "lat": 39.88707,
+    "lng": -86.54251,
+    "name": "Tri-West"
+  },
+  "twinlakes": {
+    "address": "Twin Lakes High School, West Jefferson Street, Monticello, White County, Indiana, 47960, United States",
+    "lat": 40.74183,
+    "lng": -86.77032,
+    "name": "Twin Lakes"
+  },
+  "twinlakes3a": {
+    "address": "Twin Lakes, Marshall County, Indiana, 46563, United States",
+    "lat": 41.30421,
+    "lng": -86.35723,
+    "name": "Twin Lakes 3A \u00a9"
+  },
+  "unioncity": {
+    "address": "Union City Community High School, South Walnut Street, Union City, Randolph County, Indiana, 47390, United States",
+    "lat": 40.20421,
+    "lng": -84.81524,
+    "name": "Union City"
+  },
+  "unioncity1a": {
+    "address": "Union City, Randolph County, Indiana, 47390, United States",
+    "lat": 40.20199,
+    "lng": -84.80913,
+    "name": "Union City 1A \u00a9"
+  },
+  "unioncounty": {
+    "address": "Union County High School, Patriot Boulevard, Liberty, Union County, Indiana, 47353, United States",
+    "lat": 39.63453,
+    "lng": -84.92141,
+    "name": "Union County"
+  },
+  "unioncounty2a": {
+    "address": "West Union County Line Road, Union County, Indiana, 47325, United States",
+    "lat": 39.72379,
+    "lng": -84.99043,
+    "name": "Union County 2A \u00a9"
+  },
+  "unionmodoc": {
+    "address": "Union Elementary School, US 36;SR 1, Modoc, Randolph County, Indiana, 47358, United States",
+    "lat": 40.04725,
+    "lng": -85.14175,
+    "name": "Union (Modoc)"
+  },
+  "university": {
+    "address": "University High School, Towne Meadow Drive, Estates at Towne Meadow, Carmel, Hamilton County, Indiana, 46290, United States",
+    "lat": 39.95423,
+    "lng": -86.21118,
+    "name": "University"
+  },
+  "valparaiso": {
+    "address": "Valparaiso High School, 2727, Lamplight Square, Valparaiso, Porter County, Indiana, 46483, United States",
+    "lat": 41.49299,
+    "lng": -87.0709,
+    "name": "Valparaiso"
+  },
+  "valparaiso4a": {
+    "address": "Valparaiso, Porter County, Indiana, United States",
+    "lat": 41.46726,
+    "lng": -87.06045,
+    "name": "Valparaiso 4A \u00a9"
+  },
+  "victorychristian": {
+    "address": "Victory Christian Academy, Porter County, Indiana, United States",
+    "lat": 41.48661,
+    "lng": -87.00531,
+    "name": "Victory Christian"
+  },
+  "vincenneslincoln": {
+    "address": "Vincennes Lincoln High School, South Middle Hart Street Road, Vincennes, Knox County, Indiana, 47591, United States",
+    "lat": 38.65081,
+    "lng": -87.5001,
+    "name": "Vincennes Lincoln"
+  },
+  "wabash": {
+    "address": "Wabash High School, 580, North Miami Street, Wabash, Wabash County, Indiana, 46992, United States",
+    "lat": 40.80716,
+    "lng": -85.82573,
+    "name": "Wabash"
+  },
+  "wabash2a": {
+    "address": "Wabash, Wabash County, Indiana, 46992, United States",
+    "lat": 40.79782,
+    "lng": -85.82054,
+    "name": "Wabash 2A \u00a9"
+  },
+  "waldron": {
+    "address": "Waldron Junior-Senior High School, East Street, Waldron, Shelby County, Indiana, 46182, United States",
+    "lat": 39.45144,
+    "lng": -85.66053,
+    "name": "Waldron"
+  },
+  "waldron1a": {
+    "address": "Waldron, Shelby County, Indiana, 46182, United States",
+    "lat": 39.45369,
+    "lng": -85.66665,
+    "name": "Waldron 1A \u00a9"
+  },
+  "wapahani": {
+    "address": "Wapahani High School, East 167 South Road, Smithfield, Delaware County, Indiana, 47383, United States",
+    "lat": 40.16758,
+    "lng": -85.26463,
+    "name": "Wapahani"
+  },
+  "wapahani2a": {
+    "address": "White River Wapahani Trail, Indianapolis, Center Township, Marion County, Indiana, 46206, United States",
+    "lat": 39.75065,
+    "lng": -86.17491,
+    "name": "Wapahani 2A \u00a9"
+  },
+  "warrencentral": {
+    "address": "Warren Central High School, East 18th Street, Indianapolis, Warren Township, Marion County, Indiana, 46229, United States",
+    "lat": 39.79261,
+    "lng": -85.9988,
+    "name": "Warren Central"
+  },
+  "warsaw": {
+    "address": "Warsaw Community High School, 1, Tiger Lane, Warsaw, Kosciusko County, Indiana, 46580, United States",
+    "lat": 41.22203,
+    "lng": -85.86606,
+    "name": "Warsaw"
+  },
+  "warsaw4a": {
+    "address": "Warsaw, Kosciusko County, Indiana, United States",
+    "lat": 41.2381,
+    "lng": -85.85305,
+    "name": "Warsaw 4A \u00a9"
+  },
+  "washington": {
+    "address": "Washington High School, Westwood Lane, South Bend, Saint Joseph County, Indiana, 46619, United States",
+    "lat": 41.67583,
+    "lng": -86.31382,
+    "name": "Washington"
+  },
+  "washington3a": {
+    "address": "Washington, Daviess County, Indiana, 47501, United States",
+    "lat": 38.65922,
+    "lng": -87.17279,
+    "name": "Washington 3A \u00a9"
+  },
+  "washingtontwp": {
+    "address": "Washington Township Middle/High School, SR 2, Porter County, Indiana, 46383, United States",
+    "lat": 41.48458,
+    "lng": -86.99419,
+    "name": "Washington Twp."
+  },
+  "washingtontwp1a": {
+    "address": "Washington Township, Indiana County, Pennsylvania, 15732, United States",
+    "lat": 40.71305,
+    "lng": -79.21726,
+    "name": "Washington Twp. 1A \u00a9"
+  },
+  "wawasee": {
+    "address": "Wawasee High School, North Kern Road, Wawasee Village, Syracuse, Kosciusko County, Indiana, 46567, United States",
+    "lat": 41.41853,
+    "lng": -85.75814,
+    "name": "Wawasee"
+  },
+  "wawasee3a": {
+    "address": "Wawasee Village, Syracuse, Kosciusko County, Indiana, 46567, United States",
+    "lat": 41.41449,
+    "lng": -85.74749,
+    "name": "Wawasee 3A \u00a9"
+  },
+  "wesdel": {
+    "address": "Wes-Del Senior High School, North County Road 600 West, Gaston, Delaware County, Indiana, 47342, United States",
+    "lat": 40.27921,
+    "lng": -85.49858,
+    "name": "Wes-Del"
+  },
+  "westcentral": {
+    "address": "West Central High School, County Road 200 South, Pulaski County, Indiana, 46996, United States",
+    "lat": 41.02786,
+    "lng": -86.88937,
+    "name": "West Central"
+  },
+  "westcentral1a": {
+    "address": "West Central, Fort Wayne, Allen County, Indiana, 46802, United States",
+    "lat": 41.07745,
+    "lng": -85.1465,
+    "name": "West Central 1A \u00a9"
+  },
+  "western": {
+    "address": "Western High School, County Road South 600 West, Howard County, Indiana, 46979, United States",
+    "lat": 40.4367,
+    "lng": -86.24222,
+    "name": "Western"
+  },
+  "western3a": {
+    "address": "Western, Warren, Huntington County, Indiana, 46792, United States",
+    "lat": 40.68491,
+    "lng": -85.42827,
+    "name": "Western 3A \u00a9"
+  },
+  "westernboone": {
+    "address": "Western Boone Junior-Senior High School, State Road 32, Shannondale, Boone County, Indiana, 46071, United States",
+    "lat": 40.05674,
+    "lng": -86.61413,
+    "name": "Western Boone"
+  },
+  "westfield": {
+    "address": "Westfield Washington High School, West Hoover Street, Westfield, Hamilton County, Indiana, 46074, United States",
+    "lat": 40.05214,
+    "lng": -86.12921,
+    "name": "Westfield"
+  },
+  "westfield4a": {
+    "address": "Westfield, Hamilton County, Indiana, 46074, United States",
+    "lat": 40.04282,
+    "lng": -86.12749,
+    "name": "Westfield 4A \u00a9"
+  },
+  "westlafayette": {
+    "address": "West Lafayette, Tippecanoe County, Indiana, United States",
+    "lat": 40.42587,
+    "lng": -86.90807,
+    "name": "West Lafayette"
+  },
+  "westlafayette3a": {
+    "address": "West Lafayette, Tippecanoe County, Indiana, United States",
+    "lat": 40.42587,
+    "lng": -86.90807,
+    "name": "West Lafayette 3A \u00a9"
+  },
+  "westnoble": {
+    "address": "West Noble High School, West 500 North, Noble County, Indiana, 46767, United States",
+    "lat": 41.42694,
+    "lng": -85.58128,
+    "name": "West Noble"
+  },
+  "westnoble3a": {
+    "address": "East Haven at Noble West, Noblesville, Hamilton County, Indiana, United States",
+    "lat": 40.01211,
+    "lng": -86.06428,
+    "name": "West Noble 3A \u00a9"
+  },
+  "westview": {
+    "address": "Westview High School, South 600 West, Emma, LaGrange County, Indiana, 46571, United States",
+    "lat": 41.61683,
+    "lng": -85.53957,
+    "name": "Westview"
+  },
+  "westview2a": {
+    "address": "Westview, Steuben County, Indiana, 46747, United States",
+    "lat": 41.58644,
+    "lng": -85.18275,
+    "name": "Westview 2A \u00a9"
+  },
+  "westvigo": {
+    "address": "West Vigo High School, South Thorpe Place, Vigo County, Indiana, 47885, United States",
+    "lat": 39.46097,
+    "lng": -87.48918,
+    "name": "West Vigo"
+  },
+  "westville": {
+    "address": "Westville High School, East Valparaiso Street, Westville, LaPorte County, Indiana, 46391, United States",
+    "lat": 41.54172,
+    "lng": -86.89319,
+    "name": "Westville"
+  },
+  "westville1a": {
+    "address": "Westville, LaPorte County, Indiana, United States",
+    "lat": 41.54632,
+    "lng": -86.89692,
+    "name": "Westville 1A \u00a9"
+  },
+  "westwashington": {
+    "address": "West Washington Junior-Senior High School, School Road, Washington County, Indiana, United States",
+    "lat": 38.58337,
+    "lng": -86.23471,
+    "name": "West Washington"
+  },
+  "westwashington1a": {
+    "address": "West Washington Street, Muncie, Delaware County, Indiana, 47305, United States",
+    "lat": 40.19492,
+    "lng": -85.39189,
+    "name": "West Washington 1A \u00a9"
+  },
+  "wheeler": {
+    "address": "Wheeler High School, West 300 North, Porter County, Indiana, 46385, United States",
+    "lat": 41.47893,
+    "lng": -87.17864,
+    "name": "Wheeler"
+  },
+  "wheeler2a": {
+    "address": "Wheeler, Portage, Porter County, Indiana, 46393, United States",
+    "lat": 41.5117,
+    "lng": -87.1792,
+    "name": "Wheeler 2A \u00a9"
+  },
+  "whiteland": {
+    "address": "Whiteland Community High School, Whiteland Road, West Whiteland, Whiteland, Johnson County, Indiana, 46184, United States",
+    "lat": 39.55128,
+    "lng": -86.08429,
+    "name": "Whiteland"
+  },
+  "whiteland4a": {
+    "address": "Whiteland, Johnson County, Indiana, 46184, United States",
+    "lat": 39.55005,
+    "lng": -86.07971,
+    "name": "Whiteland 4A \u00a9"
+  },
+  "whiterivervalley": {
+    "address": "White River Valley High School, 5644, 3rd Street, Switz City, Greene County, Indiana, 47465, United States",
+    "lat": 39.03547,
+    "lng": -87.04774,
+    "name": "White River Valley"
+  },
+  "whiting": {
+    "address": "Whiting Junior-Senior High School, 1751, Oliver Street, Whiting, North Township, Lake County, Indiana, 46394, United States",
+    "lat": 41.68117,
+    "lng": -87.49403,
+    "name": "Whiting"
+  },
+  "whiting2a": {
+    "address": "Whiting, North Township, Lake County, Indiana, 46394, United States",
+    "lat": 41.67976,
+    "lng": -87.49446,
+    "name": "Whiting 2A \u00a9"
+  },
+  "whitko": {
+    "address": "Whitko Jr/Sr High School, 1, West Wayne Street, South Whitley, Whitley County, Indiana, 46787, United States",
+    "lat": 41.08282,
+    "lng": -85.63557,
+    "name": "Whitko"
+  },
+  "winamac": {
+    "address": "Winamac Community Junior and Senior High School, School Drive, Winamac, Pulaski County, Indiana, 46996, United States",
+    "lat": 41.04578,
+    "lng": -86.59567,
+    "name": "Winamac"
+  },
+  "winamac2a": {
+    "address": "Winamac, Pulaski County, Indiana, United States",
+    "lat": 41.05143,
+    "lng": -86.60306,
+    "name": "Winamac 2A \u00a9"
+  },
+  "winchester": {
+    "address": "Winchester Community High School, 700, North Union Street, Winchester, Randolph County, Indiana, 47394, United States",
+    "lat": 40.18113,
+    "lng": -84.9749,
+    "name": "Winchester"
+  },
+  "winchester2a": {
+    "address": "Winchester, Randolph County, Indiana, United States",
+    "lat": 40.17199,
+    "lng": -84.98135,
+    "name": "Winchester 2A \u00a9"
+  },
+  "woodlan": {
+    "address": "Woodlan Jr/Sr High School, 17215, Woodburn Road, Allen County, Indiana, 46797, United States",
+    "lat": 41.12438,
+    "lng": -84.91864,
+    "name": "Woodlan"
+  },
+  "woodmemorial": {
+    "address": "Waldo J Wood Memorial High School, South Franklin Street, Oakland City, Gibson County, Indiana, 47660, United States",
+    "lat": 38.33037,
+    "lng": -87.3516,
+    "name": "Wood Memorial"
+  },
+  "yorktown": {
+    "address": "Yorktown High School, South Tiger Drive, Yorktown, Delaware County, Indiana, 47396, United States",
+    "lat": 40.18301,
+    "lng": -85.49389,
+    "name": "Yorktown"
+  },
+  "yorktown3a": {
+    "address": "Yorktown, Delaware County, Indiana, 47396, United States",
+    "lat": 40.17365,
+    "lng": -85.49414,
+    "name": "Yorktown 3A \u00a9"
+  },
+  "zionsville": {
+    "address": "Zionsville Community High School, Benderfield Drive, Zionsville, Boone County, Indiana, 46077, United States",
+    "lat": 39.95994,
+    "lng": -86.27241,
+    "name": "Zionsville"
+  },
+  "zionsville4a": {
+    "address": "Zionsville, Boone County, Indiana, 46077, United States",
+    "lat": 39.95072,
+    "lng": -86.2617,
+    "name": "Zionsville 4A \u00a9"
+  }
+}
