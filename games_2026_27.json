@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:31:58.519675Z",
+  "last_updated": "2026-12-18T22:23:02.633928Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4342,
@@ -10334,9 +10334,9 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
-      "time": "1:30 PM",
+      "away": "North Newton",
+      "home": "North Montgomery",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10646,8 +10646,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -12990,19 +12990,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Tri-West",
-      "home": "Norwell",
-      "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Pendleton Heights",
       "home": "Norwell",
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Tri-West",
+      "home": "Norwell",
+      "time": "4:15 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
