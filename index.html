@@ -1,13 +1,3 @@
-Here is your complete, ready-to-paste **`index.html`** file with **inline final scores** next to each school name.
-
-### What changed:
-
-* Added a `parseResult(resultStr, awayName, homeName)` helper that automatically reads final score strings from `games_2026_27.json` (like `"Fishers 72, Carmel 60"`, `"72-60"`, or `"W 72-60"`) and splits out each team's individual score and winner.
-* **Game Cards & Map Popups:** When a game has a final score, each team's score now displays right on the **same line as the school name** on the far right, with the **winning team bolded** and highlighted.
-* If a score string can't be split into individual team scores, it falls back cleanly to showing the raw result string without breaking the layout.
-
-Replace everything in **`index.html`** with this code, click **Commit changes** twice, wait ~30 seconds, and hard-refresh (`Ctrl + Shift + R` or `Cmd + Shift + R`):
-
 ```html
 <!DOCTYPE html>
 <html lang="en">
