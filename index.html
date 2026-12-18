@@ -628,9 +628,19 @@
       "1A": "bg-amber-100 text-[#B45309] border-amber-200"
     };
 
+    // Dynamic current local date helper (YYYY-MM-DD)
+    function getLocalTodayStr() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
     // State
-    let selectedDate = "2026-12-17";
-    let activeMonthKey = "2026-12";
+    const TODAY_STR = getLocalTodayStr();
+    let selectedDate = TODAY_STR;
+    let activeMonthKey = TODAY_STR.slice(0, 7);
     let selectedConference = "All";
     let selectedSchool = "All";
     let searchQuery = "";
@@ -792,7 +802,7 @@
         const dateStr = `${meta.year}-${mm}-${dd}`;
         const count = GAMES.filter(g => g.date === dateStr).length;
         const isSelected = dateStr === selectedDate;
-        const isToday = dateStr === "2026-12-17";
+        const isToday = dateStr === TODAY_STR;
 
         const cell = document.createElement("button");
         cell.className = `h-10 sm:h-11 rounded-lg border flex flex-col items-center justify-center relative transition cursor-pointer ${
@@ -1126,8 +1136,8 @@
       });
 
       document.getElementById("todayDateBtn").addEventListener("click", () => {
-        selectedDate = "2026-12-17";
-        activeMonthKey = "2026-12";
+        selectedDate = TODAY_STR;
+        activeMonthKey = TODAY_STR.slice(0, 7);
         document.getElementById("nativeDatePicker").value = selectedDate;
         updateUI();
       });
@@ -1205,6 +1215,7 @@
 
     // Boot
     window.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("nativeDatePicker").value = selectedDate;
       populateDropdowns();
       initMap();
       bindEvents();
