@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:15:01.373094Z",
+  "last_updated": "2026-12-18T14:15:22.787835Z",
   "source": "https://scoreboard.homestead.com/files/boysscores1.htm",
   "count": 11,
   "games": [
@@ -10,7 +10,7 @@
       "time": "FINAL",
       "result": "76-29",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.372986Z"
+      "scraped_at": "2026-12-18T14:15:22.787696Z"
     },
     {
       "date": "2026-12-17",
@@ -19,7 +19,7 @@
       "time": "FINAL",
       "result": "55-43",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373001Z"
+      "scraped_at": "2026-12-18T14:15:22.787712Z"
     },
     {
       "date": "2026-12-17",
@@ -28,7 +28,7 @@
       "time": "FINAL",
       "result": "70-39",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373007Z"
+      "scraped_at": "2026-12-18T14:15:22.787721Z"
     },
     {
       "date": "2026-12-17",
@@ -37,7 +37,7 @@
       "time": "FINAL",
       "result": "54-43",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373026Z"
+      "scraped_at": "2026-12-18T14:15:22.787730Z"
     },
     {
       "date": "2026-12-17",
@@ -46,7 +46,7 @@
       "time": "FINAL",
       "result": "60-32",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373034Z"
+      "scraped_at": "2026-12-18T14:15:22.787739Z"
     },
     {
       "date": "2026-12-17",
@@ -55,7 +55,7 @@
       "time": "FINAL",
       "result": "54-26",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373040Z"
+      "scraped_at": "2026-12-18T14:15:22.787748Z"
     },
     {
       "date": "2026-12-17",
@@ -64,7 +64,7 @@
       "time": "FINAL",
       "result": "70-50",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373050Z"
+      "scraped_at": "2026-12-18T14:15:22.787761Z"
     },
     {
       "date": "2026-12-17",
@@ -73,7 +73,7 @@
       "time": "FINAL",
       "result": "79-63",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373057Z"
+      "scraped_at": "2026-12-18T14:15:22.787774Z"
     },
     {
       "date": "2026-12-17",
@@ -82,7 +82,7 @@
       "time": "FINAL",
       "result": "74-49",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373063Z"
+      "scraped_at": "2026-12-18T14:15:22.787788Z"
     },
     {
       "date": "2026-12-17",
@@ -91,7 +91,7 @@
       "time": "FINAL",
       "result": "93-31",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373069Z"
+      "scraped_at": "2026-12-18T14:15:22.787801Z"
     },
     {
       "date": "2026-12-17",
@@ -100,7 +100,7 @@
       "time": "FINAL",
       "result": "70-44",
       "tag": "Live Sync",
-      "scraped_at": "2026-12-18T14:15:01.373074Z"
+      "scraped_at": "2026-12-18T14:15:22.787812Z"
     }
   ]
 }
