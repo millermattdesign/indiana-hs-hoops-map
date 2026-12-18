@@ -81,11 +81,11 @@
       font-size: 11px;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
-    .gym-marker.ranked-pin {
+    .gym-marker.top-matchup-pin {
       border: 3px solid #FBBF24;
-      box-shadow: 0 0 0 2px rgba(180, 83, 9, 0.35), 0 5px 14px rgba(15, 23, 42, 0.45);
+      box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.4), 0 5px 14px rgba(15, 23, 42, 0.45);
     }
-    .gym-marker .rank-star {
+    .gym-marker .top-badge {
       position: absolute;
       top: -6px;
       right: -6px;
@@ -101,6 +101,11 @@
       font-size: 9px;
       line-height: 1;
       box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+    .gym-marker.tourney-pin .top-badge {
+      transform: rotate(-45deg);
+      top: -8px;
+      right: -8px;
     }
     .gym-marker:hover {
       transform: scale(1.2);
@@ -122,11 +127,6 @@
       justify-content: center;
       font-size: 13px;
       line-height: 1;
-    }
-    .gym-marker.tourney-pin .rank-star {
-      transform: rotate(-45deg);
-      top: -8px;
-      right: -8px;
     }
     .gym-marker.tourney-pin:hover {
       transform: rotate(45deg) scale(1.18);
@@ -310,13 +310,6 @@
                 class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-stone-100 text-stone-600 font-semibold text-[10px] border border-stone-300">
             ● Built-in Sample Data
           </span>
-          <button id="rankedOnlyToggle" type="button" aria-pressed="false"
-                  class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-xs cursor-pointer bg-white text-amber-900 border-amber-300 hover:bg-amber-50">
-            <span>★ Ranked Only</span>
-            <span id="rankedTogglePill" class="w-7 h-4 rounded-full bg-stone-300 relative inline-flex items-center transition">
-              <span id="rankedToggleKnob" class="w-3 h-3 rounded-full bg-white shadow transform translate-x-0.5 transition"></span>
-            </span>
-          </button>
           <button id="toggleCalendarBtn" type="button"
                   class="px-3 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-800 font-semibold text-xs border border-stone-300 transition cursor-pointer">
             <span id="toggleCalendarText">Hide Month Calendar</span>
@@ -361,8 +354,8 @@
       <div id="calendarGrid" class="grid grid-cols-7 gap-1"></div>
     </section>
 
-    <!-- Interactive Map Section (Narrowed Container) -->
-    <section id="mapSection" class="max-w-4xl mx-auto w-full bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
+    <!-- Interactive Map Section (80% Wide & Taller) -->
+    <section id="mapSection" class="w-4/5 mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
       <div class="bg-slate-900 text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
         <div id="statsSummary" class="flex flex-wrap items-center gap-3 font-semibold"></div>
         <div class="flex items-center gap-3">
@@ -373,7 +366,7 @@
           </button>
         </div>
       </div>
-      <div id="map" class="w-full h-[320px] sm:h-[380px] lg:h-[420px] z-10"></div>
+      <div id="map" class="w-full h-[500px] sm:h-[600px] lg:h-[680px] z-10"></div>
     </section>
 
     <!-- Daily Games Card Grid -->
@@ -407,7 +400,6 @@
           <div class="flex items-center gap-2 flex-wrap">
             <h2 id="modalTeamName" class="font-display text-2xl font-bold tracking-wide leading-none">Team Name</h2>
             <span id="modalTeamClass" class="text-[11px] font-bold bg-white/20 px-2 py-0.5 rounded-full">Class 4A</span>
-            <span id="modalTeamRank" class="hidden text-[11px] font-bold bg-amber-400 text-slate-900 px-2 py-0.5 rounded-full">★ #1</span>
           </div>
           <p id="modalTeamMeta" class="text-xs text-white/90 mt-1">Conference • Record • City</p>
         </div>
@@ -641,7 +633,6 @@
     let activeMonthKey = "2026-12";
     let selectedConference = "All";
     let selectedSchool = "All";
-    let rankedOnly = false;
     let searchQuery = "";
     let calendarOpen = true;
     let map, markersLayer;
@@ -740,7 +731,7 @@
         .forEach(s => {
           const opt = document.createElement("option");
           opt.value = s.id;
-          opt.textContent = `${s.name} (${s.cls}${s.rank ? ", " + s.rank : ""})`;
+          opt.textContent = `${s.name} (${s.cls})`;
           schoolSelect.appendChild(opt);
         });
     }
@@ -838,7 +829,6 @@
         if (!home || !away) return false;
         if (g.date !== selectedDate) return false;
 
-        if (rankedOnly && !home.isRanked && !away.isRanked) return false;
         if (selectedConference !== "All" && home.conf !== selectedConference && away.conf !== selectedConference) return false;
         if (selectedSchool !== "All" && home.id !== selectedSchool && away.id !== selectedSchool) return false;
 
@@ -854,6 +844,17 @@
     // -----------------------------------------------------------------------
     // F. RENDER UI: COUNTS, LIST & LEAFLET MAP PINS
     // -----------------------------------------------------------------------
+    function isTop10(overall, classRank) {
+      const o = parseInt(overall, 10);
+      const c = parseInt(classRank, 10);
+      return (!isNaN(o) && o > 0 && o <= 10) || (!isNaN(c) && c > 0 && c <= 10);
+    }
+
+    function isTopMatchup(g) {
+      return isTop10(g.home_sagarin_overall, g.home_sagarin_class) &&
+             isTop10(g.away_sagarin_overall, g.away_sagarin_class);
+    }
+
     function formatSagarin(overall, classRank, schoolClass) {
       if (!overall && !classRank) return "";
       const parts = [];
@@ -871,10 +872,11 @@
       document.getElementById("selectedDateCountBadge").textContent = `${games.length} ${games.length === 1 ? "Game" : "Games"}`;
 
       // Night Breakdown stats bar
-      const sb = { "4A": 0, "3A": 0, "2A": 0, "1A": 0, tourney: 0 };
+      const sb = { "4A": 0, "3A": 0, "2A": 0, "1A": 0, tourney: 0, top: 0 };
       games.forEach(g => {
         sb[SCHOOLS[g.home].cls]++;
         if (g.venue) sb.tourney++;
+        if (isTopMatchup(g)) sb.top++;
       });
       document.getElementById("statsSummary").innerHTML = `
         <span class="text-red-300">4A: ${sb["4A"]}</span>
@@ -882,13 +884,13 @@
         <span class="text-emerald-300">2A: ${sb["2A"]}</span>
         <span class="text-amber-300">1A: ${sb["1A"]}</span>
         <span class="text-violet-300">Tourney/Neutral: ${sb.tourney}</span>
+        ${sb.top > 0 ? `<span class="text-amber-300">Top Matchups: ${sb.top}</span>` : ""}
       `;
 
       // Active filter text
       const parts = [];
       if (selectedConference !== "All") parts.push(selectedConference);
       if (selectedSchool !== "All") parts.push(SCHOOLS[selectedSchool].name);
-      if (rankedOnly) parts.push("Ranked Only");
       document.getElementById("activeFilterSummary").textContent = parts.length ? `Filtered: ${parts.join(" • ")}` : "Showing all games for night";
 
       // Render Side Panel Cards & Map Pins
@@ -919,19 +921,19 @@
         const gymCity = venueObj ? venueObj.city : home.city;
 
         const pinColor = isTourney ? "#6D28D9" : "#990000";
-        const isRankedMatchup = home.isRanked || away.isRanked;
+        const topMatchup = isTopMatchup(g);
         const matchupLabel = g.tag || (home.conf === away.conf ? home.conf : "Non-Conference");
 
         const icon = L.divIcon({
           className: "",
           html: isTourney
-            ? `<div class="gym-marker tourney-pin ${isRankedMatchup ? "ranked-pin" : ""}" style="width:32px;height:32px;">
+            ? `<div class="gym-marker tourney-pin ${topMatchup ? "top-matchup-pin" : ""}" style="width:32px;height:32px;">
                  <span class="pin-inner">🏆</span>
-                 ${isRankedMatchup ? `<span class="rank-star" title="Ranked Matchup">★</span>` : ""}
+                 ${topMatchup ? `<span class="top-badge" title="Top Matchup">★</span>` : ""}
                </div>`
-            : `<div class="gym-marker ${isRankedMatchup ? "ranked-pin" : ""}" style="width:30px;height:30px;background:${pinColor};font-size:13px;">
+            : `<div class="gym-marker ${topMatchup ? "top-matchup-pin" : ""}" style="width:30px;height:30px;background:${pinColor};font-size:13px;">
                  🏀
-                 ${isRankedMatchup ? `<span class="rank-star" title="Ranked Matchup">★</span>` : ""}
+                 ${topMatchup ? `<span class="top-badge" title="Top Matchup">★</span>` : ""}
                </div>`,
           iconSize: [32, 32],
           iconAnchor: [16, 16],
@@ -943,17 +945,17 @@
         const popupHtml = `
           <div class="font-sans">
             <div style="background:${pinColor};" class="text-white px-3.5 py-2.5 flex items-center justify-between gap-2">
-              <span class="text-[10px] font-bold uppercase tracking-wider opacity-95">${isTourney ? "🏆 TOURNAMENT / NEUTRAL • " : ""}${matchupLabel}</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider opacity-95">${topMatchup ? "★ TOP MATCHUP • " : ""}${isTourney ? "🏆 TOURNAMENT / NEUTRAL • " : ""}${matchupLabel}</span>
             </div>
             <div class="p-3.5 space-y-2.5 bg-white">
               <div class="space-y-1">
                 <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
-                  <span>${away.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${away.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>`}${away.name}</span>
+                  <span><span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>${away.name}</span>
                   <span class="text-xs font-normal text-stone-500">(${away.record})</span>
                 </div>
                 <div class="text-[11px] font-semibold text-stone-400">${isTourney ? "vs" : "@"}</div>
                 <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
-                  <span>${home.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${home.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>`}${home.name}</span>
+                  <span><span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>${home.name}</span>
                   <span class="text-xs font-normal text-stone-500">(${home.record})</span>
                 </div>
               </div>
@@ -997,14 +999,14 @@
           : "";
 
         const card = document.createElement("div");
-        card.className = `bg-white rounded-xl border ${isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition cursor-pointer flex flex-col justify-between`;
+        card.className = `bg-white rounded-xl border ${topMatchup ? "border-amber-400 ring-1 ring-amber-300/60" : isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition cursor-pointer flex flex-col justify-between`;
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <div class="flex items-center gap-1.5 flex-wrap">
                 <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-stone-100 text-stone-700 border-stone-200">${matchupLabel}</span>
+                ${topMatchup ? `<span class="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full">★ Top Matchup</span>` : ""}
                 ${isTourney ? `<span class="text-[10px] font-bold bg-violet-100 text-violet-800 border border-violet-300 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
-                ${isRankedMatchup ? `<span class="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded-full">★ Ranked</span>` : ""}
               </div>
               <span class="text-xs font-bold text-hoosier-crimson shrink-0">${g.result ? "FINAL" : g.time}</span>
             </div>
@@ -1012,7 +1014,7 @@
               <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
                 <div>
                   <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
-                    ${away.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${away.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>`}${away.name}
+                    <span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>${away.name}
                   </button>
                   ${awaySagarinHtml}
                 </div>
@@ -1021,7 +1023,7 @@
               <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
                 <div>
                   <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
-                    <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${home.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${home.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>`}${home.name}
+                    <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span><span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>${home.name}
                   </button>
                   ${homeSagarinHtml}
                 </div>
@@ -1064,13 +1066,6 @@
 
       document.getElementById("modalTeamName").textContent = s.name;
       document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
-      const rankEl = document.getElementById("modalTeamRank");
-      if (s.rank) {
-        rankEl.textContent = `★ ${s.rank}`;
-        rankEl.classList.remove("hidden");
-      } else {
-        rankEl.classList.add("hidden");
-      }
       document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${s.record} • ${s.city}, IN`;
       document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
       document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
@@ -1088,7 +1083,7 @@
         tr.innerHTML = `
           <td class="px-3 py-2.5 font-medium text-stone-700 whitespace-nowrap">${formatDateShort(g.date)}</td>
           <td class="px-3 py-2.5 font-semibold text-slate-900">
-            ${opp.rank ? `<span class="text-[10px] font-bold bg-amber-200 text-slate-900 px-1 rounded mr-1">${opp.rank}</span>` : ""}${opp.name}
+            ${opp.name}
           </td>
           <td class="px-3 py-2.5 text-stone-500">${isHome ? "Home" : "Away"}</td>
           <td class="px-3 py-2.5 text-right font-semibold ${g.result ? "text-emerald-700" : "text-slate-700"}">${g.result || g.time}</td>
@@ -1147,25 +1142,6 @@
         }
       });
 
-      // Ranked Only toggle
-      const rankedBtn = document.getElementById("rankedOnlyToggle");
-      rankedBtn.addEventListener("click", () => {
-        rankedOnly = !rankedOnly;
-        rankedBtn.setAttribute("aria-pressed", String(rankedOnly));
-        const pill = document.getElementById("rankedTogglePill");
-        const knob = document.getElementById("rankedToggleKnob");
-        if (rankedOnly) {
-          rankedBtn.className = "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-sm cursor-pointer bg-amber-400 text-slate-900 border-amber-500";
-          pill.className = "w-7 h-4 rounded-full bg-slate-900 relative inline-flex items-center transition";
-          knob.className = "w-3 h-3 rounded-full bg-amber-300 shadow transform translate-x-3.5 transition";
-        } else {
-          rankedBtn.className = "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border transition shadow-xs cursor-pointer bg-white text-amber-900 border-amber-300 hover:bg-amber-50";
-          pill.className = "w-7 h-4 rounded-full bg-stone-300 relative inline-flex items-center transition";
-          knob.className = "w-3 h-3 rounded-full bg-white shadow transform translate-x-0.5 transition";
-        }
-        updateUI();
-      });
-
       // Dropdowns & Search
       document.getElementById("conferenceSelect").addEventListener("change", (e) => {
         selectedConference = e.target.value;
@@ -1198,8 +1174,7 @@
         clearBtn.classList.add("hidden");
         document.getElementById("conferenceSelect").value = "All";
         document.getElementById("schoolSelect").value = "All";
-        if (rankedOnly) rankedBtn.click();
-        else updateUI();
+        updateUI();
       });
 
       // Modals
