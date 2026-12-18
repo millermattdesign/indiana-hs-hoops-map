@@ -247,7 +247,7 @@
           Welcome to <strong>Indiana High School Hoops Map</strong>! This site is <strong>currently under construction</strong>.
         </p>
         <p class="bg-orange-50 border border-orange-200 rounded-xl p-3 text-orange-950 text-xs sm:text-sm">
-          We're still connecting gym coordinates for all ~411 Indiana high schools. All synced games appear on the calendar and game list below; pins appear for schools with verified coordinates!
+          Some gym locations and map pins may not add up yet. Please always <strong>check official school websites</strong> for exact game locations and gym addresses before heading out!
         </p>
         <button id="dismissConstructionBtn" type="button"
                 onclick="document.getElementById('constructionModal').classList.add('hidden')"
@@ -388,4 +388,664 @@
         </button>
       </div>
       <div class="px-5 py-3 bg-stone-50 border-b border-stone-200 flex flex-wrap items-center justify-between gap-2 text-xs">
-        <span id
+        <span id="modalGymInfo" class="font-medium text-stone-700">Gym Info</span>
+        <a id="modalDirectionsLink" href="#" target="_blank" rel="noopener noreferrer"
+           class="px-3 py-1 rounded-lg bg-white border border-stone-300 hover:bg-stone-100 font-semibold text-slate-800 transition">
+          Google Maps Directions ↗
+        </a>
+      </div>
+      <div class="overflow-y-auto custom-scroll flex-1">
+        <table class="w-full text-xs text-left">
+          <thead class="bg-stone-100 text-stone-600 uppercase tracking-wider text-[10px] sticky top-0">
+            <tr>
+              <th class="px-3 py-2">Date</th>
+              <th class="px-3 py-2">Opponent</th>
+              <th class="px-3 py-2">H/A</th>
+              <th class="px-3 py-2 text-right">Time / Result</th>
+            </tr>
+          </thead>
+          <tbody id="modalScheduleBody" class="divide-y divide-stone-100"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT MODAL -->
+  <div id="dataModal" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-slate-900/70 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border border-stone-200 max-w-lg w-full overflow-hidden">
+      <div class="bg-hoosier-crimson text-white px-5 py-3.5 flex items-center justify-between">
+        <h2 class="font-display text-lg font-bold tracking-wide">About Indiana High School Hoops Map</h2>
+        <button id="closeDataModalBtn" type="button"
+                class="text-white/90 hover:text-white hover:bg-white/15 p-1 rounded-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-3 text-sm text-stone-700 leading-relaxed">
+        <p>
+          Explore 2026-27 Indiana High School Boys Basketball games across the state by date, conference, school, or ranked matchup.
+        </p>
+        <div class="bg-amber-50 border border-amber-300 rounded-xl p-4 text-amber-950 space-y-1.5">
+          <p class="font-display font-bold text-base tracking-wide text-hoosier-crimson">🙌 HUGE SHOUTOUT TO JOHN HARRELL!</p>
+          <p class="text-xs sm:text-sm leading-relaxed">
+            This project wouldn't exist without the incredible work, dedication, and daily updates from
+            <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer" class="underline font-bold text-hoosier-crimson hover:text-hoosier-dark">John Harrell's Indiana High School Basketball</a>.
+            Thank you, John, for everything you do for Hoosier hoops fans across the state!
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APP JAVASCRIPT -->
+  <script>
+    // A. SEED SCHOOLS & MANUAL OVERRIDES (These override school_coords.json)
+    const SCHOOLS = {
+      fishers: { id: "fishers", name: "Fishers", cls: "4A", rank: "#1 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Fishers", lat: 39.9746, lng: -85.9788, gym: "Fishers Tiger Den", address: "13000 Promise Rd, Fishers, IN 46038" },
+      newalbany: { id: "newalbany", name: "New Albany", cls: "4A", rank: "#2 4A", isRanked: true, record: "4-0", conf: "Hoosier Hills", city: "New Albany", lat: 38.2995, lng: -85.8169, gym: "New Albany Fieldhouse", address: "1020 Vincennes St, New Albany, IN 47150" },
+      zionsville: { id: "zionsville", name: "Zionsville", cls: "4A", rank: "#5 4A", isRanked: true, record: "4-0", conf: "HCC", city: "Zionsville", lat: 39.9619, lng: -86.2636, gym: "Zionsville Eagles Gym", address: "1000 Mulberry St, Zionsville, IN 46077" },
+      whiteland: { id: "whiteland", name: "Whiteland", cls: "4A", rank: "#6 4A", isRanked: true, record: "5-0", conf: "Mid-State", city: "Whiteland", lat: 39.5517, lng: -86.0872, gym: "Whiteland Warriors Gym", address: "300 Main St, Whiteland, IN 46184" },
+      lawrencenorth: { id: "lawrencenorth", name: "Lawrence North", cls: "4A", rank: "#7 4A", isRanked: true, record: "3-1", conf: "MIC", city: "Indianapolis", lat: 39.8955, lng: -86.0265, gym: "Lawrence North Gymnasium", address: "7802 N Hague Rd, Indianapolis, IN 46256" },
+      sbriley: { id: "sbriley", name: "South Bend Riley", cls: "4A", rank: "#9 4A", isRanked: true, record: "3-1", conf: "NIC", city: "South Bend", lat: 41.6487, lng: -86.2248, gym: "Riley Wildcat Gym", address: "1902 Fellows St, South Bend, IN 46613" },
+      bendavis: { id: "bendavis", name: "Ben Davis", cls: "4A", rank: "#10 4A", isRanked: true, record: "2-1", conf: "MIC", city: "Indianapolis", lat: 39.7824, lng: -86.2633, gym: "Ben Davis Gymnasium", address: "1200 N Girls School Rd, Indianapolis, IN 46214" },
+      crownpoint: { id: "crownpoint", name: "Crown Point", cls: "4A", rank: "#12 4A", isRanked: true, record: "2-2", conf: "DAC", city: "Crown Point", lat: 41.4048, lng: -87.3596, gym: "Crown Point Fieldhouse", address: "1500 S Main St, Crown Point, IN 46307" },
+      noblesville: { id: "noblesville", name: "Noblesville", cls: "4A", rank: "#13 4A", isRanked: true, record: "2-2", conf: "HCC", city: "Noblesville", lat: 40.0628, lng: -86.0086, gym: "The Mill", address: "18111 Cumberland Rd, Noblesville, IN 46060" },
+      pike: { id: "pike", name: "Pike", cls: "4A", rank: "#15 4A", isRanked: true, record: "3-1", conf: "MIC", city: "Indianapolis", lat: 39.8781, lng: -86.2564, gym: "Pike Red Devil Gym", address: "5401 W 71st St, Indianapolis, IN 46268" },
+      homestead: { id: "homestead", name: "Homestead", cls: "4A", rank: "#16 4A", isRanked: true, record: "5-0", conf: "SAC", city: "Fort Wayne", lat: 41.0442, lng: -85.2528, gym: "Homestead Spartan Arena", address: "4310 Homestead Rd, Fort Wayne, IN 46814" },
+      westfield: { id: "westfield", name: "Westfield", cls: "4A", rank: "#18 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Westfield", lat: 40.0457, lng: -86.1228, gym: "Westfield Shamrock Gym", address: "18250 N Union St, Westfield, IN 46074" },
+      carmel: { id: "carmel", name: "Carmel", cls: "4A", rank: "#20 4A", isRanked: true, record: "2-3", conf: "MIC", city: "Carmel", lat: 39.9834, lng: -86.1205, gym: "Carmel High School Gym", address: "520 E Main St, Carmel, IN 46032" },
+      hse: { id: "hse", name: "Hamilton Southeastern", cls: "4A", rank: "#21 4A", isRanked: true, record: "4-0", conf: "HCC", city: "Fishers", lat: 39.9749, lng: -85.9482, gym: "HSE Royals Gym", address: "13910 E 126th St, Fishers, IN 46037" },
+      portage: { id: "portage", name: "Portage", cls: "4A", rank: "#36 4A", isRanked: true, record: "6-0", conf: "DAC", city: "Portage", lat: 41.5841, lng: -87.1765, gym: "Portage Fieldhouse", address: "6450 US-6, Portage, IN 46368" },
+      bloomsouth: { id: "bloomsouth", name: "Bloomington South", cls: "4A", rank: "#38 4A", isRanked: true, record: "3-0", conf: "Conference Indiana", city: "Bloomington", lat: 39.1462, lng: -86.5284, gym: "Bloomington South Gym", address: "1965 S Walnut St, Bloomington, IN 47401" },
+      chesterton: { id: "chesterton", name: "Chesterton", cls: "4A", rank: "#41 4A", isRanked: true, record: "1-2", conf: "DAC", city: "Chesterton", lat: 41.6151, lng: -87.0642, gym: "Chesterton High School Gym", address: "2125 S 11th St, Chesterton, IN 46304" },
+      silvercreek: { id: "silvercreek", name: "Silver Creek", cls: "3A", rank: "#3 3A", isRanked: true, record: "6-0", conf: "MSC", city: "Sellersburg", lat: 38.3996, lng: -85.7525, gym: "Silver Creek Dragons Gym", address: "557 Renz Ave, Sellersburg, IN 47172" },
+      brebeuf: { id: "brebeuf", name: "Brebeuf Jesuit", cls: "3A", rank: "#11 3A", isRanked: true, record: "3-1", conf: "Circle City", city: "Indianapolis", lat: 39.8981, lng: -86.2121, gym: "Brebeuf Braves Gym", address: "2801 W 86th St, Indianapolis, IN 46268" },
+      sbsj: { id: "sbsj", name: "South Bend Saint Joseph", cls: "3A", rank: "#14 3A", isRanked: true, record: "5-2", conf: "NIC", city: "South Bend", lat: 41.6852, lng: -86.2442, gym: "Saint Joseph Alumni Gym", address: "453 N Notre Dame Ave, South Bend, IN 46617" },
+      cathedral: { id: "cathedral", name: "Cathedral", cls: "3A", rank: "#19 3A", isRanked: true, record: "2-2", conf: "Independent", city: "Indianapolis", lat: 39.8559, lng: -86.0772, gym: "Welch Activity Center", address: "5225 E 56th St, Indianapolis, IN 46226" },
+      bosse: { id: "bosse", name: "Evansville Bosse", cls: "3A", rank: "#24 3A", isRanked: true, record: "3-1", conf: "SIAC", city: "Evansville", lat: 37.9612, lng: -87.5409, gym: "Bosse Bulldogs Gym", address: "1300 Washington Ave, Evansville, IN 47714" },
+      jasper: { id: "jasper", name: "Jasper", cls: "3A", rank: "#30 3A", isRanked: true, record: "3-1", conf: "SIAC", city: "Jasper", lat: 38.4041, lng: -86.9355, gym: "Jasper Wildcats Gym", address: "1600 St Charles St, Jasper, IN 47546" },
+      guerin: { id: "guerin", name: "Guerin Catholic", cls: "3A", rank: "#35 3A", isRanked: true, record: "2-2", conf: "Circle City", city: "Noblesville", lat: 40.0114, lng: -86.0856, gym: "Guerin Golden Eagles Gym", address: "15300 Gray Rd, Noblesville, IN 46062" },
+      delta: { id: "delta", name: "Delta", cls: "3A", rank: "#40 3A", isRanked: true, record: "3-1", conf: "HHC", city: "Muncie", lat: 40.2781, lng: -85.3982, gym: "Delta Eagles Gym", address: "3400 E State Rd 28, Muncie, IN 47303" },
+      northview: { id: "northview", name: "Northview", cls: "3A", rank: "#44 3A", isRanked: true, record: "3-0", conf: "WIC", city: "Brazil", lat: 39.5332, lng: -87.1292, gym: "Northview Knights Gym", address: "1 Knight Dr, Brazil, IN 47834" },
+      indiancreek: { id: "indiancreek", name: "Indian Creek", cls: "3A", rank: null, isRanked: false, record: "3-2", conf: "HLC", city: "Trafalgar", lat: 39.4178, lng: -86.1561, gym: "Indian Creek Braves Gym", address: "803 W Indian Creek Dr, Trafalgar, IN 46181" },
+      triwest: { id: "triwest", name: "Tri-West", cls: "3A", rank: null, isRanked: false, record: "2-3", conf: "HLC", city: "Lizton", lat: 39.8825, lng: -86.5444, gym: "Tri-West Bruins Gym", address: "7883 N State Rd 39, Lizton, IN 46149" },
+      oakhill: { id: "oakhill", name: "Oak Hill", cls: "2A", rank: "#4 2A", isRanked: true, record: "6-0", conf: "CIC", city: "Converse", lat: 40.5798, lng: -85.8396, gym: "Oak Hill Golden Eagles Gym", address: "7756 W Delphi Pike 27, Converse, IN 46919" },
+      westview: { id: "westview", name: "Westview", cls: "2A", rank: "#8 2A", isRanked: true, record: "3-0", conf: "NECC", city: "Topeka", lat: 41.5458, lng: -85.5653, gym: "Westview Warriors Gym", address: "1635 S 600 W, Topeka, IN 46571" },
+      materdei: { id: "materdei", name: "Evansville Mater Dei", cls: "2A", rank: "#29 2A", isRanked: true, record: "3-0", conf: "SIAC", city: "Evansville", lat: 37.9888, lng: -87.6194, gym: "Mater Dei Gymnasium", address: "1300 Harmony Way, Evansville, IN 47720" },
+      cascade: { id: "cascade", name: "Cascade", cls: "2A", rank: null, isRanked: false, record: "—", conf: "Monon Athletic", city: "Clayton", lat: 39.6650, lng: -86.5600, gym: "Cascade High School Gymnasium", address: "6565 S County Rd 200 W, Clayton, IN 46118" }
+    };
+
+    // ICONIC & NEUTRAL INDIANA BASKETBALL VENUES
+    const VENUES = {
+      gainbridge: { name: "Gainbridge Fieldhouse", city: "Indianapolis", lat: 39.76400, lng: -86.15591, address: "125 S Pennsylvania St, Indianapolis, IN 46204" },
+      hinkle: { name: "Hinkle Fieldhouse", city: "Indianapolis", lat: 39.84360, lng: -86.16743, address: "510 W 49th St, Indianapolis, IN 46208" },
+      farmerscoliseum: { name: "Indiana Farmers Coliseum", city: "Indianapolis", lat: 39.82750, lng: -86.13500, address: "1202 E 38th St, Indianapolis, IN 46205" },
+      newcastle: { name: "New Castle Fieldhouse", city: "New Castle", lat: 39.91130, lng: -85.37720, address: "801 Parkview Dr, New Castle, IN 47362" },
+      munciefieldhouse: { name: "Muncie Fieldhouse", city: "Muncie", lat: 40.19778, lng: -85.38694, address: "525 N Walnut St, Muncie, IN 47305" },
+      seymour: { name: "Lloyd E. Scott Gymnasium", city: "Seymour", lat: 38.94781, lng: -85.90823, address: "1350 W 2nd St, Seymour, IN 47274" },
+      marion: { name: "Bill Green Athletic Arena", city: "Marion", lat: 40.53352, lng: -85.67085, address: "750 W 26th St, Marion, IN 46953" },
+      elkhartnorthside: { name: "North Side Gymnasium", city: "Elkhart", lat: 41.68895, lng: -85.97967, address: "300 Lawrence St, Elkhart, IN 46514" },
+      kokomomemorial: { name: "Kokomo Memorial Gymnasium", city: "Kokomo", lat: 40.48390, lng: -86.13220, address: "200 S Apperson Way, Kokomo, IN 46901" },
+      spartanbowl: { name: "Spartan Bowl", city: "Connersville", lat: 39.65520, lng: -85.14070, address: "1900 N Grand Ave, Connersville, IN 47331" },
+      shelbyville: { name: "William L. Garrett Memorial Gym", city: "Shelbyville", lat: 39.50378, lng: -85.77454, address: "2003 S Miller St, Shelbyville, IN 46176" },
+      hatchethouse: { name: "The Hatchet House", city: "Washington", lat: 38.65963, lng: -87.16705, address: "608 E Walnut St, Washington, IN 47501" },
+      eastchicago: { name: "John A. Baratto Athletic Center", city: "East Chicago", lat: 41.63771, lng: -87.47284, address: "1100 W Columbus Dr, East Chicago, IN 46312" },
+      southport: { name: "Southport Fieldhouse", city: "Indianapolis", lat: 39.66603, lng: -86.13989, address: "971 E Banta Rd, Indianapolis, IN 46227" },
+      huntingburg: { name: "Huntingburg Memorial Gymnasium", city: "Huntingburg", lat: 38.28895, lng: -86.95544, address: "1110 S Main St, Huntingburg, IN 47542" },
+      tiernan: { name: "Tiernan Center", city: "Richmond", lat: 39.81970, lng: -84.88840, address: "380 Hub Etchison Pkwy, Richmond, IN 47374" },
+      wolvesden: { name: "The Wolves' Den", city: "Michigan City", lat: 41.68810, lng: -86.90620, address: "8466 W Pahs Rd, Michigan City, IN 46360" },
+      garywestside: { name: "West Side Leadership Academy Gym", city: "Gary", lat: 41.59470, lng: -87.40360, address: "900 Gerry St, Gary, IN 46406" },
+      marioncrawley: { name: "Marion Crawley Athletic Center", city: "Lafayette", lat: 40.40240, lng: -86.87670, address: "1801 S 18th St, Lafayette, IN 47905" },
+      thecave: { name: "The Cave", city: "Mishawaka", lat: 41.66260, lng: -86.16430, address: "1202 Lincolnway E, Mishawaka, IN 46544" },
+      greendome: { name: "Jim Mann Green Dome", city: "West Terre Haute", lat: 39.46140, lng: -87.47460, address: "4590 Sarah Myers Dr, West Terre Haute, IN 47885" },
+      boonville: { name: "Boonville Gym", city: "Boonville", lat: 38.05170, lng: -87.27470, address: "300 N 1st St, Boonville, IN 47601" },
+      hoosiergym: { name: "Historic Hoosier Gym", city: "Knightstown", lat: 39.79910, lng: -85.52620, address: "355 N Washington St, Knightstown, IN 46148" },
+      wigwam: { name: "The Wigwam Complex", city: "Anderson", lat: 40.10306, lng: -85.68583, address: "1229 Lincoln St, Anderson, IN 46016" },
+      columbusnorth: { name: "Memorial Gym", city: "Columbus", lat: 39.22290, lng: -85.90820, address: "1400 25th St, Columbus, IN 47201" },
+      bloomingtonnorth: { name: "The Cougar Den", city: "Bloomington", lat: 39.20540, lng: -86.53500, address: "3901 N Kinser Pike, Bloomington, IN 47404" },
+      memorialcoliseum: { name: "Allen County War Memorial Coliseum", city: "Fort Wayne", lat: 41.11660, lng: -85.12570, address: "4000 Parnell Ave, Fort Wayne, IN 46805" },
+      bnlfieldhouse: { name: "BNL Fieldhouse", city: "Bedford", lat: 38.88081, lng: -86.44434, address: "595 N Stars Blvd, Bedford, IN 47421" },
+      berrybowl: { name: "Berry Bowl", city: "Logansport", lat: 40.74917, lng: -86.33194, address: "1 Berry Ln, Logansport, IN 46947" },
+      alicearena: { name: "Alice Arena", city: "Vincennes", lat: 38.65111, lng: -87.49944, address: "1545 S Hart St Rd, Vincennes, IN 47591" },
+      sbwashington: { name: "South Bend Washington Gym", city: "South Bend", lat: 41.67500, lng: -86.31444, address: "4747 W Washington St, South Bend, IN 46619" }
+    };
+
+    const CLASS_COLORS = { "4A": "#990000", "3A": "#1E3A8A", "2A": "#166534", "1A": "#B45309", "—": "#475569" };
+
+    const SEASON_MONTHS = [
+      { key: "2026-11", label: "Nov 2026", year: 2026, month: 10 },
+      { key: "2026-12", label: "Dec 2026", year: 2026, month: 11 },
+      { key: "2027-01", label: "Jan 2027", year: 2027, month: 0 },
+      { key: "2027-02", label: "Feb 2027", year: 2027, month: 1 },
+      { key: "2027-03", label: "Mar 2027", year: 2027, month: 2 }
+    ];
+
+    const TODAY_STR = new Date().toISOString().slice(0, 10);
+    let GAMES = [];
+    let UNIQUE_GAME_DATES = [];
+    let selectedDate = "2026-12-18";
+    let activeMonthKey = "2026-12";
+    let selectedConference = "All";
+    let selectedSchool = "All";
+    let searchQuery = "";
+    let calendarOpen = true;
+    let map = null;
+    let markersLayer = null;
+
+    function formatDateLong(dateStr) {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric", year: "numeric" });
+    }
+    function formatDateShort(dateStr) {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      return new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    }
+    function formatTeamLabel(school) {
+      if (!school) return "";
+      return school.cls && school.cls !== "—" ? `${school.name} - ${school.cls}` : school.name;
+    }
+
+    // Parse final scores like "Fishers 72, Carmel 60", "72-60", or "W 72-60"
+    function parseResult(resultStr, awayName, homeName) {
+      if (!resultStr) return null;
+      const str = String(resultStr).trim();
+      let awayScore = null, homeScore = null;
+
+      const pairMatch = str.match(/^(.+?)\s+(\d{1,3})\s*[,;-]\s*(.+?)\s+(\d{1,3})/);
+      if (pairMatch) {
+        const [, n1, s1, n2, s2] = pairMatch;
+        const aNorm = normalizeKey(awayName);
+        const hNorm = normalizeKey(homeName);
+        const n1Norm = normalizeKey(n1);
+        const n2Norm = normalizeKey(n2);
+        if (n1Norm && (n1Norm.includes(aNorm) || aNorm.includes(n1Norm))) {
+          awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
+        } else if (n1Norm && (n1Norm.includes(hNorm) || hNorm.includes(n1Norm))) {
+          homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
+        } else if (n2Norm && (n2Norm.includes(hNorm) || hNorm.includes(n2Norm))) {
+          awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
+        } else if (n2Norm && (n2Norm.includes(aNorm) || aNorm.includes(n2Norm))) {
+          homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
+        }
+      }
+
+      if (awayScore === null || homeScore === null) {
+        const simple = str.match(/(\d{1,3})\s*[-–]\s*(\d{1,3})/);
+        if (simple) {
+          awayScore = parseInt(simple[1], 10);
+          homeScore = parseInt(simple[2], 10);
+        }
+      }
+
+      if (awayScore !== null && homeScore !== null) {
+        const winner = awayScore > homeScore ? "away" : (homeScore > awayScore ? "home" : "tie");
+        return { awayScore, homeScore, winner, raw: str };
+      }
+      return { awayScore: null, homeScore: null, winner: null, raw: str };
+    }
+
+    // B. LIVE JSON LOADER (games_2026_27.json + school_coords.json)
+    function parseSchoolRaw(rawName) {
+      let s = String(rawName || "").trim();
+      let cls = null;
+      const clsMatch = s.match(/\s+(1A|2A|3A|4A)\s*(?:©|\(c\))?\s*$/i);
+      if (clsMatch) {
+        cls = clsMatch[1].toUpperCase();
+        s = s.slice(0, clsMatch.index).trim();
+      }
+      return { cleanName: s, cls };
+    }
+
+    function normalizeKey(str) {
+      return String(str || "").trim().toLowerCase().replace(/\b(high school|hs)\b/g, "").replace(/[^a-z0-9]+/g, "");
+    }
+
+    function matchSchoolId(nameOrId) {
+      if (typeof nameOrId !== "string") return null;
+      const norm = normalizeKey(nameOrId);
+      if (!norm) return null;
+      if (SCHOOLS[norm]) return norm;
+      for (const s of Object.values(SCHOOLS)) {
+        if (normalizeKey(s.name) === norm || normalizeKey(s.id) === norm) return s.id;
+      }
+      return null;
+    }
+
+    function ensureSchoolEntry(rawName, coordMap = {}) {
+      const { cleanName, cls } = parseSchoolRaw(rawName);
+      const existing = matchSchoolId(cleanName) || matchSchoolId(rawName);
+      if (existing) {
+        const s = SCHOOLS[existing];
+        if (cls && (!s.cls || s.cls === "—")) s.cls = cls;
+        if ((typeof s.lat !== "number" || typeof s.lng !== "number") && coordMap[existing]) {
+          s.lat = coordMap[existing].lat;
+          s.lng = coordMap[existing].lng;
+          s.address = coordMap[existing].address || s.address;
+          s.hasCoords = true;
+        }
+        return existing;
+      }
+
+      const id = normalizeKey(cleanName);
+      if (!id) return null;
+
+      if (!SCHOOLS[id]) {
+        const hit = coordMap[id] || coordMap[normalizeKey(rawName)];
+        SCHOOLS[id] = {
+          id,
+          name: cleanName,
+          cls: cls || "—",
+          rank: null,
+          isRanked: false,
+          record: "—",
+          conf: "Other / Unlisted",
+          city: "Indiana",
+          lat: hit ? hit.lat : null,
+          lng: hit ? hit.lng : null,
+          hasCoords: Boolean(hit),
+          gym: `${cleanName} Gymnasium`,
+          address: hit ? hit.address : "Indiana"
+        };
+      }
+      return id;
+    }
+
+    async function loadLiveGames() {
+      const badge = document.getElementById("liveSyncBadge");
+      try {
+        let coordMap = {};
+        try {
+          const cRes = await fetch("school_coords.json", { cache: "no-store" });
+          if (cRes.ok) coordMap = await cRes.json();
+        } catch (_) {}
+
+        const res = await fetch("games_2026_27.json", { cache: "no-store" });
+        if (!res.ok) {
+          if (badge) badge.textContent = `● Sample Data (JSON HTTP ${res.status})`;
+          return;
+        }
+        const data = await res.json();
+        const rows = Array.isArray(data) ? data : (data.games || []);
+        if (!rows.length) {
+          if (badge) badge.textContent = "● Sample Data (JSON empty)";
+          return;
+        }
+
+        const mapped = [];
+        rows.forEach(r => {
+          if (!r || typeof r !== "object") return;
+          const homeId = ensureSchoolEntry(r.home, coordMap);
+          const awayId = ensureSchoolEntry(r.away, coordMap);
+          if (homeId && awayId && homeId !== awayId) {
+            mapped.push({
+              date: r.date || selectedDate,
+              away: awayId,
+              home: homeId,
+              time: r.time || r.info || "TBA",
+              tag: r.tag || "Live Sync",
+              result: r.result || null,
+              venue: r.venue || null,
+              home_sagarin_overall: r.home_sagarin_overall || null,
+              home_sagarin_class: r.home_sagarin_class || null,
+              away_sagarin_overall: r.away_sagarin_overall || null,
+              away_sagarin_class: r.away_sagarin_class || null
+            });
+          }
+        });
+
+        if (mapped.length > 0) {
+          GAMES = mapped;
+          UNIQUE_GAME_DATES = [...new Set(GAMES.map(g => g.date))].sort();
+          if (badge) {
+            const stamp = data.last_updated ? new Date(data.last_updated).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "just now";
+            badge.className = "inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold text-[10px] border border-emerald-300";
+            badge.textContent = `● Live JSON (${mapped.length} games • synced ${stamp})`;
+          }
+          populateDropdowns();
+          updateUI();
+        } else if (badge) {
+          badge.textContent = "● Sample Data (0 games mapped)";
+        }
+      } catch (err) {
+        if (badge) badge.textContent = "● Sample Data (JSON load error)";
+        console.warn("Could not load games_2026_27.json:", err);
+      }
+    }
+
+    // C. DROPDOWNS & MAP
+    function populateDropdowns() {
+      const confSelect = document.getElementById("conferenceSelect");
+      confSelect.innerHTML = '<option value="All">All Conferences</option>';
+      const schoolSelect = document.getElementById("schoolSelect");
+      schoolSelect.innerHTML = '<option value="All">All Schools</option>';
+
+      [...new Set(Object.values(SCHOOLS).map(s => s.conf))].sort().forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        confSelect.appendChild(opt);
+      });
+
+      Object.values(SCHOOLS).sort((a, b) => a.name.localeCompare(b.name)).forEach(s => {
+        const opt = document.createElement("option");
+        opt.value = s.id;
+        opt.textContent = formatTeamLabel(s);
+        schoolSelect.appendChild(opt);
+      });
+    }
+
+    function initMap() {
+      map = L.map("map", { center: [39.82, -86.12], zoom: 7, zoomControl: true });
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+        attribution: "Tiles &copy; Esri",
+        maxZoom: 18
+      }).addTo(map);
+      markersLayer = L.layerGroup().addTo(map);
+      document.getElementById("resetMapBtn").addEventListener("click", () => map.setView([39.82, -86.12], 7, { animate: true }));
+    }
+
+    // D. CALENDAR
+    function renderMonthTabs() {
+      const tabs = document.getElementById("monthTabs");
+      tabs.innerHTML = "";
+      SEASON_MONTHS.forEach(m => {
+        const isActive = m.key === activeMonthKey;
+        const btn = document.createElement("button");
+        btn.className = `px-3 py-1 text-xs font-bold rounded-lg transition cursor-pointer ${isActive ? "bg-hoosier-crimson text-white shadow-xs" : "bg-stone-100 text-stone-700 hover:bg-stone-200"}`;
+        btn.textContent = m.label;
+        btn.addEventListener("click", () => {
+          activeMonthKey = m.key;
+          renderMonthTabs();
+          renderCalendarGrid();
+        });
+        tabs.appendChild(btn);
+      });
+    }
+
+    function renderCalendarGrid() {
+      const grid = document.getElementById("calendarGrid");
+      grid.innerHTML = "";
+      const meta = SEASON_MONTHS.find(m => m.key === activeMonthKey) || SEASON_MONTHS[1];
+      const firstDay = new Date(meta.year, meta.month, 1).getDay();
+      const daysInMonth = new Date(meta.year, meta.month + 1, 0).getDate();
+
+      for (let i = 0; i < firstDay; i++) {
+        const blank = document.createElement("div");
+        blank.className = "h-10 sm:h-11 rounded-lg bg-stone-50/50";
+        grid.appendChild(blank);
+      }
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const mm = String(meta.month + 1).padStart(2, "0");
+        const dd = String(d).padStart(2, "0");
+        const dateStr = `${meta.year}-${mm}-${dd}`;
+        const count = GAMES.filter(g => g.date === dateStr).length;
+        const isSelected = dateStr === selectedDate;
+        const isToday = dateStr === TODAY_STR;
+
+        const cell = document.createElement("button");
+        cell.className = `h-10 sm:h-11 rounded-lg border flex flex-col items-center justify-center relative transition cursor-pointer ${
+          isSelected ? "bg-hoosier-crimson text-white border-hoosier-crimson shadow-sm font-bold"
+            : count > 0 ? "bg-amber-50/70 hover:bg-amber-100 text-slate-900 border-amber-300/80 font-semibold"
+              : "bg-white hover:bg-stone-50 text-stone-400 border-stone-200"
+        } ${isToday && !isSelected ? "ring-2 ring-hoosier-crimson ring-inset" : ""}`;
+
+        cell.innerHTML = `<span class="text-xs leading-none">${d}</span>${count > 0 ? `<span class="mt-0.5 text-[9px] font-bold px-1.5 rounded-full leading-tight bg-amber-400 text-slate-900">${count}</span>` : ""}`;
+        cell.addEventListener("click", () => {
+          selectedDate = dateStr;
+          document.getElementById("nativeDatePicker").value = dateStr;
+          updateUI();
+        });
+        grid.appendChild(cell);
+      }
+    }
+
+    // E. FILTERING
+    function getFilteredGames() {
+      return GAMES.filter(g => {
+        const home = SCHOOLS[g.home];
+        const away = SCHOOLS[g.away];
+        if (!home || !away || g.date !== selectedDate) return false;
+        if (selectedConference !== "All" && home.conf !== selectedConference && away.conf !== selectedConference) return false;
+        if (selectedSchool !== "All" && home.id !== selectedSchool && away.id !== selectedSchool) return false;
+        const q = searchQuery.trim().toLowerCase();
+        if (q) {
+          const hay = `${home.name} ${home.cls} ${away.name} ${away.cls} ${home.city} ${away.city} ${home.gym} ${home.conf} ${away.conf} ${g.tag}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    // F. RENDER UI
+    function isTop10(overall, classRank) {
+      const o = parseInt(overall, 10), c = parseInt(classRank, 10);
+      return (!isNaN(o) && o > 0 && o <= 10) || (!isNaN(c) && c > 0 && c <= 10);
+    }
+    function isTopMatchup(g) {
+      const h = SCHOOLS[g.home] || {}, a = SCHOOLS[g.away] || {};
+      return isTop10(g.home_sagarin_overall ?? h.sagarin_overall, g.home_sagarin_class ?? h.sagarin_class) &&
+             isTop10(g.away_sagarin_overall ?? a.sagarin_overall, g.away_sagarin_class ?? a.sagarin_class);
+    }
+
+    function updateUI() {
+      renderMonthTabs();
+      renderCalendarGrid();
+      document.getElementById("selectedDateLabel").textContent = formatDateLong(selectedDate);
+
+      const games = getFilteredGames();
+      document.getElementById("selectedDateCountBadge").textContent = `${games.length} ${games.length === 1 ? "Game" : "Games"}`;
+
+      const sb = { "4A": 0, "3A": 0, "2A": 0, "1A": 0, tourney: 0, mapped: 0 };
+      games.forEach(g => {
+        const home = SCHOOLS[g.home];
+        if (sb[home.cls] !== undefined) sb[home.cls]++;
+        if (g.venue) sb.tourney++;
+        if ((g.venue && VENUES[g.venue]) || (typeof home.lat === "number" && typeof home.lng === "number")) sb.mapped++;
+      });
+      document.getElementById("statsSummary").innerHTML = `
+        <span class="text-white">Total: ${games.length}</span>
+        <span class="text-emerald-300">Mapped: ${sb.mapped}</span>
+        <span class="text-red-300">4A: ${sb["4A"]}</span>
+        <span class="text-blue-300">3A: ${sb["3A"]}</span>
+        <span class="text-emerald-300">2A: ${sb["2A"]}</span>
+        <span class="text-amber-300">1A: ${sb["1A"]}</span>
+        <span class="text-violet-300">Tourney/Neutral: ${sb.tourney}</span>
+      `;
+
+      const listEl = document.getElementById("gamesList");
+      listEl.innerHTML = "";
+      markersLayer.clearLayers();
+
+      if (games.length === 0) {
+        listEl.innerHTML = `<div class="col-span-full text-center py-10 px-4 text-stone-500"><p class="font-bold text-sm text-stone-700">No games found for ${formatDateShort(selectedDate)}.</p><p class="text-xs mt-1">Pick a highlighted date on the calendar or reset filters.</p></div>`;
+        return;
+      }
+
+      games.forEach(g => {
+        const home = SCHOOLS[g.home];
+        const away = SCHOOLS[g.away];
+        const venueObj = g.venue ? VENUES[g.venue] : null;
+        const isTourney = Boolean(venueObj);
+
+        const pinLat = venueObj ? venueObj.lat : home.lat;
+        const pinLng = venueObj ? venueObj.lng : home.lng;
+        const hasPin = typeof pinLat === "number" && typeof pinLng === "number";
+        const gymName = venueObj ? venueObj.name : home.gym;
+        const gymAddr = venueObj ? venueObj.address : home.address;
+        const gymCity = venueObj ? venueObj.city : home.city;
+        const pinColor = isTourney ? "#6D28D9" : "#990000";
+        const topMatchup = isTopMatchup(g);
+        const matchupLabel = g.tag || (home.conf === away.conf ? home.conf : "Non-Conference");
+
+        const parsed = parseResult(g.result, away.name, home.name);
+        const hasScores = parsed && parsed.awayScore !== null && parsed.homeScore !== null;
+        const awayWon = hasScores && parsed.winner === "away";
+        const homeWon = hasScores && parsed.winner === "home";
+
+        let marker = null;
+        if (hasPin) {
+          const icon = L.divIcon({
+            className: "",
+            html: isTourney
+              ? `<div class="gym-marker tourney-pin ${topMatchup ? "top-matchup-pin" : ""}" style="width:32px;height:32px;"><span class="pin-inner">🏆</span>${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`
+              : `<div class="logo-pin-marker ${topMatchup ? "top-matchup-pin" : ""}" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`,
+            iconSize: isTourney ? [32, 32] : [34, 40],
+            iconAnchor: isTourney ? [16, 16] : [17, 39],
+            popupAnchor: isTourney ? [0, -18] : [0, -36]
+          });
+          const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(gymName + ", " + gymAddr)}`;
+          const popupHtml = `
+            <div class="font-sans">
+              <div style="background:${pinColor};" class="text-white px-3.5 py-2.5 flex items-center justify-between gap-2">
+                <span class="text-[10px] font-bold uppercase tracking-wider">${isTourney ? "🏆 TOURNAMENT / NEUTRAL • " : ""}${matchupLabel}</span>
+                ${g.result ? `<span class="text-[10px] font-bold bg-white/20 px-1.5 py-0.5 rounded">FINAL</span>` : ""}
+              </div>
+              <div class="p-3.5 space-y-2.5 bg-white">
+                <div class="space-y-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-sm ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">${formatTeamLabel(away)}</span>
+                    ${hasScores ? `<span class="font-display text-base ${awayWon ? "font-bold text-hoosier-crimson" : "font-semibold text-stone-400"}">${parsed.awayScore}</span>` : ""}
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-sm ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}"><span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}</span>
+                    ${hasScores ? `<span class="font-display text-base ${homeWon ? "font-bold text-hoosier-crimson" : "font-semibold text-stone-400"}">${parsed.homeScore}</span>` : ""}
+                  </div>
+                </div>
+                <div class="text-xs text-stone-600 bg-stone-50 border border-stone-200 rounded-lg p-2.5 space-y-1">
+                  ${!hasScores ? `<div class="flex items-center justify-between"><span class="font-semibold text-slate-800">Tip-Off:</span><span class="font-bold text-hoosier-crimson">${g.result || g.time}</span></div>` : ""}
+                  <div class="font-semibold">${isTourney ? "Venue: " : "Home Gym: "}${gymName}</div>
+                  <div class="text-[11px] text-stone-500">${gymAddr}</div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center text-[11px] font-semibold bg-stone-100 hover:bg-stone-200 text-slate-800 py-1.5 rounded-lg border border-stone-300 transition">Directions</a>
+                  <button onclick="openTeamModal('${home.id}')" class="flex-1 text-center text-[11px] font-semibold bg-hoosier-crimson hover:bg-hoosier-dark text-white py-1.5 rounded-lg transition cursor-pointer">View Team Schedule</button>
+                </div>
+              </div>
+            </div>`;
+          marker = L.marker([pinLat, pinLng], { icon }).bindPopup(popupHtml);
+          marker.addTo(markersLayer);
+        }
+
+        const card = document.createElement("div");
+        card.className = `bg-white rounded-xl border ${topMatchup ? "border-amber-400 ring-1 ring-amber-300/60" : isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition ${hasPin ? "cursor-pointer" : ""} flex flex-col justify-between`;
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-stone-100 text-stone-700 border-stone-200">${matchupLabel}</span>
+                ${isTourney ? `<span class="text-[10px] font-bold bg-violet-100 text-violet-800 border border-violet-300 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
+                ${!hasPin ? `<span class="text-[10px] font-semibold bg-stone-100 text-stone-500 border border-stone-200 px-1.5 py-0.5 rounded-full">Pin pending</span>` : ""}
+              </div>
+              <span class="text-xs font-bold ${g.result ? "text-emerald-700" : "text-hoosier-crimson"} shrink-0">${g.result ? "FINAL" : g.time}</span>
+            </div>
+            <div class="space-y-1">
+              <div class="flex items-center justify-between gap-2 text-sm">
+                <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
+                  ${formatTeamLabel(away)}
+                </button>
+                ${hasScores ? `<span class="font-display text-base leading-none ${awayWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.awayScore}</span>` : ""}
+              </div>
+              <div class="flex items-center justify-between gap-2 text-sm">
+                <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
+                  <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}
+                </button>
+                ${hasScores ? `<span class="font-display text-base leading-none ${homeWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.homeScore}</span>` : ""}
+              </div>
+            </div>
+          </div>
+          <div class="mt-2.5 pt-2 border-t border-stone-100 flex items-center justify-between gap-2 text-[11px] text-stone-500">
+            <span class="truncate font-medium">${gymName} • ${gymCity}</span>
+            <button type="button" data-team="${home.id}" class="team-link text-hoosier-crimson font-bold hover:underline shrink-0 cursor-pointer">Schedule →</button>
+          </div>`;
+
+        card.addEventListener("click", (e) => {
+          const teamBtn = e.target.closest(".team-link");
+          if (teamBtn) { e.stopPropagation(); openTeamModal(teamBtn.dataset.team); return; }
+          if (hasPin && marker) {
+            document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "center" });
+            map.setView([pinLat, pinLng], 11, { animate: true });
+            marker.openPopup();
+          }
+        });
+        listEl.appendChild(card);
+      });
+    }
+
+    // G. TEAM SCHEDULE MODAL
+    window.openTeamModal = function(teamId) {
+      const s = SCHOOLS[teamId];
+      const modal = document.getElementById("teamModal");
+      if (!s || !modal) return;
+      document.getElementById("modalTeamName").textContent = formatTeamLabel(s);
+      document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
+      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${s.record} • ${s.city}, IN`;
+      document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
+      document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
+      document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#990000";
+
+      const teamGames = GAMES.filter(g => g.home === teamId || g.away === teamId).sort((a, b) => a.date.localeCompare(b.date));
+      const tbody = document.getElementById("modalScheduleBody");
+      tbody.innerHTML = "";
+      teamGames.forEach(g => {
+        const isHome = g.home === teamId;
+        const opp = SCHOOLS[isHome ? g.away : g.home];
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-stone-50";
+        tr.innerHTML = `
+          <td class="px-3 py-2.5 font-medium text-stone-700 whitespace-nowrap">${formatDateShort(g.date)}</td>
+          <td class="px-3 py-2.5 font-semibold text-slate-900">${opp ? formatTeamLabel(opp) : (isHome ? g.away : g.home)}</td>
+          <td class="px-3 py-2.5 text-stone-500">${isHome ? "Home" : "Away"}</td>
+          <td class="px-3 py-2.5 text-right font-semibold ${g.result ? "text-emerald-700" : "text-slate-700"}">${g.result || g.time}</td>`;
+        tbody.appendChild(tr);
+      });
+      modal.classList.remove("hidden");
+    };
+
+    // H. EVENTS
+    function bindEvents() {
+      document.getElementById("toggleCalendarBtn").addEventListener("click", () => {
+        calendarOpen = !calendarOpen;
+        document.getElementById("calendarPanel").classList.toggle("hidden", !calendarOpen);
+        document.getElementById("toggleCalendarText").textContent = calendarOpen ? "Hide Month Calendar" : "Show Month Calendar";
+      });
+      document.getElementById("prevDateBtn").addEventListener("click", () => {
+        if (!UNIQUE_GAME_DATES.length) return;
+        const idx = UNIQUE_GAME_DATES.indexOf(selectedDate);
+        selectedDate = idx > 0 ? UNIQUE_GAME_DATES[idx - 1] : UNIQUE_GAME_DATES[0];
+        activeMonthKey = selectedDate.slice(0, 7);
+        document.getElementById("nativeDatePicker").value = selectedDate;
+        updateUI();
+      });
+      document.getElementById("nextDateBtn").addEventListener("click", () => {
+        if (!UNIQUE_GAME_DATES.length) return;
+        const idx = UNIQUE_GAME_DATES.indexOf(selectedDate);
+        if (idx !== -1 && idx < UNIQUE_GAME_DATES.length - 1) selectedDate = UNIQUE_GAME_DATES[idx + 1];
+        else { const n = UNIQUE_GAME_DATES.find(d => d > selectedDate); if (n) selectedDate = n; }
+        activeMonthKey = selectedDate.slice(0, 7);
+        document.getElementById("nativeDatePicker").value = selectedDate;
+        updateUI();
+      });
+      document.getElementById("todayDateBtn").addEventListener("click", () => {
+        selectedDate = TODAY_STR; activeMonthKey = TODAY_STR.slice(0, 7);
+        document.getElementById("nativeDatePicker").value = selectedDate; updateUI();
+      });
+      document.getElementById("nativeDatePicker").addEventListener("change", (e) => {
+        if (e.target.value) { selectedDate = e.target.value; activeMonthKey = selectedDate.slice(0, 7); updateUI(); }
+      });
+      document.getElementById("conferenceSelect").addEventListener("change", (e) => { selectedConference = e.target.value; updateUI(); });
+      document.getElementById("schoolSelect").addEventListener("change", (e) => { selectedSchool = e.target.value; updateUI(); });
+      const searchInput = document.getElementById("searchInput"), clearBtn = document.getElementById("clearSearchBtn");
+      searchInput.addEventListener("input", (e) => { searchQuery = e.target.value; clearBtn.classList.toggle("hidden", !searchQuery); updateUI(); });
+      clearBtn.addEventListener("click", () => { searchQuery = ""; searchInput.value = ""; clearBtn.classList.add("hidden"); updateUI(); });
+      document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+        selectedConference = "All"; selectedSchool = "All"; searchQuery = ""; searchInput.value = "";
+        clearBtn.classList.add("hidden");
+        document.getElementById("conferenceSelect").value = "All";
+        document.getElementById("schoolSelect").value = "All";
+        updateUI();
+      });
+      const teamModal = document.getElementById("teamModal");
+      document.getElementById("closeTeamModalBtn").addEventListener("click", () => teamModal.classList.add("hidden"));
+      teamModal.addEventListener("click", (e) => { if (e.target === teamModal) teamModal.classList.add("hidden"); });
+      const dataModal = document.getElementById("dataModal");
+      document.getElementById("openDataModalBtn").addEventListener("click", () => dataModal.classList.remove("hidden"));
