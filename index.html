@@ -851,16 +851,16 @@
     }
 
     function isTopMatchup(g) {
-      return isTop10(g.home_sagarin_overall, g.home_sagarin_class) &&
-             isTop10(g.away_sagarin_overall, g.away_sagarin_class);
+      const home = SCHOOLS[g.home] || {};
+      const away = SCHOOLS[g.away] || {};
+      return isTop10(g.home_sagarin_overall ?? home.sagarin_overall, g.home_sagarin_class ?? home.sagarin_class) &&
+             isTop10(g.away_sagarin_overall ?? away.sagarin_overall, g.away_sagarin_class ?? away.sagarin_class);
     }
 
     function formatSagarin(overall, classRank, schoolClass) {
-      if (!overall && !classRank) return "";
-      const parts = [];
-      if (overall) parts.push(`#${overall} Overall`);
-      if (classRank) parts.push(`#${classRank} ${schoolClass || "Class"}`);
-      return `<div class="text-[10px] font-medium text-stone-500 mt-0.5"><span class="font-semibold text-stone-700">Sagarin:</span> ${parts.join(" • ")}</div>`;
+      const ovLabel = overall ? `#${overall}` : "—";
+      const clsLabel = classRank ? `#${classRank}` : "—";
+      return `<div class="text-[10px] font-medium text-stone-500 mt-0.5"><span class="font-semibold text-stone-700">Sagarin:</span> ${ovLabel} Overall • ${clsLabel} ${schoolClass || "Class"}</div>`;
     }
 
     function updateUI() {
@@ -989,8 +989,8 @@
         marker.addTo(markersLayer);
 
         // Game Card (Responsive Grid)
-        const awaySagarinHtml = formatSagarin(g.away_sagarin_overall, g.away_sagarin_class, away.cls);
-        const homeSagarinHtml = formatSagarin(g.home_sagarin_overall, g.home_sagarin_class, home.cls);
+        const awaySagarinHtml = formatSagarin(g.away_sagarin_overall ?? away.sagarin_overall, g.away_sagarin_class ?? away.sagarin_class, away.cls);
+        const homeSagarinHtml = formatSagarin(g.home_sagarin_overall ?? home.sagarin_overall, g.home_sagarin_class ?? home.sagarin_class, home.cls);
         const isPastDate = g.date < new Date().toISOString().slice(0, 10);
         const scoreStripHtml = (g.result || isPastDate)
           ? `<div class="mt-2 px-2.5 py-1 rounded-lg text-[11px] font-semibold ${
