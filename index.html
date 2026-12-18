@@ -361,8 +361,8 @@
       <div id="calendarGrid" class="grid grid-cols-7 gap-1"></div>
     </section>
 
-    <!-- Interactive Map Section (Narrowed Container) -->
-    <section id="mapSection" class="max-w-4xl mx-auto w-full bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
+    <!-- Interactive Map Section -->
+    <section id="mapSection" class="bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
       <div class="bg-slate-900 text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
         <div id="statsSummary" class="flex flex-wrap items-center gap-3 font-semibold"></div>
         <div class="flex items-center gap-3">
@@ -373,7 +373,7 @@
           </button>
         </div>
       </div>
-      <div id="map" class="w-full h-[320px] sm:h-[380px] lg:h-[420px] z-10"></div>
+      <div id="map" class="w-full h-[380px] sm:h-[460px] lg:h-[520px] z-10"></div>
     </section>
 
     <!-- Daily Games Card Grid -->
@@ -697,11 +697,7 @@
               time: r.time || r.info || "TBA",
               tag: r.tag || "Live Sync",
               result: r.result || null,
-              venue: r.venue || null,
-              home_sagarin_overall: r.home_sagarin_overall || null,
-              home_sagarin_class: r.home_sagarin_class || null,
-              away_sagarin_overall: r.away_sagarin_overall || null,
-              away_sagarin_class: r.away_sagarin_class || null
+              venue: r.venue || null
             });
           }
         });
@@ -854,14 +850,6 @@
     // -----------------------------------------------------------------------
     // F. RENDER UI: COUNTS, LIST & LEAFLET MAP PINS
     // -----------------------------------------------------------------------
-    function formatSagarin(overall, classRank, schoolClass) {
-      if (!overall && !classRank) return "";
-      const parts = [];
-      if (overall) parts.push(`#${overall} Overall`);
-      if (classRank) parts.push(`#${classRank} ${schoolClass || "Class"}`);
-      return `<div class="text-[10px] font-medium text-stone-500 mt-0.5"><span class="font-semibold text-stone-700">Sagarin:</span> ${parts.join(" • ")}</div>`;
-    }
-
     function updateUI() {
       renderMonthTabs();
       renderCalendarGrid();
@@ -987,15 +975,6 @@
         marker.addTo(markersLayer);
 
         // Game Card (Responsive Grid)
-        const awaySagarinHtml = formatSagarin(g.away_sagarin_overall, g.away_sagarin_class, away.cls);
-        const homeSagarinHtml = formatSagarin(g.home_sagarin_overall, g.home_sagarin_class, home.cls);
-        const isPastDate = g.date < new Date().toISOString().slice(0, 10);
-        const scoreStripHtml = (g.result || isPastDate)
-          ? `<div class="mt-2 px-2.5 py-1 rounded-lg text-[11px] font-semibold ${
-              g.result ? "bg-emerald-50 text-emerald-800 border border-emerald-200" : "bg-stone-50 text-stone-500 border border-stone-200"
-            }">${g.result ? `Final: ${g.result}` : "Final: Score pending"}</div>`
-          : "";
-
         const card = document.createElement("div");
         card.className = `bg-white rounded-xl border ${isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition cursor-pointer flex flex-col justify-between`;
         card.innerHTML = `
@@ -1010,25 +989,18 @@
             </div>
             <div class="space-y-1">
               <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
-                <div>
-                  <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
-                    ${away.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${away.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>`}${away.name}
-                  </button>
-                  ${awaySagarinHtml}
-                </div>
+                <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
+                  ${away.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${away.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[away.cls]}">${away.cls}</span>`}${away.name}
+                </button>
                 <span class="text-xs font-normal text-stone-500 shrink-0">${away.record}</span>
               </div>
               <div class="text-sm font-bold text-slate-900 flex items-center justify-between gap-2">
-                <div>
-                  <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
-                    <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${home.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${home.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>`}${home.name}
-                  </button>
-                  ${homeSagarinHtml}
-                </div>
+                <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer">
+                  <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${home.rank ? `<span class="text-[10px] font-bold bg-amber-300 text-slate-900 px-1.5 py-0.5 rounded mr-1">${home.rank}</span>` : `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border mr-1 ${CLASS_BADGES[home.cls]}">${home.cls}</span>`}${home.name}
+                </button>
                 <span class="text-xs font-normal text-stone-500 shrink-0">${home.record}</span>
               </div>
             </div>
-            ${scoreStripHtml}
           </div>
           <div class="mt-2.5 pt-2 border-t border-stone-100 flex items-center justify-between gap-2 text-[11px] text-stone-500">
             <span class="truncate font-medium ${isTourney ? "text-violet-800" : ""}">${gymName} • ${gymCity}</span>
