@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T06:38:57.702138Z",
+  "last_updated": "2026-12-19T07:38:36.122306Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -10998,8 +10998,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -11302,17 +11302,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Bethesda Christian",
+      "home": "Believe Circle City",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Believe Circle City",
-      "home": "Bethesda Christian",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12158,19 +12158,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -12246,17 +12246,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
+      "away": "Rock Creek Academy",
       "home": "Mitchell",
-      "time": "7:30 PM",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
+      "away": "Seven Oaks",
       "home": "Mitchell",
-      "time": "1:30 PM",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12374,17 +12374,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Seven Oaks",
+      "home": "Rock Creek Academy",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Seven Oaks",
-      "time": "4:30 PM",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
