@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T22:18:47.486200Z",
+  "last_updated": "2026-12-19T22:53:37.305515Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -10670,8 +10670,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -10998,8 +10998,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -11494,8 +11494,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
