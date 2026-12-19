@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:38:36.122306Z",
+  "last_updated": "2026-12-19T08:28:35.241543Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -10662,8 +10662,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "10:45 AM",
       "result": null,
       "tag": "Neutral"
@@ -10998,8 +10998,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -12158,19 +12158,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
