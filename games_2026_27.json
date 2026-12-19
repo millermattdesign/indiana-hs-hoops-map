@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T17:26:17.926453Z",
+  "last_updated": "2026-12-19T17:53:31.429187Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -10670,8 +10670,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -11342,6 +11342,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11355,14 +11363,6 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
