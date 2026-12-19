@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T14:56:17.548375Z",
+  "last_updated": "2026-12-19T15:23:38.594521Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -5872,8 +5872,8 @@
       "date": "2026-12-11",
       "away": "Christel House",
       "home": "Indianapolis Tindley 1A \u00a9",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "62-66",
       "tag": "Live Sync"
     },
     {
@@ -8680,8 +8680,8 @@
       "date": "2026-12-18",
       "away": "Indianapolis Attucks",
       "home": "Indianapolis Tindley 1A \u00a9",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "73-69",
       "tag": "Live Sync"
     },
     {
@@ -10358,9 +10358,9 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
-      "time": "1:30 PM",
+      "away": "North Newton",
+      "home": "North Montgomery",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10662,16 +10662,16 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "10:45 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -11494,8 +11494,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -12158,19 +12158,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
