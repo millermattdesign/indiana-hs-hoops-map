@@ -546,7 +546,7 @@
     const EVENT_OVERRIDES = [
       {
         dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
-        teams: ["martinsville", "terrehautenorth", "edgewood", "northview", "westvigo", "terrehautesouth", "caseywestfield", "greencastle", "sullivan", "shakamak", "marshall", "bloomfield", "northvermillion", "parkeheritage", "southvermillion", "cloverdale"],
+        teams: ["martinsville", "terrehautenorth", "edgewood", "northview", "westvigo", "terrehautesouth", "caseywestfield", "caseywestfieldill", "greencastle", "sullivan", "shakamak", "marshall", "marshallill", "bloomfield", "northvermillion", "parkeheritage", "southvermillion", "cloverdale"],
         venue: "terrehautenorth"
       },
       {
@@ -1042,6 +1042,71 @@
         return;
       }
 
+      // Group games by exact coordinates so tournament sites show ALL games in one popup
+      const pinGroups = new Map();
+      const coordKeyToMarker = new Map();
+      games.forEach(g => {
+        const home = SCHOOLS[g.home];
+        const venueObj = resolveVenueObj(g);
+        const pinLat = venueObj ? venueObj.lat : home.lat;
+        const pinLng = venueObj ? venueObj.lng : home.lng;
+        if (typeof pinLat === "number" && typeof pinLng === "number") {
+          const coordKey = `${pinLat.toFixed(5)},${pinLng.toFixed(5)}`;
+          if (!pinGroups.has(coordKey)) {
+            pinGroups.set(coordKey, {
+              coordKey,
+              lat: pinLat,
+              lng: pinLng,
+              isTourney: Boolean(venueObj),
+              gymName: venueObj ? venueObj.name : home.gym,
+              gymAddr: venueObj ? venueObj.address : home.address,
+              games: []
+            });
+          }
+          pinGroups.get(coordKey).games.push(g);
+        }
+      });
+
+      pinGroups.forEach(group => {
+        const count = group.games.length;
+        const pinColor = group.isTourney ? "#6D28D9" : "#990000";
+        const icon = L.divIcon({
+          className: "",
+          html: group.isTourney
+            ? `<div class="gym-marker tourney-pin" style="width:32px;height:32px;"><span class="pin-inner">${count > 1 ? count : "🏆"}</span></div>`
+            : `<div class="logo-pin-marker" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${count > 1 ? `<span class="top-badge" style="background:#990000;color:#fff;font-weight:700;">${count}</span>` : ""}</div>`,
+          iconSize: group.isTourney ? [32, 32] : [34, 40],
+          iconAnchor: group.isTourney ? [16, 16] : [17, 39],
+          popupAnchor: group.isTourney ? [0, -18] : [0, -36]
+        });
+
+        const gamesHtml = group.games.map(g => {
+          const h = SCHOOLS[g.home], a = SCHOOLS[g.away];
+          return `
+            <div class="py-1.5 border-b border-stone-100 last:border-b-0 flex items-center justify-between gap-2 text-xs">
+              <div class="font-bold text-slate-900">${formatTeamLabel(a)} <span class="text-stone-400 font-normal">${group.isTourney ? "vs" : "@"}</span> ${formatTeamLabel(h)}</div>
+              <span class="font-semibold text-hoosier-crimson shrink-0">${g.result || g.time}</span>
+            </div>`;
+        }).join("");
+
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(group.gymName + ", " + group.gymAddr)}`;
+        const popupHtml = `
+          <div class="font-sans">
+            <div style="background:${pinColor};" class="text-white px-3.5 py-2.5 flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider">${group.isTourney ? "🏆 TOURNAMENT / NEUTRAL • " : ""}${count} ${count === 1 ? "GAME" : "GAMES"}</span>
+            </div>
+            <div class="p-3.5 space-y-2 bg-white">
+              <div class="text-xs font-bold text-slate-900">${group.gymName}</div>
+              <div class="text-[11px] text-stone-500 -mt-1">${group.gymAddr}</div>
+              <div class="max-h-48 overflow-y-auto custom-scroll border-t border-stone-200 pt-1">${gamesHtml}</div>
+              <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="block text-center text-[11px] font-semibold bg-stone-100 hover:bg-stone-200 text-slate-800 py-1.5 rounded-lg border border-stone-300 transition">Directions</a>
+            </div>
+          </div>`;
+        const marker = L.marker([group.lat, group.lng], { icon }).bindPopup(popupHtml);
+        marker.addTo(markersLayer);
+        coordKeyToMarker.set(group.coordKey, marker);
+      });
+
       games.forEach(g => {
         const home = SCHOOLS[g.home];
         const away = SCHOOLS[g.away];
@@ -1051,10 +1116,9 @@
         const pinLat = venueObj ? venueObj.lat : home.lat;
         const pinLng = venueObj ? venueObj.lng : home.lng;
         const hasPin = typeof pinLat === "number" && typeof pinLng === "number";
+        const coordKey = hasPin ? `${pinLat.toFixed(5)},${pinLng.toFixed(5)}` : null;
         const gymName = venueObj ? venueObj.name : home.gym;
-        const gymAddr = venueObj ? venueObj.address : home.address;
         const gymCity = venueObj ? venueObj.city : home.city;
-        const pinColor = isTourney ? "#6D28D9" : "#990000";
         const topMatchup = isTopMatchup(g);
         const matchupLabel = g.tag || (home.conf === away.conf ? home.conf : "Non-Conference");
 
@@ -1062,50 +1126,6 @@
         const hasScores = parsed && parsed.awayScore !== null && parsed.homeScore !== null;
         const awayWon = hasScores && parsed.winner === "away";
         const homeWon = hasScores && parsed.winner === "home";
-
-        let marker = null;
-        if (hasPin) {
-          const icon = L.divIcon({
-            className: "",
-            html: isTourney
-              ? `<div class="gym-marker tourney-pin ${topMatchup ? "top-matchup-pin" : ""}" style="width:32px;height:32px;"><span class="pin-inner">🏆</span>${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`
-              : `<div class="logo-pin-marker ${topMatchup ? "top-matchup-pin" : ""}" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${topMatchup ? `<span class="top-badge">★</span>` : ""}</div>`,
-            iconSize: isTourney ? [32, 32] : [34, 40],
-            iconAnchor: isTourney ? [16, 16] : [17, 39],
-            popupAnchor: isTourney ? [0, -18] : [0, -36]
-          });
-          const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(gymName + ", " + gymAddr)}`;
-          const popupHtml = `
-            <div class="font-sans">
-              <div style="background:${pinColor};" class="text-white px-3.5 py-2.5 flex items-center justify-between gap-2">
-                <span class="text-[10px] font-bold uppercase tracking-wider">${isTourney ? "🏆 TOURNAMENT / NEUTRAL • " : ""}${matchupLabel}</span>
-                ${g.result ? `<span class="text-[10px] font-bold bg-white/20 px-1.5 py-0.5 rounded">FINAL</span>` : ""}
-              </div>
-              <div class="p-3.5 space-y-2.5 bg-white">
-                <div class="space-y-1.5">
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="text-sm ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">${formatTeamLabel(away)}</span>
-                    ${hasScores ? `<span class="font-display text-base ${awayWon ? "font-bold text-hoosier-crimson" : "font-semibold text-stone-400"}">${parsed.awayScore}</span>` : ""}
-                  </div>
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="text-sm ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}"><span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}</span>
-                    ${hasScores ? `<span class="font-display text-base ${homeWon ? "font-bold text-hoosier-crimson" : "font-semibold text-stone-400"}">${parsed.homeScore}</span>` : ""}
-                  </div>
-                </div>
-                <div class="text-xs text-stone-600 bg-stone-50 border border-stone-200 rounded-lg p-2.5 space-y-1">
-                  ${!hasScores ? `<div class="flex items-center justify-between"><span class="font-semibold text-slate-800">Tip-Off:</span><span class="font-bold text-hoosier-crimson">${g.result || g.time}</span></div>` : ""}
-                  <div class="font-semibold">${isTourney ? "Venue: " : "Home Gym: "}${gymName}</div>
-                  <div class="text-[11px] text-stone-500">${gymAddr}</div>
-                </div>
-                <div class="flex items-center gap-2">
-                  <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center text-[11px] font-semibold bg-stone-100 hover:bg-stone-200 text-slate-800 py-1.5 rounded-lg border border-stone-300 transition">Directions</a>
-                  <button onclick="openTeamModal('${home.id}')" class="flex-1 text-center text-[11px] font-semibold bg-hoosier-crimson hover:bg-hoosier-dark text-white py-1.5 rounded-lg transition cursor-pointer">View Team Schedule</button>
-                </div>
-              </div>
-            </div>`;
-          marker = L.marker([pinLat, pinLng], { icon }).bindPopup(popupHtml);
-          marker.addTo(markersLayer);
-        }
 
         const card = document.createElement("div");
         card.className = `bg-white rounded-xl border ${topMatchup ? "border-amber-400 ring-1 ring-amber-300/60" : isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition ${hasPin ? "cursor-pointer" : ""} flex flex-col justify-between`;
@@ -1142,6 +1162,7 @@
         card.addEventListener("click", (e) => {
           const teamBtn = e.target.closest(".team-link");
           if (teamBtn) { e.stopPropagation(); openTeamModal(teamBtn.dataset.team); return; }
+          const marker = coordKey ? coordKeyToMarker.get(coordKey) : null;
           if (hasPin && marker) {
             document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "center" });
             map.setView([pinLat, pinLng], 11, { animate: true });
