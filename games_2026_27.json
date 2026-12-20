@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T21:34:17.939789Z",
+  "last_updated": "2026-12-20T22:31:52.903320Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -12246,17 +12246,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
+      "away": "Seven Oaks",
       "home": "Mitchell",
-      "time": "1:30 PM",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
+      "away": "Rock Creek Academy",
       "home": "Mitchell",
-      "time": "7:30 PM",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12374,17 +12374,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Rock Creek Academy",
-      "time": "4:30 PM",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Rock Creek Academy",
+      "home": "Seven Oaks",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
