@@ -587,7 +587,7 @@
       // Dec. 1–5: Lafayette Tournament (IU Health Hoops Classic)
       {
         dates: ["2026-12-01", "2026-12-04"],
-        teams: ["lafayettejeff", "westlafayette", "harrisonwestlafayette", "harrison", "twinlakes"],
+        teams: ["lafayettejeff", "westlafayette", "harrisonwestlafayette", "twinlakes"],
         venue: "harrisonwestlafayette"
       },
       {
@@ -597,7 +597,7 @@
       },
       {
         dates: ["2026-12-05"],
-        teams: ["twinlakes", "tricounty", "bentoncentral", "lafayettecentralcatholic", "harrisonwestlafayette", "harrison", "westlafayette", "lafayettejeff", "mccutcheon"],
+        teams: ["twinlakes", "tricounty", "bentoncentral", "lafayettecentralcatholic", "harrisonwestlafayette", "westlafayette", "lafayettejeff", "mccutcheon"],
         venue: "lafayettejeff"
       },
       // Dec. 4–5: Banks of Wabash Tournament (Banks of the Wabash Classic)
@@ -856,7 +856,7 @@
       // Dec. 29–30: LaPorte Tournament
       {
         dates: ["2026-12-29", "2026-12-30"],
-        teams: ["lowell", "laporte", "harrisonwestlafayette", "harrison", "franklin", "marquettecatholic", "warsaw", "munster", "michigancity"],
+        teams: ["lowell", "laporte", "harrisonwestlafayette", "franklin", "marquettecatholic", "warsaw", "munster", "michigancity"],
         venue: "laporte"
       },
       // Dec. 29–30: Lawrenceburg Tournament (Ray Furney Holiday Classic)
@@ -1139,14 +1139,30 @@
         const hNorm = normalizeKey(homeName);
         const n1Norm = normalizeKey(n1);
         const n2Norm = normalizeKey(n2);
-        if (n1Norm && (n1Norm.includes(aNorm) || aNorm.includes(n1Norm))) {
+
+        // 1. Exact matches first (prevents "Triton" matching "Triton Central", "Madison" matching "Madison-Grant", etc.)
+        if (n1Norm === aNorm && n2Norm === hNorm) {
           awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
-        } else if (n1Norm && (n1Norm.includes(hNorm) || hNorm.includes(n1Norm))) {
+        } else if (n1Norm === hNorm && n2Norm === aNorm) {
           homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
-        } else if (n2Norm && (n2Norm.includes(hNorm) || hNorm.includes(n2Norm))) {
+        } else if (n1Norm === aNorm) {
           awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
-        } else if (n2Norm && (n2Norm.includes(aNorm) || aNorm.includes(n2Norm))) {
+        } else if (n1Norm === hNorm) {
           homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
+        } else if (n2Norm === hNorm) {
+          awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
+        } else if (n2Norm === aNorm) {
+          homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
+        } else {
+          // 2. Fallback: test the longer name first so prefixes don't collide
+          const aLen = aNorm.length, hLen = hNorm.length;
+          if (aLen >= hLen) {
+            if (n1Norm.includes(aNorm)) { awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10); }
+            else if (n1Norm.includes(hNorm)) { homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10); }
+          } else {
+            if (n1Norm.includes(hNorm)) { homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10); }
+            else if (n1Norm.includes(aNorm)) { awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10); }
+          }
         }
       }
 
