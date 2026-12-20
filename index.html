@@ -542,6 +542,40 @@
       "riverview health arena": "riverviewhealtharena"
     };
 
+    // Automatic tournament/shootout overrides (works even when JSON tag is just "Neutral")
+    const EVENT_OVERRIDES = [
+      {
+        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["martinsville", "terrehautenorth", "edgewood", "northview", "westvigo", "terrehautesouth", "caseywestfield", "greencastle", "sullivan", "shakamak", "marshall", "bloomfield", "northvermillion", "parkeheritage", "southvermillion", "cloverdale"],
+        venue: "terrehautenorth"
+      },
+      {
+        dates: ["2026-12-22"],
+        teams: ["oakhill", "terrehautenorth", "homestead", "newalbany"],
+        venue: "newcastle"
+      },
+      {
+        dates: ["2026-11-28"],
+        teams: ["michigancity", "hammondmorton", "sbwashington", "gary21stcentury"],
+        venue: "michigancity"
+      },
+      {
+        dates: ["2026-12-19"],
+        teams: ["northdaviess", "evansvillecentral", "princeton", "evansvillereitz", "libertychristian", "castle", "hendersoncounty", "evansvillenorth", "austin", "materdei", "anderson", "bosse", "carmel", "evansvilleharrison", "lawrencecentral", "gibsonsouthern"],
+        venue: "bosse"
+      },
+      {
+        dates: ["2026-12-19"],
+        teams: ["cloverdale", "trinitylutheran", "bedfordnorthlawrence", "culveracademy", "parkeheritage", "claycity", "springsvalley", "loogootee"],
+        venue: "loogootee"
+      },
+      {
+        dates: ["2027-01-02"],
+        teams: ["libertychristian", "sheridan", "westview", "barrreeve", "fortwaynesnider", "lawrencenorth", "newalbany", "guerin", "crownpoint", "hse"],
+        venue: "riverviewhealtharena"
+      }
+    ];
+
     // B. SEED SCHOOLS & MANUAL OVERRIDES (These override school_coords.json)
     const SCHOOLS = {
       fishers: { id: "fishers", name: "Fishers", cls: "4A", rank: "#1 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Fishers", lat: 39.9746, lng: -85.9788, gym: "Fishers Tiger Den", address: "13000 Promise Rd, Fishers, IN 46038" },
@@ -652,6 +686,20 @@
 
     function resolveVenueObj(g) {
       let key = g.venue || null;
+
+      // 1. Check date + team overrides (works even when JSON tag is just "Neutral")
+      if (!key && g.date) {
+        const homeId = g.home || "";
+        const awayId = g.away || "";
+        for (const ev of EVENT_OVERRIDES) {
+          if (ev.dates.includes(g.date) && ev.teams.includes(homeId) && ev.teams.includes(awayId)) {
+            key = ev.venue;
+            break;
+          }
+        }
+      }
+
+      // 2. Fallback to tag keyword match
       if (!key && g.tag) {
         const tagLower = String(g.tag).toLowerCase();
         for (const [pattern, hostKey] of Object.entries(TOURNAMENT_HOSTS)) {
@@ -661,6 +709,7 @@
           }
         }
       }
+
       if (!key) return null;
       if (VENUES[key]) return VENUES[key];
       if (SCHOOLS[key]) {
