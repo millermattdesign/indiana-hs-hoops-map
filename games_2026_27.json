@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:50:41.920136Z",
+  "last_updated": "2026-12-20T17:42:44.433897Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -10662,8 +10662,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "10:45 AM",
       "result": null,
       "tag": "Neutral"
@@ -11494,8 +11494,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
