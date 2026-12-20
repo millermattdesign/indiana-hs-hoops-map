@@ -840,7 +840,8 @@
         const home = SCHOOLS[g.home];
         if (sb[home.cls] !== undefined) sb[home.cls]++;
         if (g.venue) sb.tourney++;
-        if ((g.venue && VENUES[g.venue]) || (typeof home.lat === "number" && typeof home.lng === "number")) sb.mapped++;
+        const vCheck = g.venue ? (VENUES[g.venue] || SCHOOLS[g.venue]) : null;
+        if ((vCheck && typeof vCheck.lat === "number" && typeof vCheck.lng === "number") || (typeof home.lat === "number" && typeof home.lng === "number")) sb.mapped++;
       });
       document.getElementById("statsSummary").innerHTML = `
         <span class="text-white">Total: ${games.length}</span>
@@ -864,7 +865,15 @@
       games.forEach(g => {
         const home = SCHOOLS[g.home];
         const away = SCHOOLS[g.away];
-        const venueObj = g.venue ? VENUES[g.venue] : null;
+        const venueObj = g.venue
+          ? (VENUES[g.venue] || (SCHOOLS[g.venue] ? {
+              name: SCHOOLS[g.venue].gym,
+              city: SCHOOLS[g.venue].city,
+              lat: SCHOOLS[g.venue].lat,
+              lng: SCHOOLS[g.venue].lng,
+              address: SCHOOLS[g.venue].address
+            } : null))
+          : null;
         const isTourney = Boolean(venueObj);
 
         const pinLat = venueObj ? venueObj.lat : home.lat;
