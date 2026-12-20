@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T13:21:51.554297Z",
+  "last_updated": "2026-12-20T14:21:18.614803Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4345,
@@ -10113,7 +10113,7 @@
       "away": "Frontier",
       "home": "South Newton 1A \u00a9",
       "time": "FINAL",
-      "result": "59-30",
+      "result": "59-32",
       "tag": "Live Sync"
     },
     {
@@ -10670,8 +10670,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -10998,8 +10998,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -28774,7 +28774,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -28782,7 +28782,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
