@@ -544,34 +544,432 @@
 
     // Automatic tournament/shootout overrides (works even when JSON tag is just "Neutral")
     const EVENT_OVERRIDES = [
+      // Nov. 23–27: Chicago Bloom (Ill.) Tournament (Byrd Thanksgiving Tournament)
       {
-        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
-        teams: ["martinsville", "terrehautenorth", "edgewood", "northview", "westvigo", "terrehautesouth", "caseywestfield", "caseywestfieldill", "greencastle", "sullivan", "shakamak", "marshall", "marshallill", "bloomfield", "northvermillion", "parkeheritage", "southvermillion", "cloverdale"],
-        venue: "terrehautenorth"
+        dates: ["2026-11-23", "2026-11-25", "2026-11-27"],
+        teams: ["hammondcentral", "stfrancisdesalesill", "chicagobloomill", "chicagobloom", "hillcrestill"],
+        venue: "chicagobloom"
       },
+      // Nov. 28: Indianapolis Riverside Tournament (Riverside Argonaut Invitational)
+      {
+        dates: ["2026-11-28"],
+        teams: ["missionchristian", "indianapolisriverside", "riverside", "providencecristorey", "believecirclecity"],
+        venue: "riverside"
+      },
+      // Nov. 28: Loogootee Classic (Loughmiller Tournament)
+      {
+        dates: ["2026-11-28"],
+        teams: ["loogootee", "owenvalley", "christianacademy", "sevenoaks"],
+        venue: "loogootee"
+      },
+      // Nov. 28: Michigan City Tournament
+      {
+        dates: ["2026-11-28"],
+        teams: ["michigancity", "hammondmorton", "sbwashington", "southbendwashington", "gary21stcentury"],
+        venue: "michigancity"
+      },
+      // Dec. 1–4: Cass County Tournament (Logansport Savings Bank Invitational)
+      {
+        dates: ["2026-12-01"],
+        teams: ["caston", "logansport"],
+        venue: "caston"
+      },
+      {
+        dates: ["2026-12-02"],
+        teams: ["lewiscass", "pioneer"],
+        venue: "pioneer"
+      },
+      {
+        dates: ["2026-12-04"],
+        teams: ["logansport", "pioneer", "caston", "lewiscass"],
+        venue: "logansport"
+      },
+      // Dec. 1–5: Lafayette Tournament (IU Health Hoops Classic)
+      {
+        dates: ["2026-12-01", "2026-12-04"],
+        teams: ["lafayettejeff", "westlafayette", "harrisonwestlafayette", "harrison", "twinlakes"],
+        venue: "harrisonwestlafayette"
+      },
+      {
+        dates: ["2026-12-01", "2026-12-04"],
+        teams: ["cascade", "bentoncentral", "mccutcheon", "lafayettecentralcatholic", "northjudson"],
+        venue: "mccutcheon"
+      },
+      {
+        dates: ["2026-12-05"],
+        teams: ["twinlakes", "tricounty", "bentoncentral", "lafayettecentralcatholic", "harrisonwestlafayette", "harrison", "westlafayette", "lafayettejeff", "mccutcheon"],
+        venue: "lafayettejeff"
+      },
+      // Dec. 4–5: Banks of Wabash Tournament (Banks of the Wabash Classic)
+      {
+        dates: ["2026-12-04", "2026-12-05"],
+        teams: ["parkeheritage", "rivertonparke", "northvermillion", "southvermillion"],
+        venue: "northvermillion"
+      },
+      // Dec. 12: Linton Classic
+      {
+        dates: ["2026-12-12"],
+        teams: ["linton", "northputnam", "robinsonill", "evansvillechristian"],
+        venue: "linton"
+      },
+      // Dec. 18–19: Bi County Tournament
+      {
+        dates: ["2026-12-18"],
+        teams: ["seeger", "covington"],
+        venue: "covington"
+      },
+      {
+        dates: ["2026-12-18"],
+        teams: ["fountaincentral", "attica"],
+        venue: "fountaincentral"
+      },
+      {
+        dates: ["2026-12-19"],
+        teams: ["covington", "attica", "seeger", "fountaincentral"],
+        venue: "fountaincentral"
+      },
+      // Dec. 18–19: Washington County Tournament (1st Harrison Bank Holiday Invitational)
+      {
+        dates: ["2026-12-18", "2026-12-19"],
+        teams: ["salem", "borden", "westwashington", "easternpekin"],
+        venue: "westwashington"
+      },
+      // Dec. 21–22: Henderson County Tournament
+      {
+        dates: ["2026-12-21", "2026-12-22"],
+        teams: ["evansvillereitz", "webstercountyky", "centralhardinky"],
+        venue: "hendersoncounty"
+      },
+      // Dec. 21–22: Lakeland Christian Tournament (Cougar Classic)
+      {
+        dates: ["2026-12-21", "2026-12-22"],
+        teams: ["lakelandchristian", "stthomasmore", "bethanychristian", "demottechristian", "clintonchristian", "whitko"],
+        venue: "gracecollege"
+      },
+      // Dec. 22–23: Crawford County Tournament (Wolfpack Holiday Classic)
+      {
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["clarksville", "randolphsouthern", "risingsun", "crawfordcounty", "northposey", "rockcreekacademy"],
+        venue: "crawfordcounty"
+      },
+      // Dec. 21–22: Delphi Tournament (Indiana Kitchen Classic)
+      {
+        dates: ["2026-12-21", "2026-12-22"],
+        teams: ["attica", "delphi", "northmontgomery", "rossville", "pioneer", "northnewton"],
+        venue: "delphi"
+      },
+      // Dec. 22–23: Edinburgh Tournament (Johnson Memorial Hospital/Sports Plus Holiday Classic)
+      {
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["indianamathscience", "edinburgh", "monrovia", "trinitylutheran", "southputnam", "greenwoodchristian", "borden", "southdearborn"],
+        venue: "edinburgh"
+      },
+      // Dec. 22–23: Fort Wayne Tournament (FWCS Holiday Tournament)
+      {
+        dates: ["2026-12-22"],
+        teams: ["fortwaynenorth", "fortwaynenorthrop", "fortwaynesnider", "fortwaynewayne", "fortwaynesouth"],
+        venue: "fortwaynesouthside"
+      },
+      {
+        dates: ["2026-12-23"],
+        teams: ["fortwaynenorth", "fortwaynenorthrop", "fortwaynesnider", "fortwaynewayne", "fortwaynesouth"],
+        venue: "fortwaynenorth"
+      },
+      // Dec. 22: Hall of Fame Tournament (Henry Community Health Hall of Fame Classic)
       {
         dates: ["2026-12-22"],
         teams: ["oakhill", "terrehautenorth", "homestead", "newalbany"],
         venue: "newcastle"
       },
+      // Dec. 22: Hamilton Heights Tournament
       {
-        dates: ["2026-11-28"],
-        teams: ["michigancity", "hammondmorton", "sbwashington", "gary21stcentury"],
-        venue: "michigancity"
+        dates: ["2026-12-22"],
+        teams: ["heritagechristian", "hamiltonheights", "covenantchristian", "parktudor"],
+        venue: "hamiltonheights"
       },
+      // Dec. 22–23: Hebron Tournament (Hawk Classic)
       {
-        dates: ["2026-12-19"],
-        teams: ["northdaviess", "evansvillecentral", "princeton", "evansvillereitz", "libertychristian", "castle", "hendersoncounty", "evansvillenorth", "austin", "materdei", "anderson", "bosse", "carmel", "evansvilleharrison", "lawrencecentral", "gibsonsouthern"],
-        venue: "bosse"
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["lakestation", "plymouth", "careeracademy", "hebron"],
+        venue: "hebron"
       },
+      // Dec. 22: Henryville Tournament (McKee Munk Invitational)
       {
-        dates: ["2026-12-19"],
-        teams: ["cloverdale", "trinitylutheran", "bedfordnorthlawrence", "culveracademy", "parkeheritage", "claycity", "springsvalley", "loogootee"],
+        dates: ["2026-12-22"],
+        teams: ["believecirclecity", "henryville", "danville", "oldenburgacademy"],
+        venue: "henryville"
+      },
+      // Dec. 22–23: Hoosier Crossroads Tournament (Bobcat of North Daviess Holiday Tournament)
+      {
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["wesdel", "paoli", "salem", "evansvillechristian", "waldron", "loogootee", "brownstowncentral", "indianapolislutheran"],
         venue: "loogootee"
       },
+      // Dec. 22: Noblesville Tournament
+      {
+        dates: ["2026-12-22"],
+        teams: ["warrencentral", "noblesville", "crownpoint", "bendavis"],
+        venue: "noblesville"
+      },
+      // Dec. 22–23: North Judson Tournament (Bailey's Discount Center Christmas Classic)
+      {
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["westcentral", "hanovercentral", "winamac", "cascade", "woodlan", "frontier", "tippecanoevalley", "northjudson"],
+        venue: "northjudson"
+      },
+      // Dec. 22–23: Scottsburg Tournament (Jim Barley Classic at the Pressure Cooker)
+      {
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["eastcentral", "libertychristian", "evansvillememorial", "westwashington", "scottsburg", "rushville"],
+        venue: "scottsburg"
+      },
+      // Dec. 22–23: Wabash County Tournament
+      {
+        dates: ["2026-12-22", "2026-12-23"],
+        teams: ["southwood", "wabash", "northfield", "manchester"],
+        venue: "manchester"
+      },
+      // Dec. 23: Bloomington South Tournament (Community Ford Tournament)
+      {
+        dates: ["2026-12-23"],
+        teams: ["decaturcentral", "bloomsouth", "bloomingtonsouth", "westlafayette", "munciecentral"],
+        venue: "bloomsouth"
+      },
+      // Dec. 23: Tecumseh Classic (JRD Classic)
+      {
+        dates: ["2026-12-23"],
+        teams: ["grayvilleky", "tecumseh", "whitesvilletrinityky", "mountvernonposey"],
+        venue: "tecumseh"
+      },
+      // Dec. 26–30: Rich South (Ill.) Tournament (Big Dipper)
+      {
+        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["garywest", "whitneyyoungill"],
+        venue: "richsouth"
+      },
+      // Dec. 26: North Daviess Tournament (Santa Slam Classic)
+      {
+        dates: ["2026-12-26"],
+        teams: ["duggerunion", "pikecentral", "evansvilleday", "northdaviess"],
+        venue: "northdaviess"
+      },
+      // Dec. 26–30: Wabash Valley Tournament (First Financial Bank Wabash Valley Classic)
+      {
+        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["martinsville", "terrehautenorth", "edgewood", "northview", "westvigo", "terrehautesouth", "caseywestfield", "caseywestfieldill", "greencastle", "sullivan", "shakamak", "marshall", "marshallill", "bloomfield", "northvermillion", "parkeheritage", "southvermillion", "cloverdale"],
+        venue: "terrehautenorth"
+      },
+      // Dec. 28–29: Bethesda Christian Tournament (Bill Hawkins Basketball Classic)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["university", "faithchristian", "indianapolismetropolitan", "speedway", "believecirclecity", "bethesdachristian", "southmont", "irvingtonprep"],
+        venue: "bethesdachristian"
+      },
+      // Dec. 28–30: BHRA (Ill.) Classic (BHRA Holiday Hardwood Classic)
+      {
+        dates: ["2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["fountaincentral", "parisill", "seeger", "providencecristorey", "georgetownridgefarmill", "bhraill", "bhra"],
+        venue: "bhra"
+      },
+      // Dec. 28–29: Clay City Tournament (Clay City Classic)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["northputnam", "owenvalley", "covington", "claycity", "orleans", "newcastle"],
+        venue: "claycity"
+      },
+      // Dec. 28–29: Jefferson County Invitational
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["henryville", "southwesternhanover", "christianacademy", "madison", "bedfordnorthlawrence", "columbuseast"],
+        venue: "southwesternhanover"
+      },
+      // Dec. 28: Kankakee Valley Tournament (Kougar Holiday Classic)
+      {
+        dates: ["2026-12-28"],
+        teams: ["northwestern", "bellmont", "johnglenn", "kankakeevalley"],
+        venue: "kankakeevalley"
+      },
+      // Dec. 28–29: Kokomo Tournament (Phil Cox Memorial Tournament)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["greenwood", "kokomo", "northridge", "merrillville", "newhaven", "lawrencenorth", "indianapolischatard", "brownsburg"],
+        venue: "kokomo"
+      },
+      // Dec. 28–29: Miami County Tournament (Beef O'Brady's Holiday Tournament)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["maconaquah", "northmiami", "caston", "peru"],
+        venue: "peru"
+      },
+      // Dec. 29–30: Eminence Tournament (Christmas at the Tank)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["crothersville", "rivertonparke", "horizonchristian", "legacychristian", "frankfort", "eminence"],
+        venue: "eminence"
+      },
+      // Dec. 29–30: Fishers Tournament (Holiday Hoops)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["griffith", "fishers", "chesterton", "evansvillenorth", "evansvillereitz", "lawrencecentral"],
+        venue: "fishers"
+      },
+      // Dec. 29–30: Gibson County Tournament (Toyota Classic)
+      {
+        dates: ["2026-12-29"],
+        teams: ["southknox", "gibsonsouthern", "mcleancountyky", "floydcentral"],
+        venue: "gibsonsouthern"
+      },
+      {
+        dates: ["2026-12-29"],
+        teams: ["austin", "woodmemorial", "evansvillecentral", "princeton"],
+        venue: "woodmemorial"
+      },
+      {
+        dates: ["2026-12-30"],
+        teams: ["southknox", "gibsonsouthern", "mcleancountyky", "floydcentral", "austin", "woodmemorial", "evansvillecentral", "princeton"],
+        venue: "princeton"
+      },
+      // Dec. 29: Goshen Classic (Ben's Soft Pretzels)
+      {
+        dates: ["2026-12-29"],
+        teams: ["hammondmorton", "goshen", "andrean", "westcentral"],
+        venue: "goshen"
+      },
+      // Dec. 29–30: Homestead Tournament
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["hse", "hamiltonsoutheastern", "carrollfortwayne", "sbsj", "southbendstjoseph", "mountvernonfortville", "portage", "homestead", "zionsville", "penn"],
+        venue: "homestead"
+      },
+      // Dec. 29–30: Huntington North Classic
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["fortwaynedwenger", "huntingtonnorth", "columbiacity", "indianapolistindley", "eastchicagocentral", "southbendadams"],
+        venue: "huntingtonnorth"
+      },
+      // Dec. 29: Jac-Cen-Del Classic (Bruns-Gutzwiller Christmas Classic)
+      {
+        dates: ["2026-12-29"],
+        teams: ["lanesville", "hauser", "newwashington", "jaccendel"],
+        venue: "jaccendel"
+      },
+      // Dec. 29–30: LaPorte Tournament
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["lowell", "laporte", "harrisonwestlafayette", "harrison", "franklin", "marquettecatholic", "warsaw", "munster", "michigancity"],
+        venue: "laporte"
+      },
+      // Dec. 29–30: Lawrenceburg Tournament (Ray Furney Holiday Classic)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["whiteland", "bloomsouth", "bloomingtonsouth", "plainfield", "centerville", "newpalestine", "lawrenceburg", "guerin", "guerincatholic", "batesville", "fortwayneblackhawk", "hammondnoll", "delta", "silvercreek"],
+        venue: "lawrenceburg"
+      },
+      // Dec. 29: Logansport Tournament (Workman & Associates Holiday Tournament)
+      {
+        dates: ["2026-12-29"],
+        teams: ["crawfordsville", "logansport", "yorktown", "tricounty"],
+        venue: "logansport"
+      },
+      // Dec. 29–30: Mitchell Tournament (Cement City Classic)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["charlestown", "northharrison", "rockcreekacademy", "mitchell", "perrymeridian", "sevenoaks"],
+        venue: "mitchell"
+      },
+      // Dec. 29–30: North Central Classic (Paul Loggan Memorial Invitational)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["jeffersonville", "pike", "materdei", "evansvillematerdei", "northcentral", "northcentralindianapolis", "lakecentral", "evansvilleharrison", "munciecentral"],
+        venue: "northcentral"
+      },
+      // Dec. 29–30: Perry-Spencer Tournament (PSC Fiber Holiday Classic)
+      {
+        dates: ["2026-12-29"],
+        teams: ["corydoncentral", "perrycentral", "easternpekin", "tellcity"],
+        venue: "tellcity"
+      },
+      {
+        dates: ["2026-12-29"],
+        teams: ["hancockcountyky", "southspencer", "boonville", "heritagehills"],
+        venue: "heritagehills"
+      },
+      {
+        dates: ["2026-12-30"],
+        teams: ["corydoncentral", "perrycentral", "easternpekin", "tellcity", "hancockcountyky", "southspencer", "boonville", "heritagehills"],
+        venue: "southspencer"
+      },
+      // Shootouts
+      // Dec. 19: Michiana Hoops Shootout (Benton Harbor, Mich.)
+      {
+        dates: ["2026-12-19"],
+        teams: [
+          "garylighthouse", "cassopolismich", "cassopolis",
+          "southbendadams", "stjosephmich", "stjoseph",
+          "laporte", "loynorrixmich", "loynorrix",
+          "southcentralunionmills", "southcentral", "otsegomich", "otsego",
+          "newprairie", "portagecentralmich", "portagecentral",
+          "sbriley", "southbendriley", "bentonharbormich", "bentonharbor"
+        ],
+        venue: "bentonharbor"
+      },
+      // Dec. 19: Bosse Winter Classic (Evansville Bosse)
+      {
+        dates: ["2026-12-19"],
+        teams: [
+          "northdaviess", "evansvillecentral",
+          "princeton", "evansvillereitz",
+          "libertychristian", "castle",
+          "hendersoncountyky", "hendersoncounty", "evansvillenorth",
+          "austin", "materdei", "evansvillematerdei",
+          "anderson", "bosse", "evansvillebosse",
+          "carmel", "evansvilleharrison",
+          "lawrencecentral", "gibsonsouthern"
+        ],
+        venue: "bosse"
+      },
+      // Dec. 19: HBCA Jack Butcher Classic (Loogootee)
+      {
+        dates: ["2026-12-19"],
+        teams: [
+          "cloverdale", "trinitylutheran",
+          "bedfordnorthlawrence", "culveracademy",
+          "parkeheritage", "claycity",
+          "springsvalley", "loogootee"
+        ],
+        venue: "loogootee"
+      },
+      // Dec. 19: Bird Cage Classic (Washington Catholic)
+      {
+        dates: ["2026-12-19"],
+        teams: [
+          "lawrencevilleill", "lawrenceville", "shoals",
+          "cloverportky", "cloverport", "washingtoncatholic",
+          "christelhouse", "northposey",
+          "terrehautesouth", "columbuseast",
+          "evansvillememorial", "vincennesrivet"
+        ],
+        venue: "washingtoncatholic"
+      },
+      // Jan. 1: Mac Jelks Shootout (Hammond Morton)
+      {
+        dates: ["2027-01-01"],
+        teams: [
+          "bowmanacademy", "calumet",
+          "gary21stcentury", "detroitcentralmich", "detroitcentral"
+        ],
+        venue: "hammondmorton"
+      },
+      // Jan. 2: Breakaway Classic (Riverview Health Arena)
       {
         dates: ["2027-01-02"],
-        teams: ["libertychristian", "sheridan", "westview", "barrreeve", "fortwaynesnider", "lawrencenorth", "newalbany", "guerin", "crownpoint", "hse"],
+        teams: [
+          "libertychristian", "sheridan",
+          "westview", "barrreeve",
+          "fortwaynesnider", "lawrencenorth",
+          "newalbany", "guerin", "guerincatholic",
+          "crownpoint", "hse", "hamiltonsoutheastern"
+        ],
         venue: "riverviewhealtharena"
       }
     ];
@@ -645,7 +1043,11 @@
       bnlfieldhouse: { name: "BNL Fieldhouse", city: "Bedford", lat: 38.88081, lng: -86.44434, address: "595 N Stars Blvd, Bedford, IN 47421" },
       berrybowl: { name: "Berry Bowl", city: "Logansport", lat: 40.74917, lng: -86.33194, address: "1 Berry Ln, Logansport, IN 46947" },
       alicearena: { name: "Alice Arena", city: "Vincennes", lat: 38.65111, lng: -87.49944, address: "1545 S Hart St Rd, Vincennes, IN 47591" },
-      sbwashington: { name: "South Bend Washington Gym", city: "South Bend", lat: 41.67500, lng: -86.31444, address: "4747 W Washington St, South Bend, IN 46619" }
+      sbwashington: { name: "South Bend Washington Gym", city: "South Bend", lat: 41.67500, lng: -86.31444, address: "4747 W Washington St, South Bend, IN 46619" },
+      bentonharbor: { name: "Benton Harbor High School", city: "Benton Harbor, MI", lat: null, lng: null, address: "Benton Harbor, MI" },
+      washingtoncatholic: { name: "Washington Catholic High School", city: "Washington", lat: null, lng: null, address: "Washington, IN" },
+      hammondmorton: { name: "Hammond Morton High School", city: "Hammond", lat: null, lng: null, address: "Hammond, IN" },
+      riverviewhealtharena: { name: "Riverview Health Arena", city: "Noblesville", lat: null, lng: null, address: "Noblesville, IN" }
     };
 
     const CLASS_COLORS = { "4A": "#990000", "3A": "#1E3A8A", "2A": "#166534", "1A": "#B45309", "—": "#475569" };
