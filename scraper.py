@@ -1,11 +1,13 @@
 import json
 import re
+import ssl
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
 
 TEAMS_INDEX_URL = "https://scoreboard.homestead.com/boys/teams.htm"
 OUTPUT_FILE = "games_2026_27.json"
@@ -15,6 +17,48 @@ MONTH_MAP = {
     "jan": 1, "feb": 2, "mar": 3, "apr": 4,
     "nov": 11, "dec": 12,
 }
+
+
+class LegacySSLAdapter(HTTPAdapter):
+    """Allow older/strict-EOF TLS servers like Homestead."""
+    def init_poolmanager(self, *args, **kwargs):
+        ctx = ssl.create_default_context()
+        ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+        kwargs["ssl_context"] = ctx
+        return super().init_poolmanager(*args, **kwargs)
+
+
+def make_session() -> requests.Session:
+    s = requests.Session()
+    s.mount("https://", LegacySSLAdapter())
+    return s
+
+
+SESSION = make_session()
+
+
+def safe_get(url: str, headers=None, timeout: int = 20, retries: int = 3) -> requests.Response:
+    """Fetch a URL with SSL retries and HTTP fallback if HTTPS drops."""
+    last_err = None
+    urls_to_try = [url]
+    if url.startswith("https://"):
+        urls_to_try.append("http://" + url[len("https://"):])
+
+    for target_url in urls_to_try:
+        for attempt in range(1, retries + 1):
+            try:
+                resp = SESSION.get(target_url, headers=headers, timeout=timeout)
+                resp.raise_for_status()
+                return resp
+            except (
+                requests.exceptions.SSLError,
+                requests.exceptions.ConnectionError,
+                requests.exceptions.Timeout,
+            ) as e:
+                last_err = e
+                print(f"[Attempt {attempt}/{retries}] Failed {target_url}: {e}")
+                time.sleep(2 * attempt)
+    raise last_err
 
 
 def parse_season_date(raw: str) -> str | None:
@@ -39,8 +83,7 @@ def clean_team_name(name: str) -> str:
 
 def fetch_team_links() -> list[tuple[str, str]]:
     """Return list of (team_name, full_url) from John Harrell's teams.htm index."""
-    resp = requests.get(TEAMS_INDEX_URL, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
+    resp = safe_get(TEAMS_INDEX_URL, headers=HEADERS, timeout=20, retries=3)
     soup = BeautifulSoup(resp.text, "html.parser")
 
     teams = []
@@ -60,9 +103,7 @@ def fetch_team_links() -> list[tuple[str, str]]:
 def scrape_team_page(team_name: str, url: str) -> list[dict]:
     """Parse every game (past and upcoming) from one school's season log page."""
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        if resp.status_code != 200:
-            return []
+        resp = safe_get(url, headers=HEADERS, timeout=15, retries=2)
     except Exception:
         return []
 
