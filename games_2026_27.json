@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T13:32:37.081723Z",
+  "last_updated": "2026-12-21T14:42:02.386384Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4345,
+  "count": 4347,
   "games": [
     {
       "date": "2026-11-23",
@@ -10326,9 +10326,9 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Tennessee Tournament",
+      "away": "Livingston Academy (Tenn)",
       "home": "Indianapolis Ritter",
-      "time": "TBD",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10758,6 +10758,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "TBA",
+      "home": "Indianapolis Ritter",
+      "time": "TBD",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Jeffersonville",
       "home": "Indianapolis Roncalli",
       "time": "7:30 PM",
@@ -11126,6 +11134,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "TBA",
+      "home": "Indianapolis Ritter",
+      "time": "TBD",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Indianapolis Attucks",
       "home": "Jeffersonville",
       "time": "7:30 PM",
@@ -11302,17 +11318,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Bethesda Christian",
+      "home": "Believe Circle City",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Believe Circle City",
-      "home": "Bethesda Christian",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11494,8 +11510,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
