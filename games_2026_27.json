@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:03:29.499416Z",
+  "last_updated": "2026-12-21T22:02:08.842011Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4346,
@@ -10638,8 +10638,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "10:45 AM",
       "result": null,
       "tag": "Neutral"
@@ -11510,8 +11510,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -12174,19 +12174,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -28782,7 +28782,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -28790,7 +28790,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
