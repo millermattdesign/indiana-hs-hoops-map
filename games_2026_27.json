@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T17:29:26.199433Z",
+  "last_updated": "2026-12-21T18:09:07.739802Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4347,
+  "count": 4346,
   "games": [
     {
       "date": "2026-11-23",
@@ -10254,14 +10254,6 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Pioneer",
-      "home": "Attica",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
       "away": "DeMotte Christian",
       "home": "Bethany Christian",
       "time": "11:30 AM",
@@ -10283,22 +10275,6 @@
       "time": "3:00 PM",
       "result": null,
       "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
-      "away": "Attica",
-      "home": "Delphi",
-      "time": "10:00 AM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
-      "away": "Pioneer",
-      "home": "Delphi",
-      "time": "4:00 PM",
-      "result": null,
-      "tag": "Live Sync"
     },
     {
       "date": "2026-12-21",
@@ -10350,30 +10326,6 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Rossville",
-      "home": "North Montgomery",
-      "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
-      "away": "Rossville",
-      "home": "North Newton",
-      "time": "4:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Springs Valley",
       "home": "South Spencer",
       "time": "8:00 PM",
@@ -10411,6 +10363,14 @@
       "time": "6:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Pioneer",
+      "home": "Attica",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -10579,6 +10539,22 @@
       "time": "11:30 AM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Attica",
+      "home": "Delphi",
+      "time": "10:00 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Pioneer",
+      "home": "Delphi",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
@@ -10934,6 +10910,30 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Rossville",
+      "home": "North Montgomery",
+      "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "North Newton",
+      "home": "North Montgomery",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Rossville",
+      "home": "North Newton",
+      "time": "4:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Randolph Southern",
       "home": "North Posey",
       "time": "5:30 PM",
@@ -11006,8 +11006,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -11318,17 +11318,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Bethesda Christian",
+      "home": "Believe Circle City",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Believe Circle City",
-      "home": "Bethesda Christian",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11822,9 +11822,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Grant 4 Tournament",
+      "away": "Oak Hill",
       "home": "Eastbrook",
-      "time": "TBD",
+      "time": "11:45 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12174,19 +12174,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -12230,14 +12230,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Grant 4 Tournament",
-      "home": "Madison-Grant",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Warsaw",
       "home": "Marquette Catholic",
       "time": "1:00 PM",
@@ -12259,6 +12251,14 @@
       "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Madison-Grant",
+      "home": "Mississinewa",
+      "time": "10:00 AM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
@@ -12321,14 +12321,6 @@
       "away": "River Forest",
       "home": "NorthWood",
       "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Grant 4 Tournament",
-      "home": "Oak Hill",
-      "time": "TBD",
       "result": null,
       "tag": "Neutral"
     },
@@ -16168,7 +16160,7 @@
       "date": "2027-01-09",
       "away": "North White",
       "home": "South Newton 1A \u00a9",
-      "time": "6:30 PM",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
