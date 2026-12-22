@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indiana High School Hoops Map — Boys &amp; Girls Basketball</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter & Oswald -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            hickory: {
+              crimson: '#990000',
+              dark: '#7A0000'
+            },
+            pacers: {
+              navy: '#002D62',
+              dark: '#001F44',
+              gold: '#FDBB30'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Oswald', 'Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FBF9F4;
+      color: #1E293B;
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased">
+
+  <!-- Top Accent Bar -->
+  <div class="h-2 w-full flex">
+    <div class="w-1/2 bg-hickory-crimson"></div>
+    <div class="w-1/2 bg-pacers-navy"></div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="flex-1 flex flex-col items-center justify-center px-4 sm:px-6 py-12">
+    <div class="max-w-4xl w-full text-center space-y-8">
+      <!-- Logo & Title -->
+      <div class="flex flex-col items-center gap-3">
+        <img src="logo.png" alt="Indiana High School Hoops Map Logo"
+             class="w-20 h-20 sm:w-24 sm:h-24 object-contain drop-shadow-md" />
+        <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-wide text-slate-900 leading-tight">
+          INDIANA HIGH SCHOOL HOOPS MAP
+        </h1>
+        <p class="text-sm sm:text-base text-stone-600 max-w-xl">
+          2026-27 Indiana High School Basketball • Choose a division to explore daily schedules, gyms, and tournaments across the state.
+        </p>
+      </div>
+
+      <!-- Division Picker Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+        <!-- Boys Card (Hickory Crimson) -->
+        <a href="boys.html"
+           class="group relative overflow-hidden rounded-3xl bg-hickory-crimson text-white p-8 shadow-xl border-4 border-amber-400 hover:-translate-y-1.5 hover:shadow-2xl transition duration-200 flex flex-col items-center justify-center gap-4">
+          <div class="w-16 h-16 rounded-2xl bg-white/15 flex items-center justify-center text-3xl shadow-inner group-hover:scale-110 transition">
+            🏀
+          </div>
+          <div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-wide">BOYS BASKETBALL</h2>
+            <p class="text-sm text-amber-100 mt-1">2026-27 Schedules, Scores &amp; Gyms</p>
+          </div>
+          <span class="mt-2 inline-flex items-center gap-2 bg-amber-400 group-hover:bg-amber-300 text-slate-900 font-bold text-sm px-6 py-2.5 rounded-xl shadow transition">
+            Enter Boys Map →
+          </span>
+        </a>
+
+        <!-- Girls Card (Pacers Navy & Gold) -->
+        <a href="girls.html"
+           class="group relative overflow-hidden rounded-3xl bg-pacers-navy text-white p-8 shadow-xl border-4 border-pacers-gold hover:-translate-y-1.5 hover:shadow-2xl transition duration-200 flex flex-col items-center justify-center gap-4">
+          <div class="w-16 h-16 rounded-2xl bg-white/15 flex items-center justify-center text-3xl shadow-inner group-hover:scale-110 transition">
+            🏀
+          </div>
+          <div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-wide">GIRLS BASKETBALL</h2>
+            <p class="text-sm text-blue-100 mt-1">2026-27 Schedules, Scores &amp; Gyms</p>
+          </div>
+          <span class="mt-2 inline-flex items-center gap-2 bg-pacers-gold group-hover:bg-yellow-400 text-pacers-navy font-bold text-sm px-6 py-2.5 rounded-xl shadow transition">
+            Enter Girls Map →
+          </span>
+        </a>
+      </div>
+
+      <!-- Contact & Notice -->
+      <div class="pt-4 text-xs text-stone-500 space-y-2 max-w-lg mx-auto">
+        <p>
+          Schedules and gym locations are maintained independently and may not always be accurate. Always double-check official school schedules before traveling.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4 font-semibold">
+          <a href="https://x.com/dropstepdunk" target="_blank" rel="noopener noreferrer" class="text-slate-700 hover:text-hickory-crimson hover:underline">
+            X: @dropstepdunk ↗
+          </a>
+          <a href="mailto:inhshoopsmap@gmail.com" class="text-slate-700 hover:text-pacers-navy hover:underline">
+            inhshoopsmap@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-stone-100 border-t border-stone-200 py-4 px-4 text-center text-xs text-stone-500">
+    Data sourced from
+    <a href="https://indianahsbasketball.homestead.com/" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-slate-700 hover:text-slate-900">
+      John Harrell's Indiana High School Basketball
+    </a>
+  </footer>
+</body>
+</html>
