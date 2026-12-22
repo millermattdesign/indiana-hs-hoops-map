@@ -197,6 +197,79 @@
     </div>
   </div>
 
+  <!-- UNDER CONSTRUCTION BANNER -->
+  <div id="constructionBanner" class="bg-orange-600 text-white border-b-2 border-orange-800">
+    <div class="max-w-[1640px] mx-auto px-4 sm:px-6 py-2 flex items-start sm:items-center gap-2.5 text-xs sm:text-sm">
+      <span class="text-base leading-none shrink-0 mt-0.5 sm:mt-0">🚧</span>
+      <p class="leading-snug">
+        <strong class="font-bold uppercase tracking-wide">Under Construction:</strong>
+        We're actively building out the full statewide database and live schedule sync. Some schools, gyms, and games are still being added—thanks for checking in while we finish things up!
+      </p>
+    </div>
+  </div>
+
+  <!-- STARTUP DISCLAIMER MODAL -->
+  <div id="disclaimerModal" class="fixed inset-0 z-[55] flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border-2 border-[#FDBB30] max-w-md w-full overflow-hidden">
+      <div class="bg-[#FDBB30] text-[#002D62] px-5 py-3.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="text-lg leading-none">⚠️</span>
+          <h2 class="font-display text-lg font-bold tracking-wide">Heads Up — AI &amp; Schedule Disclaimer</h2>
+        </div>
+        <button id="closeDisclaimerModalBtn" type="button" aria-label="Close disclaimer"
+                onclick="document.getElementById('disclaimerModal').classList.add('hidden')"
+                class="text-[#002D62] hover:bg-yellow-500/30 p-1 rounded-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4 text-sm text-stone-700 leading-relaxed">
+        <p>
+          This site was created with the help of AI, and schedules are pulled from
+          <a href="https://indianahsbasketball.homestead.com/girls.html" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-hoosier-crimson hover:text-hoosier-dark">John Harrell's site</a>
+          (thank you, John!).
+        </p>
+        <p class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-amber-950 text-xs sm:text-sm">
+          Because of AI and automated updates, <strong>game times, matchups, locations, or rankings may occasionally be wrong</strong>. Always double-check with official school schedules before you travel!
+        </p>
+        <button id="dismissDisclaimerBtn" type="button"
+                onclick="document.getElementById('disclaimerModal').classList.add('hidden')"
+                class="w-full bg-hoosier-crimson hover:bg-hoosier-dark text-white font-bold py-2.5 px-4 rounded-xl shadow-sm transition cursor-pointer">
+          Got It — Enter Map
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNDER CONSTRUCTION MODAL -->
+  <div id="constructionModal" class="fixed inset-0 z-[56] flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl shadow-2xl border-2 border-orange-500 max-w-md w-full overflow-hidden">
+      <div class="bg-orange-600 text-white px-5 py-3.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="text-lg leading-none">🚧</span>
+          <h2 class="font-display text-lg font-bold tracking-wide">Site Under Construction</h2>
+        </div>
+        <button id="closeConstructionModalBtn" type="button" aria-label="Close under construction notice"
+                onclick="document.getElementById('constructionModal').classList.add('hidden')"
+                class="text-white hover:bg-orange-700/60 p-1 rounded-lg transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-4 text-sm text-stone-700 leading-relaxed">
+        <p>
+          Welcome to <strong>Indiana High School Hoops Map</strong>! This site is <strong>currently under construction</strong>.
+        </p>
+        <p class="bg-orange-50 border border-orange-200 rounded-xl p-3 text-orange-950 text-xs sm:text-sm">
+          Some gym locations and map pins may not add up yet. Please always <strong>check official school websites</strong> for exact game locations and gym addresses before heading out!
+        </p>
+        <button id="dismissConstructionBtn" type="button"
+                onclick="document.getElementById('constructionModal').classList.add('hidden')"
+                class="w-full bg-orange-600 hover:bg-orange-700 text-white font-bold py-2.5 px-4 rounded-xl shadow-sm transition cursor-pointer">
+          Continue
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- MAIN CONTENT -->
   <main class="flex-1 max-w-[1640px] w-full mx-auto px-4 sm:px-6 py-4 space-y-4">
 
