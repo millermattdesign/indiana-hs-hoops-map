@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T02:41:08.822604Z",
+  "last_updated": "2026-12-22T03:39:24.846879Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4346,
+  "count": 4349,
   "games": [
     {
       "date": "2026-11-23",
@@ -4534,19 +4534,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10256,32 +10256,32 @@
       "date": "2026-12-21",
       "away": "DeMotte Christian",
       "home": "Bethany Christian",
-      "time": "11:30 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "39-42",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
       "away": "Whitko",
       "home": "Bethany Christian",
-      "time": "5:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "46-34",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
-      "away": "Carroll County (Ky.) Classic",
+      "away": "Trimble County (Ky.)",
       "home": "Crothersville",
-      "time": "3:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "36-72",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
       "away": "Whitko",
       "home": "DeMotte Christian",
-      "time": "1:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "66-23",
       "tag": "Neutral"
     },
     {
@@ -10296,64 +10296,64 @@
       "date": "2026-12-21",
       "away": "Webster County (Ky.)",
       "home": "Evansville Reitz",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "62-44",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
-      "away": "Livingston Academy (Tenn)",
+      "away": "Livingston Academy (Tenn.)",
       "home": "Indianapolis Ritter",
-      "time": "4:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "61-58",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
       "away": "St. Thomas More",
       "home": "Lakeland Christian",
-      "time": "10:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "68-39",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
       "away": "Clinton Christian",
       "home": "Lakeland Christian",
-      "time": "4:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "29-58",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
       "away": "Springs Valley",
       "home": "South Spencer",
-      "time": "8:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "54-43",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-21",
       "away": "Indianapolis Arsenal Tech",
       "home": "Southport",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "55-43",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-21",
       "away": "Clinton Christian",
       "home": "St. Thomas More",
-      "time": "1:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "30-71",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-21",
       "away": "Brebeuf Jesuit",
       "home": "Trotwood-Madison (Ohio)",
-      "time": "5:20 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "86-60",
       "tag": "Live Sync"
     },
     {
@@ -10566,6 +10566,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Clinton Christian",
+      "home": "DeMotte Christian",
+      "time": "10:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Bowman Academy",
       "home": "Detroit Mumford (Mich.)",
       "time": "3:30 PM",
@@ -10638,16 +10646,16 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "10:45 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -10771,6 +10779,14 @@
       "time": "5:30 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Bethany Christian",
+      "home": "Lakeland Christian",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
@@ -10918,9 +10934,9 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
-      "time": "2:30 PM",
+      "away": "North Montgomery",
+      "home": "North Newton",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11041,6 +11057,14 @@
       "away": "Wabash",
       "home": "Southwood",
       "time": "4:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Whitko",
+      "home": "St. Thomas More",
+      "time": "5:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -15366,14 +15390,6 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Waldron",
-      "home": "Triton Central",
-      "time": "8:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Portage",
       "home": "Valparaiso 4A \u00a9",
       "time": "7:00 PM",
@@ -15395,6 +15411,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Triton Central",
+      "home": "Waldron",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
