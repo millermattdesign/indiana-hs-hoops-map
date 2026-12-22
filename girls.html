@@ -389,7 +389,9 @@
   <script>
     const TOURNAMENT_HOSTS = {};
     const EVENT_OVERRIDES = [];
-    const SCHOOLS = {};
+    const SCHOOLS = {
+      cascade: { id: "cascade", name: "Cascade", cls: "2A", rank: null, isRanked: false, record: "—", conf: "Monon Athletic", city: "Clayton", lat: 39.6650, lng: -86.5600, gym: "Cascade High School Gymnasium", address: "6565 S County Rd 200 W, Clayton, IN 46118" }
+    };
     const VENUES = {
       gainbridge: { name: "Gainbridge Fieldhouse", city: "Indianapolis", lat: 39.76400, lng: -86.15591, address: "125 S Pennsylvania St, Indianapolis, IN 46204" },
       hinkle: { name: "Hinkle Fieldhouse", city: "Indianapolis", lat: 39.84360, lng: -86.16743, address: "510 W 49th St, Indianapolis, IN 46208" },
@@ -497,6 +499,28 @@
       const { cleanName, cls } = parseSchoolRaw(rawName);
       const id = normalizeKey(cleanName);
       if (!id) return null;
+
+      // Hard override for Cascade High School so Silver Cascade Falls never shows up
+      const isCascade = id === "cascade" || id.startsWith("cascade") || cleanName.toLowerCase().includes("cascade");
+      if (isCascade) {
+        SCHOOLS[id] = {
+          id,
+          name: cleanName,
+          cls: cls || "2A",
+          rank: null,
+          isRanked: false,
+          record: "—",
+          conf: "Monon Athletic",
+          city: "Clayton",
+          lat: 39.6650,
+          lng: -86.5600,
+          hasCoords: true,
+          gym: "Cascade High School Gymnasium",
+          address: "6565 S County Rd 200 W, Clayton, IN 46118"
+        };
+        return id;
+      }
+
       if (!SCHOOLS[id]) {
         const hit = coordMap[id] || coordMap[normalizeKey(rawName)];
         SCHOOLS[id] = {
