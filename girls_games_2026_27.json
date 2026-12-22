@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T18:32:41.342887Z",
+  "last_updated": "2026-12-22T19:39:27.905287Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4257,
+  "count": 4258,
   "games": [
     {
       "date": "2026-11-02",
@@ -1854,6 +1854,14 @@
     },
     {
       "date": "2026-11-07",
+      "away": "Shakamak",
+      "home": "Riverton Parke",
+      "time": "FINAL",
+      "result": "28-53",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-07",
       "away": "Caston",
       "home": "Rochester",
       "time": "FINAL",
@@ -1883,14 +1891,6 @@
       "time": "FINAL",
       "result": "56-19",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-07",
-      "away": "Riverton Parke",
-      "home": "Shakamak",
-      "time": "FINAL",
-      "result": "53-28",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-07",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -12702,6 +12702,14 @@
     },
     {
       "date": "2026-12-05",
+      "away": "North Central (Farmersburg)",
+      "home": "Mount Vernon (Posey)",
+      "time": "FINAL",
+      "result": "7-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12715,14 +12723,6 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Mount Vernon (Posey)",
-      "home": "North Central (Farmersburg)",
-      "time": "FINAL",
-      "result": "54-7",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -19478,10 +19478,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19646,6 +19646,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Huntington North",
+      "home": "Ben Davis",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Southport",
       "home": "Borden",
       "time": "2:30 PM",
@@ -19689,14 +19697,6 @@
       "away": "Kokomo",
       "home": "Christian Academy",
       "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Indianapolis Tindley",
-      "home": "Christian Academy",
-      "time": "7:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -19862,7 +19862,7 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Winner Game 1",
+      "away": "Fort Wayne North",
       "home": "Fort Wayne Snider",
       "time": "4:00 PM",
       "result": null,
@@ -20038,14 +20038,6 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Kokomo",
-      "home": "Indianapolis Tindley",
-      "time": "12:45 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Norwell",
       "home": "Jeffersonville",
       "time": "12:45 PM",
@@ -20210,7 +20202,7 @@
       "home": "Northview",
       "time": "7:00 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
@@ -20227,6 +20219,14 @@
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Charlestown",
+      "home": "Richmond",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
@@ -20315,6 +20315,14 @@
       "time": "2:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Loser Game 2",
+      "home": "Tri-Township",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -21318,9 +21326,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Princeton",
-      "home": "Providence",
-      "time": "10:00 AM",
+      "away": "Providence",
+      "home": "Princeton",
+      "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -26230,19 +26238,19 @@
     },
     {
       "date": "2027-01-12",
-      "away": "Wes-Del",
-      "home": "Wapahani",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-12",
       "away": "Columbia City",
       "home": "Wawasee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-12",
+      "away": "Wapahani",
+      "home": "Wes-Del",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-12",
