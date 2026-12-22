@@ -519,6 +519,36 @@
       const [y, m, d] = dateStr.split("-").map(Number);
       return new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
     }
+
+    function getTeamRecords(teamId) {
+      let w = 0, l = 0, cw = 0, cl = 0;
+      const team = SCHOOLS[teamId];
+      GAMES.forEach(g => {
+        if (g.home !== teamId && g.away !== teamId) return;
+        const parsed = parseResult(g.result, "", "");
+        if (!parsed || parsed.awayScore === null || parsed.homeScore === null) return;
+
+        const isHome = g.home === teamId;
+        const won = (isHome && parsed.winner === "home") || (!isHome && parsed.winner === "away");
+        const lost = (isHome && parsed.winner === "away") || (!isHome && parsed.winner === "home");
+        if (won) w++;
+        if (lost) l++;
+
+        const opp = SCHOOLS[isHome ? g.away : g.home];
+        const isConf = team && opp &&
+          team.conf && team.conf !== "Other / Unlisted" &&
+          team.conf === opp.conf;
+        if (isConf) {
+          if (won) cw++;
+          if (lost) cl++;
+        }
+      });
+      return {
+        overall: `${w}-${l}`,
+        conf: (cw + cl > 0) ? `${cw}-${cl} conf` : ""
+      };
+    }
+
     function formatTeamLabel(school) {
       if (!school) return "";
       return school.cls && school.cls !== "—" ? `${school.name} - ${school.cls}` : school.name;
@@ -902,6 +932,8 @@
         const hasScores = parsed && parsed.awayScore !== null && parsed.homeScore !== null;
         const awayWon = hasScores && parsed.winner === "away";
         const homeWon = hasScores && parsed.winner === "home";
+        const awayRec = getTeamRecords(away.id);
+        const homeRec = getTeamRecords(home.id);
 
         const card = document.createElement("div");
         card.className = `bg-white rounded-xl border ${isTourney ? "border-[#FDBB30]" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition ${hasPin ? "cursor-pointer" : ""} flex flex-col justify-between`;
@@ -917,15 +949,21 @@
             </div>
             <div class="space-y-1">
               <div class="flex items-center justify-between gap-2 text-sm">
-                <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
-                  ${formatTeamLabel(away)}
-                </button>
+                <div>
+                  <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
+                    ${formatTeamLabel(away)}
+                  </button>
+                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${awayRec.overall}${awayRec.conf ? `, ${awayRec.conf}` : ""})</span>
+                </div>
                 ${hasScores ? `<span class="font-display text-base leading-none ${awayWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.awayScore}</span>` : ""}
               </div>
               <div class="flex items-center justify-between gap-2 text-sm">
-                <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
-                  <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}
-                </button>
+                <div>
+                  <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
+                    <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}
+                  </button>
+                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${homeRec.overall}${homeRec.conf ? `, ${homeRec.conf}` : ""})</span>
+                </div>
                 ${hasScores ? `<span class="font-display text-base leading-none ${homeWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.homeScore}</span>` : ""}
               </div>
             </div>
@@ -953,9 +991,10 @@
       const s = SCHOOLS[teamId];
       const modal = document.getElementById("teamModal");
       if (!s || !modal) return;
+      const rec = getTeamRecords(teamId);
       document.getElementById("modalTeamName").textContent = formatTeamLabel(s);
       document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
-      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${s.record} • ${s.city}, IN`;
+      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${rec.overall}${rec.conf ? ` (${rec.conf})` : ""} • ${s.city}, IN`;
       document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
       document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
       document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#002D62";
