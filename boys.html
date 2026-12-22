@@ -30,7 +30,7 @@
               parchment: '#F3EFE6',
               navy: '#1E3A8A',
               green: '#166534',
-              gold: '#B45309',
+              gold: '#FBBF24',
               slate: '#1E293B'
             }
           },
@@ -67,10 +67,7 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
-      filter: drop-shadow(0 3px 6px rgba(15, 23, 42, 0.42));
-    }
-    .logo-pin-marker.top-matchup-pin img {
-      filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.95)) drop-shadow(0 4px 8px rgba(15, 23, 42, 0.5));
+      filter: drop-shadow(0 3px 6px rgba(153, 0, 0, 0.4));
     }
     .logo-pin-marker:hover {
       transform: scale(1.18);
@@ -85,7 +82,7 @@
       height: 15px;
       border-radius: 9999px;
       background: #FBBF24;
-      color: #78350F;
+      color: #7A0000;
       border: 1.5px solid #FFFFFF;
       display: flex;
       align-items: center;
@@ -103,7 +100,7 @@
       justify-content: center;
       border-radius: 9999px;
       border: 2.5px solid #FFFFFF;
-      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.38);
+      box-shadow: 0 3px 10px rgba(153, 0, 0, 0.35);
       color: #FFFFFF;
       font-family: 'Oswald', sans-serif;
       font-weight: 700;
@@ -111,11 +108,11 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
     .gym-marker.tourney-pin {
-      background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+      background: linear-gradient(135deg, #990000, #B91C1C) !important;
       border: 2.5px solid #FBBF24;
       border-radius: 8px;
       transform: rotate(45deg);
-      box-shadow: 0 4px 14px rgba(91, 33, 182, 0.45);
+      box-shadow: 0 4px 14px rgba(153, 0, 0, 0.45);
     }
     .gym-marker.tourney-pin .pin-inner {
       transform: rotate(-45deg);
@@ -124,11 +121,6 @@
       justify-content: center;
       font-size: 13px;
       line-height: 1;
-    }
-    .gym-marker.tourney-pin .top-badge {
-      transform: rotate(-45deg);
-      top: -8px;
-      right: -8px;
     }
     .gym-marker.tourney-pin:hover { transform: rotate(45deg) scale(1.18); z-index: 1000 !important; }
 
@@ -158,13 +150,13 @@
               Boys Basketball
             </span>
           </div>
-          <p class="text-[11px] sm:text-xs text-sky-50 mt-0.5">2026-27 Indiana High School Boys Basketball • Daily Venue &amp; Schedule Explorer</p>
+          <p class="text-[11px] sm:text-xs text-amber-100 mt-0.5">2026-27 Indiana High School Boys Basketball • Daily Venue &amp; Schedule Explorer</p>
         </div>
       </div>
 
       <div class="flex flex-wrap items-center gap-2 text-xs">
         <!-- Page Switcher -->
-        <div class="inline-flex items-center bg-black/20 p-1 rounded-lg border border-white/15">
+        <div class="inline-flex items-center bg-black/25 p-1 rounded-lg border border-white/15">
           <a href="index.html"
              class="px-2.5 py-1 rounded-md text-white/90 hover:text-white hover:bg-white/10 font-semibold transition">
             Home
@@ -180,7 +172,7 @@
 
         <a href="https://indianahsbasketball.homestead.com/boys.html" target="_blank" rel="noopener noreferrer"
            class="bg-white/15 hover:bg-white/25 text-white font-semibold px-3 py-1.5 rounded-lg transition">
-          John Harrell Hub ↗
+          John Harrell Boys Hub ↗
         </a>
         <a href="https://scoreboard.homestead.com/boys/teams.htm#load" target="_blank" rel="noopener noreferrer"
            class="bg-white/15 hover:bg-white/25 text-white font-semibold px-3 py-1.5 rounded-lg transition">
@@ -219,14 +211,14 @@
   <!-- STARTUP DISCLAIMER MODAL -->
   <div id="disclaimerModal" class="fixed inset-0 z-[55] flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs">
     <div class="bg-white rounded-2xl shadow-2xl border-2 border-amber-400 max-w-md w-full overflow-hidden">
-      <div class="bg-amber-400 text-amber-950 px-5 py-3.5 flex items-center justify-between gap-2">
+      <div class="bg-amber-400 text-slate-900 px-5 py-3.5 flex items-center justify-between gap-2">
         <div class="flex items-center gap-2">
           <span class="text-lg leading-none">⚠️</span>
           <h2 class="font-display text-lg font-bold tracking-wide">Heads Up — AI &amp; Schedule Disclaimer</h2>
         </div>
         <button id="closeDisclaimerModalBtn" type="button" aria-label="Close disclaimer"
                 onclick="document.getElementById('disclaimerModal').classList.add('hidden')"
-                class="text-amber-950 hover:bg-amber-500/30 p-1 rounded-lg transition cursor-pointer">
+                class="text-slate-900 hover:bg-amber-500/30 p-1 rounded-lg transition cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
@@ -303,7 +295,7 @@
             Loading...
           </span>
           <span id="selectedDateCountBadge"
-                class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-xs font-bold">
+                class="px-2.5 py-0.5 rounded-full bg-amber-100 text-hoosier-dark border border-amber-400 text-xs font-bold">
             0 Games
           </span>
         </div>
@@ -359,10 +351,10 @@
 
     <!-- Interactive Map Section -->
     <section id="mapSection" class="w-4/5 mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
-      <div class="bg-slate-900 text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="bg-hoosier-dark text-white px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
         <div id="statsSummary" class="flex flex-wrap items-center gap-3 font-semibold"></div>
         <div class="flex items-center gap-3">
-          <span id="activeFilterSummary" class="text-stone-300 hidden sm:inline">Showing all games for night</span>
+          <span id="activeFilterSummary" class="text-amber-200 hidden sm:inline">Showing all games for night</span>
           <button id="resetMapBtn" type="button"
                   class="px-2.5 py-1 rounded-md bg-white/15 hover:bg-white/25 text-white font-semibold text-[11px] transition cursor-pointer">
             Reset View
@@ -484,616 +476,16 @@
 
   <!-- APP JAVASCRIPT -->
   <script>
-    // A. SIMPLE TOURNAMENT & SHOOTOUT HOST LIST
-    // To move a tournament or shootout to its host site, just add one line below:
-    //   "event name": "hostschoolid",
-    const TOURNAMENT_HOSTS = {
-      // Tournaments
-      "chicago bloom": "chicagobloom",
-      "byrd thanksgiving": "chicagobloom",
-      "indianapolis riverside": "riverside",
-      "riverside argonaut": "riverside",
-      "loogootee classic": "loogootee",
-      "loughmiller": "loogootee",
-      "michigan city tournament": "michigancity",
-      "cass county": "logansport",
-      "logansport savings bank": "logansport",
-      "lafayette tournament": "lafayettejeff",
-      "iu health hoops classic": "lafayettejeff",
-      "banks of wabash": "northvermillion",
-      "banks of the wabash": "northvermillion",
-      "linton classic": "linton",
-      "bi county": "fountaincentral",
-      "washington county": "westwashington",
-      "1st harrison bank": "westwashington",
-      "henderson county": "hendersoncounty",
-      "lakeland christian": "gracecollege",
-      "cougar classic": "gracecollege",
-      "crawford county": "crawfordcounty",
-      "wolfpack holiday": "crawfordcounty",
-      "delphi tournament": "delphi",
-      "indiana kitchen": "delphi",
-      "edinburgh tournament": "edinburgh",
-      "johnson memorial hospital": "edinburgh",
-      "fort wayne tournament": "fortwaynesouthside",
-      "fwcs holiday": "fortwaynesouthside",
-      "hall of fame": "newcastle",
-      "henry community health": "newcastle",
-      "hamilton heights": "hamiltonheights",
-      "hebron tournament": "hebron",
-      "hawk classic": "hebron",
-      "henryville tournament": "henryville",
-      "mckee munk": "henryville",
-      "hoosier crossroads": "loogootee",
-      "bobcat of north daviess": "loogootee",
-      "noblesville tournament": "noblesville",
-      "north judson": "northjudson",
-      "bailey's discount center": "northjudson",
-      "scottsburg tournament": "scottsburg",
-      "jim barley": "scottsburg",
-      "wabash county": "manchester",
-      "bloomington south": "bloomsouth",
-      "community ford": "bloomsouth",
-      "tecumseh classic": "tecumseh",
-      "jrd classic": "tecumseh",
-      "rich south": "richsouth",
-      "big dipper": "richsouth",
-      "north daviess": "northdaviess",
-      "santa slam": "northdaviess",
-      "wabash valley": "terrehautenorth",
-      "bethesda christian": "bethesdachristian",
-      "bill hawkins": "bethesdachristian",
-      "bhra": "bhra",
-      "clay city": "claycity",
-      "jefferson county": "southwesternhanover",
-      "kankakee valley": "kankakeevalley",
-      "kougar holiday": "kankakeevalley",
-      "kokomo tournament": "kokomo",
-      "phil cox": "kokomo",
-      "miami county": "peru",
-      "beef o'brady": "peru",
-      "eminence tournament": "eminence",
-      "christmas at the tank": "eminence",
-      "fishers tournament": "fishers",
-      "holiday hoops": "fishers",
-      "gibson county": "gibsonsouthern",
-      "toyota classic": "gibsonsouthern",
-      "goshen classic": "goshen",
-      "ben's soft pretzels": "goshen",
-      "homestead tournament": "homestead",
-      "huntington north": "huntingtonnorth",
-      "jac-cen-del": "jaccendel",
-      "bruns-gutzwiller": "jaccendel",
-      "laporte tournament": "laporte",
-      "lawrenceburg tournament": "lawrenceburg",
-      "ray furney": "lawrenceburg",
-      "logansport tournament": "logansport",
-      "workman & associates": "logansport",
-      "mitchell tournament": "mitchell",
-      "cement city": "mitchell",
-      "north central classic": "northcentral",
-      "paul loggan": "northcentral",
-      "perry-spencer": "southspencer",
-      "psc fiber": "southspencer",
-
-      // Shootouts
-      "michiana hoops": "bentonharbor",
-      "benton harbor": "bentonharbor",
-      "bosse winter classic": "bosse",
-      "jack butcher": "loogootee",
-      "hbca jack butcher": "loogootee",
-      "bird cage classic": "washingtoncatholic",
-      "mac jelks": "hammondmorton",
-      "breakaway classic": "riverviewhealtharena",
-      "riverview health arena": "riverviewhealtharena"
-    };
-
-    // Automatic tournament/shootout overrides (works even when JSON tag is just "Neutral")
-    const EVENT_OVERRIDES = [
-      // Nov. 23–27: Chicago Bloom (Ill.) Tournament (Byrd Thanksgiving Tournament)
-      {
-        dates: ["2026-11-23", "2026-11-25", "2026-11-27"],
-        teams: ["hammondcentral", "stfrancisdesalesill", "chicagobloomill", "chicagobloom", "hillcrestill"],
-        venue: "chicagobloom"
-      },
-      // Nov. 28: Indianapolis Riverside Tournament (Riverside Argonaut Invitational)
-      {
-        dates: ["2026-11-28"],
-        teams: ["missionchristian", "indianapolisriverside", "riverside", "providencecristorey", "believecirclecity"],
-        venue: "riverside"
-      },
-      // Nov. 28: Loogootee Classic (Loughmiller Tournament)
-      {
-        dates: ["2026-11-28"],
-        teams: ["loogootee", "owenvalley", "christianacademy", "sevenoaks"],
-        venue: "loogootee"
-      },
-      // Nov. 28: Michigan City Tournament
-      {
-        dates: ["2026-11-28"],
-        teams: ["michigancity", "hammondmorton", "sbwashington", "southbendwashington", "gary21stcentury"],
-        venue: "michigancity"
-      },
-      // Dec. 1–4: Cass County Tournament (Logansport Savings Bank Invitational)
-      {
-        dates: ["2026-12-01"],
-        teams: ["caston", "logansport"],
-        venue: "caston"
-      },
-      {
-        dates: ["2026-12-02"],
-        teams: ["lewiscass", "pioneer"],
-        venue: "pioneer"
-      },
-      {
-        dates: ["2026-12-04"],
-        teams: ["logansport", "pioneer", "caston", "lewiscass"],
-        venue: "logansport"
-      },
-      // Dec. 1–5: Lafayette Tournament (IU Health Hoops Classic)
-      {
-        dates: ["2026-12-01", "2026-12-04"],
-        teams: ["lafayettejeff", "westlafayette", "harrisonwestlafayette", "twinlakes"],
-        venue: "harrisonwestlafayette"
-      },
-      {
-        dates: ["2026-12-01", "2026-12-04"],
-        teams: ["cascade", "bentoncentral", "mccutcheon", "lafayettecentralcatholic", "northjudson"],
-        venue: "mccutcheon"
-      },
-      {
-        dates: ["2026-12-05"],
-        teams: ["twinlakes", "tricounty", "bentoncentral", "lafayettecentralcatholic", "harrisonwestlafayette", "westlafayette", "lafayettejeff", "mccutcheon"],
-        venue: "lafayettejeff"
-      },
-      // Dec. 4–5: Banks of Wabash Tournament (Banks of the Wabash Classic)
-      {
-        dates: ["2026-12-04", "2026-12-05"],
-        teams: ["parkeheritage", "rivertonparke", "northvermillion", "southvermillion"],
-        venue: "northvermillion"
-      },
-      // Dec. 12: Linton Classic
-      {
-        dates: ["2026-12-12"],
-        teams: ["linton", "northputnam", "robinsonill", "evansvillechristian"],
-        venue: "linton"
-      },
-      // Dec. 18–19: Bi County Tournament
-      {
-        dates: ["2026-12-18"],
-        teams: ["seeger", "covington"],
-        venue: "covington"
-      },
-      {
-        dates: ["2026-12-18"],
-        teams: ["fountaincentral", "attica"],
-        venue: "fountaincentral"
-      },
-      {
-        dates: ["2026-12-19"],
-        teams: ["covington", "attica", "seeger", "fountaincentral"],
-        venue: "fountaincentral"
-      },
-      // Dec. 18–19: Washington County Tournament (1st Harrison Bank Holiday Invitational)
-      {
-        dates: ["2026-12-18", "2026-12-19"],
-        teams: ["salem", "borden", "westwashington", "easternpekin"],
-        venue: "westwashington"
-      },
-      // Dec. 21–22: Henderson County Tournament
-      {
-        dates: ["2026-12-21", "2026-12-22"],
-        teams: ["evansvillereitz", "webstercountyky", "centralhardinky"],
-        venue: "hendersoncounty"
-      },
-      // Dec. 21–22: Lakeland Christian Tournament (Cougar Classic)
-      {
-        dates: ["2026-12-21", "2026-12-22"],
-        teams: ["lakelandchristian", "stthomasmore", "bethanychristian", "demottechristian", "clintonchristian", "whitko"],
-        venue: "gracecollege"
-      },
-      // Dec. 22–23: Crawford County Tournament (Wolfpack Holiday Classic)
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["clarksville", "randolphsouthern", "risingsun", "crawfordcounty", "northposey", "rockcreekacademy"],
-        venue: "crawfordcounty"
-      },
-      // Dec. 21–22: Delphi Tournament (Indiana Kitchen Classic)
-      {
-        dates: ["2026-12-21", "2026-12-22"],
-        teams: ["attica", "delphi", "northmontgomery", "rossville", "pioneer", "northnewton"],
-        venue: "delphi"
-      },
-      // Dec. 22–23: Edinburgh Tournament (Johnson Memorial Hospital/Sports Plus Holiday Classic)
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["indianamathscience", "edinburgh", "monrovia", "trinitylutheran", "southputnam", "greenwoodchristian", "borden", "southdearborn"],
-        venue: "edinburgh"
-      },
-      // Dec. 22–23: Fort Wayne Tournament (FWCS Holiday Tournament)
-      {
-        dates: ["2026-12-22"],
-        teams: ["fortwaynenorth", "fortwaynenorthrop", "fortwaynesnider", "fortwaynewayne", "fortwaynesouth"],
-        venue: "fortwaynesouthside"
-      },
-      {
-        dates: ["2026-12-23"],
-        teams: ["fortwaynenorth", "fortwaynenorthrop", "fortwaynesnider", "fortwaynewayne", "fortwaynesouth"],
-        venue: "fortwaynenorth"
-      },
-      // Dec. 22: Hall of Fame Tournament (Henry Community Health Hall of Fame Classic)
-      {
-        dates: ["2026-12-22"],
-        teams: ["oakhill", "terrehautenorth", "homestead", "newalbany"],
-        venue: "newcastle"
-      },
-      // Dec. 22: Hamilton Heights Tournament
-      {
-        dates: ["2026-12-22"],
-        teams: ["heritagechristian", "hamiltonheights", "covenantchristian", "parktudor"],
-        venue: "hamiltonheights"
-      },
-      // Dec. 22–23: Hebron Tournament (Hawk Classic)
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["lakestation", "plymouth", "careeracademy", "hebron"],
-        venue: "hebron"
-      },
-      // Dec. 22: Henryville Tournament (McKee Munk Invitational)
-      {
-        dates: ["2026-12-22"],
-        teams: ["believecirclecity", "henryville", "danville", "oldenburgacademy"],
-        venue: "henryville"
-      },
-      // Dec. 22–23: Hoosier Crossroads Tournament (Bobcat of North Daviess Holiday Tournament)
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["wesdel", "paoli", "salem", "evansvillechristian", "waldron", "loogootee", "brownstowncentral", "indianapolislutheran"],
-        venue: "loogootee"
-      },
-      // Dec. 22: Noblesville Tournament
-      {
-        dates: ["2026-12-22"],
-        teams: ["warrencentral", "noblesville", "crownpoint", "bendavis"],
-        venue: "noblesville"
-      },
-      // Dec. 22–23: North Judson Tournament (Bailey's Discount Center Christmas Classic)
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["westcentral", "hanovercentral", "winamac", "cascade", "woodlan", "frontier", "tippecanoevalley", "northjudson"],
-        venue: "northjudson"
-      },
-      // Dec. 22–23: Scottsburg Tournament (Jim Barley Classic at the Pressure Cooker)
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["eastcentral", "libertychristian", "evansvillememorial", "westwashington", "scottsburg", "rushville"],
-        venue: "scottsburg"
-      },
-      // Dec. 22–23: Wabash County Tournament
-      {
-        dates: ["2026-12-22", "2026-12-23"],
-        teams: ["southwood", "wabash", "northfield", "manchester"],
-        venue: "manchester"
-      },
-      // Dec. 23: Bloomington South Tournament (Community Ford Tournament)
-      {
-        dates: ["2026-12-23"],
-        teams: ["decaturcentral", "bloomsouth", "bloomingtonsouth", "westlafayette", "munciecentral"],
-        venue: "bloomsouth"
-      },
-      // Dec. 23: Tecumseh Classic (JRD Classic)
-      {
-        dates: ["2026-12-23"],
-        teams: ["grayvilleky", "tecumseh", "whitesvilletrinityky", "mountvernonposey"],
-        venue: "tecumseh"
-      },
-      // Dec. 26–30: Rich South (Ill.) Tournament (Big Dipper)
-      {
-        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
-        teams: ["garywest", "whitneyyoungill"],
-        venue: "richsouth"
-      },
-      // Dec. 26: North Daviess Tournament (Santa Slam Classic)
-      {
-        dates: ["2026-12-26"],
-        teams: ["duggerunion", "pikecentral", "evansvilleday", "northdaviess"],
-        venue: "northdaviess"
-      },
-      // Dec. 26–30: Wabash Valley Tournament (First Financial Bank Wabash Valley Classic)
-      {
-        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
-        teams: ["martinsville", "terrehautenorth", "edgewood", "northview", "westvigo", "terrehautesouth", "caseywestfield", "caseywestfieldill", "greencastle", "sullivan", "shakamak", "marshall", "marshallill", "bloomfield", "northvermillion", "parkeheritage", "southvermillion", "cloverdale"],
-        venue: "terrehautenorth"
-      },
-      // Dec. 28–29: Bethesda Christian Tournament (Bill Hawkins Basketball Classic)
-      {
-        dates: ["2026-12-28", "2026-12-29"],
-        teams: ["university", "faithchristian", "indianapolismetropolitan", "speedway", "believecirclecity", "bethesdachristian", "southmont", "irvingtonprep"],
-        venue: "bethesdachristian"
-      },
-      // Dec. 28–30: BHRA (Ill.) Classic (BHRA Holiday Hardwood Classic)
-      {
-        dates: ["2026-12-28", "2026-12-29", "2026-12-30"],
-        teams: ["fountaincentral", "parisill", "seeger", "providencecristorey", "georgetownridgefarmill", "bhraill", "bhra"],
-        venue: "bhra"
-      },
-      // Dec. 28–29: Clay City Tournament (Clay City Classic)
-      {
-        dates: ["2026-12-28", "2026-12-29"],
-        teams: ["northputnam", "owenvalley", "covington", "claycity", "orleans", "newcastle"],
-        venue: "claycity"
-      },
-      // Dec. 28–29: Jefferson County Invitational
-      {
-        dates: ["2026-12-28", "2026-12-29"],
-        teams: ["henryville", "southwesternhanover", "christianacademy", "madison", "bedfordnorthlawrence", "columbuseast"],
-        venue: "southwesternhanover"
-      },
-      // Dec. 28: Kankakee Valley Tournament (Kougar Holiday Classic)
-      {
-        dates: ["2026-12-28"],
-        teams: ["northwestern", "bellmont", "johnglenn", "kankakeevalley"],
-        venue: "kankakeevalley"
-      },
-      // Dec. 28–29: Kokomo Tournament (Phil Cox Memorial Tournament)
-      {
-        dates: ["2026-12-28", "2026-12-29"],
-        teams: ["greenwood", "kokomo", "northridge", "merrillville", "newhaven", "lawrencenorth", "indianapolischatard", "brownsburg"],
-        venue: "kokomo"
-      },
-      // Dec. 28–29: Miami County Tournament (Beef O'Brady's Holiday Tournament)
-      {
-        dates: ["2026-12-28", "2026-12-29"],
-        teams: ["maconaquah", "northmiami", "caston", "peru"],
-        venue: "peru"
-      },
-      // Dec. 29–30: Eminence Tournament (Christmas at the Tank)
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["crothersville", "rivertonparke", "horizonchristian", "legacychristian", "frankfort", "eminence"],
-        venue: "eminence"
-      },
-      // Dec. 29–30: Fishers Tournament (Holiday Hoops)
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["griffith", "fishers", "chesterton", "evansvillenorth", "evansvillereitz", "lawrencecentral"],
-        venue: "fishers"
-      },
-      // Dec. 29–30: Gibson County Tournament (Toyota Classic)
-      {
-        dates: ["2026-12-29"],
-        teams: ["southknox", "gibsonsouthern", "mcleancountyky", "floydcentral"],
-        venue: "gibsonsouthern"
-      },
-      {
-        dates: ["2026-12-29"],
-        teams: ["austin", "woodmemorial", "evansvillecentral", "princeton"],
-        venue: "woodmemorial"
-      },
-      {
-        dates: ["2026-12-30"],
-        teams: ["southknox", "gibsonsouthern", "mcleancountyky", "floydcentral", "austin", "woodmemorial", "evansvillecentral", "princeton"],
-        venue: "princeton"
-      },
-      // Dec. 29: Goshen Classic (Ben's Soft Pretzels)
-      {
-        dates: ["2026-12-29"],
-        teams: ["hammondmorton", "goshen", "andrean", "westcentral"],
-        venue: "goshen"
-      },
-      // Dec. 29–30: Homestead Tournament
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["hse", "hamiltonsoutheastern", "carrollfortwayne", "sbsj", "southbendstjoseph", "mountvernonfortville", "portage", "homestead", "zionsville", "penn"],
-        venue: "homestead"
-      },
-      // Dec. 29–30: Huntington North Classic
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["fortwaynedwenger", "huntingtonnorth", "columbiacity", "indianapolistindley", "eastchicagocentral", "southbendadams"],
-        venue: "huntingtonnorth"
-      },
-      // Dec. 29: Jac-Cen-Del Classic (Bruns-Gutzwiller Christmas Classic)
-      {
-        dates: ["2026-12-29"],
-        teams: ["lanesville", "hauser", "newwashington", "jaccendel"],
-        venue: "jaccendel"
-      },
-      // Dec. 29–30: LaPorte Tournament
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["lowell", "laporte", "harrisonwestlafayette", "franklin", "marquettecatholic", "warsaw", "munster", "michigancity"],
-        venue: "laporte"
-      },
-      // Dec. 29–30: Lawrenceburg Tournament (Ray Furney Holiday Classic)
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["whiteland", "bloomsouth", "bloomingtonsouth", "plainfield", "centerville", "newpalestine", "lawrenceburg", "guerin", "guerincatholic", "batesville", "fortwayneblackhawk", "hammondnoll", "delta", "silvercreek"],
-        venue: "lawrenceburg"
-      },
-      // Dec. 29: Logansport Tournament (Workman & Associates Holiday Tournament)
-      {
-        dates: ["2026-12-29"],
-        teams: ["crawfordsville", "logansport", "yorktown", "tricounty"],
-        venue: "logansport"
-      },
-      // Dec. 29–30: Mitchell Tournament (Cement City Classic)
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["charlestown", "northharrison", "rockcreekacademy", "mitchell", "perrymeridian", "sevenoaks"],
-        venue: "mitchell"
-      },
-      // Dec. 29–30: North Central Classic (Paul Loggan Memorial Invitational)
-      {
-        dates: ["2026-12-29", "2026-12-30"],
-        teams: ["jeffersonville", "pike", "materdei", "evansvillematerdei", "northcentral", "northcentralindianapolis", "lakecentral", "evansvilleharrison", "munciecentral"],
-        venue: "northcentral"
-      },
-      // Dec. 29–30: Perry-Spencer Tournament (PSC Fiber Holiday Classic)
-      {
-        dates: ["2026-12-29"],
-        teams: ["corydoncentral", "perrycentral", "easternpekin", "tellcity"],
-        venue: "tellcity"
-      },
-      {
-        dates: ["2026-12-29"],
-        teams: ["hancockcountyky", "southspencer", "boonville", "heritagehills"],
-        venue: "heritagehills"
-      },
-      {
-        dates: ["2026-12-30"],
-        teams: ["corydoncentral", "perrycentral", "easternpekin", "tellcity", "hancockcountyky", "southspencer", "boonville", "heritagehills"],
-        venue: "southspencer"
-      },
-      // Shootouts
-      // Dec. 19: Michiana Hoops Shootout (Benton Harbor, Mich.)
-      {
-        dates: ["2026-12-19"],
-        teams: [
-          "garylighthouse", "cassopolismich", "cassopolis",
-          "southbendadams", "stjosephmich", "stjoseph",
-          "laporte", "loynorrixmich", "loynorrix",
-          "southcentralunionmills", "southcentral", "otsegomich", "otsego",
-          "newprairie", "portagecentralmich", "portagecentral",
-          "sbriley", "southbendriley", "bentonharbormich", "bentonharbor"
-        ],
-        venue: "bentonharbor"
-      },
-      // Dec. 19: Bosse Winter Classic (Evansville Bosse)
-      {
-        dates: ["2026-12-19"],
-        teams: [
-          "northdaviess", "evansvillecentral",
-          "princeton", "evansvillereitz",
-          "libertychristian", "castle",
-          "hendersoncountyky", "hendersoncounty", "evansvillenorth",
-          "austin", "materdei", "evansvillematerdei",
-          "anderson", "bosse", "evansvillebosse",
-          "carmel", "evansvilleharrison",
-          "lawrencecentral", "gibsonsouthern"
-        ],
-        venue: "bosse"
-      },
-      // Dec. 19: HBCA Jack Butcher Classic (Loogootee)
-      {
-        dates: ["2026-12-19"],
-        teams: [
-          "cloverdale", "trinitylutheran",
-          "bedfordnorthlawrence", "culveracademy",
-          "parkeheritage", "claycity",
-          "springsvalley", "loogootee"
-        ],
-        venue: "loogootee"
-      },
-      // Dec. 19: Bird Cage Classic (Washington Catholic)
-      {
-        dates: ["2026-12-19"],
-        teams: [
-          "lawrencevilleill", "lawrenceville", "shoals",
-          "cloverportky", "cloverport", "washingtoncatholic",
-          "christelhouse", "northposey",
-          "terrehautesouth", "columbuseast",
-          "evansvillememorial", "vincennesrivet"
-        ],
-        venue: "washingtoncatholic"
-      },
-      // Jan. 1: Mac Jelks Shootout (Hammond Morton)
-      {
-        dates: ["2027-01-01"],
-        teams: [
-          "bowmanacademy", "calumet",
-          "gary21stcentury", "detroitcentralmich", "detroitcentral"
-        ],
-        venue: "hammondmorton"
-      },
-      // Jan. 2: Breakaway Classic (Riverview Health Arena)
-      {
-        dates: ["2027-01-02"],
-        teams: [
-          "libertychristian", "sheridan",
-          "westview", "barrreeve",
-          "fortwaynesnider", "lawrencenorth",
-          "newalbany", "guerin", "guerincatholic",
-          "crownpoint", "hse", "hamiltonsoutheastern"
-        ],
-        venue: "riverviewhealtharena"
-      }
-    ];
-
-    // B. SEED SCHOOLS & MANUAL OVERRIDES (These override school_coords.json)
+    const TOURNAMENT_HOSTS = {};
+    const EVENT_OVERRIDES = [];
     const SCHOOLS = {
-      fishers: { id: "fishers", name: "Fishers", cls: "4A", rank: "#1 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Fishers", lat: 39.9746, lng: -85.9788, gym: "Fishers Tiger Den", address: "13000 Promise Rd, Fishers, IN 46038" },
-      newalbany: { id: "newalbany", name: "New Albany", cls: "4A", rank: "#2 4A", isRanked: true, record: "4-0", conf: "Hoosier Hills", city: "New Albany", lat: 38.2995, lng: -85.8169, gym: "New Albany Fieldhouse", address: "1020 Vincennes St, New Albany, IN 47150" },
-      zionsville: { id: "zionsville", name: "Zionsville", cls: "4A", rank: "#5 4A", isRanked: true, record: "4-0", conf: "HCC", city: "Zionsville", lat: 39.9619, lng: -86.2636, gym: "Zionsville Eagles Gym", address: "1000 Mulberry St, Zionsville, IN 46077" },
-      whiteland: { id: "whiteland", name: "Whiteland", cls: "4A", rank: "#6 4A", isRanked: true, record: "5-0", conf: "Mid-State", city: "Whiteland", lat: 39.5517, lng: -86.0872, gym: "Whiteland Warriors Gym", address: "300 Main St, Whiteland, IN 46184" },
-      lawrencenorth: { id: "lawrencenorth", name: "Lawrence North", cls: "4A", rank: "#7 4A", isRanked: true, record: "3-1", conf: "MIC", city: "Indianapolis", lat: 39.8955, lng: -86.0265, gym: "Lawrence North Gymnasium", address: "7802 N Hague Rd, Indianapolis, IN 46256" },
-      sbriley: { id: "sbriley", name: "South Bend Riley", cls: "4A", rank: "#9 4A", isRanked: true, record: "3-1", conf: "NIC", city: "South Bend", lat: 41.6487, lng: -86.2248, gym: "Riley Wildcat Gym", address: "1902 Fellows St, South Bend, IN 46613" },
-      bendavis: { id: "bendavis", name: "Ben Davis", cls: "4A", rank: "#10 4A", isRanked: true, record: "2-1", conf: "MIC", city: "Indianapolis", lat: 39.7824, lng: -86.2633, gym: "Ben Davis Gymnasium", address: "1200 N Girls School Rd, Indianapolis, IN 46214" },
-      crownpoint: { id: "crownpoint", name: "Crown Point", cls: "4A", rank: "#12 4A", isRanked: true, record: "2-2", conf: "DAC", city: "Crown Point", lat: 41.4048, lng: -87.3596, gym: "Crown Point Fieldhouse", address: "1500 S Main St, Crown Point, IN 46307" },
-      noblesville: { id: "noblesville", name: "Noblesville", cls: "4A", rank: "#13 4A", isRanked: true, record: "2-2", conf: "HCC", city: "Noblesville", lat: 40.0628, lng: -86.0086, gym: "The Mill", address: "18111 Cumberland Rd, Noblesville, IN 46060" },
-      pike: { id: "pike", name: "Pike", cls: "4A", rank: "#15 4A", isRanked: true, record: "3-1", conf: "MIC", city: "Indianapolis", lat: 39.8781, lng: -86.2564, gym: "Pike Red Devil Gym", address: "5401 W 71st St, Indianapolis, IN 46268" },
-      homestead: { id: "homestead", name: "Homestead", cls: "4A", rank: "#16 4A", isRanked: true, record: "5-0", conf: "SAC", city: "Fort Wayne", lat: 41.0442, lng: -85.2528, gym: "Homestead Spartan Arena", address: "4310 Homestead Rd, Fort Wayne, IN 46814" },
-      westfield: { id: "westfield", name: "Westfield", cls: "4A", rank: "#18 4A", isRanked: true, record: "3-1", conf: "HCC", city: "Westfield", lat: 40.0457, lng: -86.1228, gym: "Westfield Shamrock Gym", address: "18250 N Union St, Westfield, IN 46074" },
-      carmel: { id: "carmel", name: "Carmel", cls: "4A", rank: "#20 4A", isRanked: true, record: "2-3", conf: "MIC", city: "Carmel", lat: 39.9834, lng: -86.1205, gym: "Carmel High School Gym", address: "520 E Main St, Carmel, IN 46032" },
-      hse: { id: "hse", name: "Hamilton Southeastern", cls: "4A", rank: "#21 4A", isRanked: true, record: "4-0", conf: "HCC", city: "Fishers", lat: 39.9749, lng: -85.9482, gym: "HSE Royals Gym", address: "13910 E 126th St, Fishers, IN 46037" },
-      portage: { id: "portage", name: "Portage", cls: "4A", rank: "#36 4A", isRanked: true, record: "6-0", conf: "DAC", city: "Portage", lat: 41.5841, lng: -87.1765, gym: "Portage Fieldhouse", address: "6450 US-6, Portage, IN 46368" },
-      bloomsouth: { id: "bloomsouth", name: "Bloomington South", cls: "4A", rank: "#38 4A", isRanked: true, record: "3-0", conf: "Conference Indiana", city: "Bloomington", lat: 39.1462, lng: -86.5284, gym: "Bloomington South Gym", address: "1965 S Walnut St, Bloomington, IN 47401" },
-      chesterton: { id: "chesterton", name: "Chesterton", cls: "4A", rank: "#41 4A", isRanked: true, record: "1-2", conf: "DAC", city: "Chesterton", lat: 41.6151, lng: -87.0642, gym: "Chesterton High School Gym", address: "2125 S 11th St, Chesterton, IN 46304" },
-      terrehautenorth: { id: "terrehautenorth", name: "Terre Haute North", cls: "4A", rank: null, isRanked: false, record: "—", conf: "Conference Indiana", city: "Terre Haute", lat: 39.5147, lng: -87.3679, gym: "Terre Haute North Gymnasium", address: "3434 Maple Ave, Terre Haute, IN 47804" },
-      silvercreek: { id: "silvercreek", name: "Silver Creek", cls: "3A", rank: "#3 3A", isRanked: true, record: "6-0", conf: "MSC", city: "Sellersburg", lat: 38.3996, lng: -85.7525, gym: "Silver Creek Dragons Gym", address: "557 Renz Ave, Sellersburg, IN 47172" },
-      brebeuf: { id: "brebeuf", name: "Brebeuf Jesuit", cls: "3A", rank: "#11 3A", isRanked: true, record: "3-1", conf: "Circle City", city: "Indianapolis", lat: 39.8981, lng: -86.2121, gym: "Brebeuf Braves Gym", address: "2801 W 86th St, Indianapolis, IN 46268" },
-      sbsj: { id: "sbsj", name: "South Bend Saint Joseph", cls: "3A", rank: "#14 3A", isRanked: true, record: "5-2", conf: "NIC", city: "South Bend", lat: 41.6852, lng: -86.2442, gym: "Saint Joseph Alumni Gym", address: "453 N Notre Dame Ave, South Bend, IN 46617" },
-      cathedral: { id: "cathedral", name: "Cathedral", cls: "3A", rank: "#19 3A", isRanked: true, record: "2-2", conf: "Independent", city: "Indianapolis", lat: 39.8559, lng: -86.0772, gym: "Welch Activity Center", address: "5225 E 56th St, Indianapolis, IN 46226" },
-      bosse: { id: "bosse", name: "Evansville Bosse", cls: "3A", rank: "#24 3A", isRanked: true, record: "3-1", conf: "SIAC", city: "Evansville", lat: 37.9612, lng: -87.5409, gym: "Bosse Bulldogs Gym", address: "1300 Washington Ave, Evansville, IN 47714" },
-      jasper: { id: "jasper", name: "Jasper", cls: "3A", rank: "#30 3A", isRanked: true, record: "3-1", conf: "SIAC", city: "Jasper", lat: 38.4041, lng: -86.9355, gym: "Jasper Wildcats Gym", address: "1600 St Charles St, Jasper, IN 47546" },
-      guerin: { id: "guerin", name: "Guerin Catholic", cls: "3A", rank: "#35 3A", isRanked: true, record: "2-2", conf: "Circle City", city: "Noblesville", lat: 40.0114, lng: -86.0856, gym: "Guerin Golden Eagles Gym", address: "15300 Gray Rd, Noblesville, IN 46062" },
-      delta: { id: "delta", name: "Delta", cls: "3A", rank: "#40 3A", isRanked: true, record: "3-1", conf: "HHC", city: "Muncie", lat: 40.2781, lng: -85.3982, gym: "Delta Eagles Gym", address: "3400 E State Rd 28, Muncie, IN 47303" },
-      northview: { id: "northview", name: "Northview", cls: "3A", rank: "#44 3A", isRanked: true, record: "3-0", conf: "WIC", city: "Brazil", lat: 39.5332, lng: -87.1292, gym: "Northview Knights Gym", address: "1 Knight Dr, Brazil, IN 47834" },
-      indiancreek: { id: "indiancreek", name: "Indian Creek", cls: "3A", rank: null, isRanked: false, record: "3-2", conf: "HLC", city: "Trafalgar", lat: 39.4178, lng: -86.1561, gym: "Indian Creek Braves Gym", address: "803 W Indian Creek Dr, Trafalgar, IN 46181" },
-      triwest: { id: "triwest", name: "Tri-West", cls: "3A", rank: null, isRanked: false, record: "2-3", conf: "HLC", city: "Lizton", lat: 39.8825, lng: -86.5444, gym: "Tri-West Bruins Gym", address: "7883 N State Rd 39, Lizton, IN 46149" },
-      oakhill: { id: "oakhill", name: "Oak Hill", cls: "2A", rank: "#4 2A", isRanked: true, record: "6-0", conf: "CIC", city: "Converse", lat: 40.5798, lng: -85.8396, gym: "Oak Hill Golden Eagles Gym", address: "7756 W Delphi Pike 27, Converse, IN 46919" },
-      westview: { id: "westview", name: "Westview", cls: "2A", rank: "#8 2A", isRanked: true, record: "3-0", conf: "NECC", city: "Topeka", lat: 41.5458, lng: -85.5653, gym: "Westview Warriors Gym", address: "1635 S 600 W, Topeka, IN 46571" },
-      materdei: { id: "materdei", name: "Evansville Mater Dei", cls: "2A", rank: "#29 2A", isRanked: true, record: "3-0", conf: "SIAC", city: "Evansville", lat: 37.9888, lng: -87.6194, gym: "Mater Dei Gymnasium", address: "1300 Harmony Way, Evansville, IN 47720" },
       cascade: { id: "cascade", name: "Cascade", cls: "2A", rank: null, isRanked: false, record: "—", conf: "Monon Athletic", city: "Clayton", lat: 39.6650, lng: -86.5600, gym: "Cascade High School Gymnasium", address: "6565 S County Rd 200 W, Clayton, IN 46118" }
     };
-
-    // ICONIC & NEUTRAL INDIANA BASKETBALL VENUES
     const VENUES = {
       gainbridge: { name: "Gainbridge Fieldhouse", city: "Indianapolis", lat: 39.76400, lng: -86.15591, address: "125 S Pennsylvania St, Indianapolis, IN 46204" },
       hinkle: { name: "Hinkle Fieldhouse", city: "Indianapolis", lat: 39.84360, lng: -86.16743, address: "510 W 49th St, Indianapolis, IN 46208" },
-      farmerscoliseum: { name: "Indiana Farmers Coliseum", city: "Indianapolis", lat: 39.82750, lng: -86.13500, address: "1202 E 38th St, Indianapolis, IN 46205" },
       newcastle: { name: "New Castle Fieldhouse", city: "New Castle", lat: 39.91130, lng: -85.37720, address: "801 Parkview Dr, New Castle, IN 47362" },
-      munciefieldhouse: { name: "Muncie Fieldhouse", city: "Muncie", lat: 40.19778, lng: -85.38694, address: "525 N Walnut St, Muncie, IN 47305" },
-      seymour: { name: "Lloyd E. Scott Gymnasium", city: "Seymour", lat: 38.94781, lng: -85.90823, address: "1350 W 2nd St, Seymour, IN 47274" },
-      marion: { name: "Bill Green Athletic Arena", city: "Marion", lat: 40.53352, lng: -85.67085, address: "750 W 26th St, Marion, IN 46953" },
-      elkhartnorthside: { name: "North Side Gymnasium", city: "Elkhart", lat: 41.68895, lng: -85.97967, address: "300 Lawrence St, Elkhart, IN 46514" },
-      kokomomemorial: { name: "Kokomo Memorial Gymnasium", city: "Kokomo", lat: 40.48390, lng: -86.13220, address: "200 S Apperson Way, Kokomo, IN 46901" },
-      spartanbowl: { name: "Spartan Bowl", city: "Connersville", lat: 39.65520, lng: -85.14070, address: "1900 N Grand Ave, Connersville, IN 47331" },
-      shelbyville: { name: "William L. Garrett Memorial Gym", city: "Shelbyville", lat: 39.50378, lng: -85.77454, address: "2003 S Miller St, Shelbyville, IN 46176" },
-      hatchethouse: { name: "The Hatchet House", city: "Washington", lat: 38.65963, lng: -87.16705, address: "608 E Walnut St, Washington, IN 47501" },
-      eastchicago: { name: "John A. Baratto Athletic Center", city: "East Chicago", lat: 41.63771, lng: -87.47284, address: "1100 W Columbus Dr, East Chicago, IN 46312" },
-      southport: { name: "Southport Fieldhouse", city: "Indianapolis", lat: 39.66603, lng: -86.13989, address: "971 E Banta Rd, Indianapolis, IN 46227" },
-      huntingburg: { name: "Huntingburg Memorial Gymnasium", city: "Huntingburg", lat: 38.28895, lng: -86.95544, address: "1110 S Main St, Huntingburg, IN 47542" },
-      tiernan: { name: "Tiernan Center", city: "Richmond", lat: 39.81970, lng: -84.88840, address: "380 Hub Etchison Pkwy, Richmond, IN 47374" },
-      wolvesden: { name: "The Wolves' Den", city: "Michigan City", lat: 41.68810, lng: -86.90620, address: "8466 W Pahs Rd, Michigan City, IN 46360" },
-      garywestside: { name: "West Side Leadership Academy Gym", city: "Gary", lat: 41.59470, lng: -87.40360, address: "900 Gerry St, Gary, IN 46406" },
-      marioncrawley: { name: "Marion Crawley Athletic Center", city: "Lafayette", lat: 40.40240, lng: -86.87670, address: "1801 S 18th St, Lafayette, IN 47905" },
-      thecave: { name: "The Cave", city: "Mishawaka", lat: 41.66260, lng: -86.16430, address: "1202 Lincolnway E, Mishawaka, IN 46544" },
-      greendome: { name: "Jim Mann Green Dome", city: "West Terre Haute", lat: 39.46140, lng: -87.47460, address: "4590 Sarah Myers Dr, West Terre Haute, IN 47885" },
-      boonville: { name: "Boonville Gym", city: "Boonville", lat: 38.05170, lng: -87.27470, address: "300 N 1st St, Boonville, IN 47601" },
-      hoosiergym: { name: "Historic Hoosier Gym", city: "Knightstown", lat: 39.79910, lng: -85.52620, address: "355 N Washington St, Knightstown, IN 46148" },
-      wigwam: { name: "The Wigwam Complex", city: "Anderson", lat: 40.10306, lng: -85.68583, address: "1229 Lincoln St, Anderson, IN 46016" },
-      columbusnorth: { name: "Memorial Gym", city: "Columbus", lat: 39.22290, lng: -85.90820, address: "1400 25th St, Columbus, IN 47201" },
-      bloomingtonnorth: { name: "The Cougar Den", city: "Bloomington", lat: 39.20540, lng: -86.53500, address: "3901 N Kinser Pike, Bloomington, IN 47404" },
-      memorialcoliseum: { name: "Allen County War Memorial Coliseum", city: "Fort Wayne", lat: 41.11660, lng: -85.12570, address: "4000 Parnell Ave, Fort Wayne, IN 46805" },
-      bnlfieldhouse: { name: "BNL Fieldhouse", city: "Bedford", lat: 38.88081, lng: -86.44434, address: "595 N Stars Blvd, Bedford, IN 47421" },
-      berrybowl: { name: "Berry Bowl", city: "Logansport", lat: 40.74917, lng: -86.33194, address: "1 Berry Ln, Logansport, IN 46947" },
-      alicearena: { name: "Alice Arena", city: "Vincennes", lat: 38.65111, lng: -87.49944, address: "1545 S Hart St Rd, Vincennes, IN 47591" },
-      sbwashington: { name: "South Bend Washington Gym", city: "South Bend", lat: 41.67500, lng: -86.31444, address: "4747 W Washington St, South Bend, IN 46619" },
-      bentonharbor: { name: "Benton Harbor High School", city: "Benton Harbor, MI", lat: null, lng: null, address: "Benton Harbor, MI" },
-      washingtoncatholic: { name: "Washington Catholic High School", city: "Washington", lat: null, lng: null, address: "Washington, IN" },
-      hammondmorton: { name: "Hammond Morton High School", city: "Hammond", lat: null, lng: null, address: "Hammond, IN" },
-      riverviewhealtharena: { name: "Riverview Health Arena", city: "Noblesville", lat: null, lng: null, address: "Noblesville, IN" }
+      hoosiergym: { name: "Historic Hoosier Gym", city: "Knightstown", lat: 39.79910, lng: -85.52620, address: "355 N Washington St, Knightstown, IN 46148" }
     };
 
     const CLASS_COLORS = { "4A": "#990000", "3A": "#1E3A8A", "2A": "#166534", "1A": "#B45309", "—": "#475569" };
@@ -1127,6 +519,36 @@
       const [y, m, d] = dateStr.split("-").map(Number);
       return new Date(y, m - 1, d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
     }
+
+    function getTeamRecords(teamId) {
+      let w = 0, l = 0, cw = 0, cl = 0;
+      const team = SCHOOLS[teamId];
+      GAMES.forEach(g => {
+        if (g.home !== teamId && g.away !== teamId) return;
+        const parsed = parseResult(g.result, "", "");
+        if (!parsed || parsed.awayScore === null || parsed.homeScore === null) return;
+
+        const isHome = g.home === teamId;
+        const won = (isHome && parsed.winner === "home") || (!isHome && parsed.winner === "away");
+        const lost = (isHome && parsed.winner === "away") || (!isHome && parsed.winner === "home");
+        if (won) w++;
+        if (lost) l++;
+
+        const opp = SCHOOLS[isHome ? g.away : g.home];
+        const isConf = team && opp &&
+          team.conf && team.conf !== "Other / Unlisted" &&
+          team.conf === opp.conf;
+        if (isConf) {
+          if (won) cw++;
+          if (lost) cl++;
+        }
+      });
+      return {
+        overall: `${w}-${l}`,
+        conf: (cw + cl > 0) ? `${cw}-${cl} conf` : ""
+      };
+    }
+
     function formatTeamLabel(school) {
       if (!school) return "";
       return school.cls && school.cls !== "—" ? `${school.name} - ${school.cls}` : school.name;
@@ -1134,8 +556,6 @@
 
     function resolveVenueObj(g) {
       let key = g.venue || null;
-
-      // 1. Check date + team overrides (works even when JSON tag is just "Neutral")
       if (!key && g.date) {
         const homeId = g.home || "";
         const awayId = g.away || "";
@@ -1146,8 +566,6 @@
           }
         }
       }
-
-      // 2. Fallback to tag keyword match
       if (!key && g.tag) {
         const tagLower = String(g.tag).toLowerCase();
         for (const [pattern, hostKey] of Object.entries(TOURNAMENT_HOSTS)) {
@@ -1157,69 +575,23 @@
           }
         }
       }
-
       if (!key) return null;
       if (VENUES[key]) return VENUES[key];
       if (SCHOOLS[key]) {
-        return {
-          name: SCHOOLS[key].gym,
-          city: SCHOOLS[key].city,
-          lat: SCHOOLS[key].lat,
-          lng: SCHOOLS[key].lng,
-          address: SCHOOLS[key].address
-        };
+        return { name: SCHOOLS[key].gym, city: SCHOOLS[key].city, lat: SCHOOLS[key].lat, lng: SCHOOLS[key].lng, address: SCHOOLS[key].address };
       }
       return null;
     }
 
-    // Parse final scores like "Fishers 72, Carmel 60", "72-60", or "W 72-60"
     function parseResult(resultStr, awayName, homeName) {
       if (!resultStr) return null;
       const str = String(resultStr).trim();
       let awayScore = null, homeScore = null;
-
-      const pairMatch = str.match(/^(.+?)\s+(\d{1,3})\s*[,;-]\s*(.+?)\s+(\d{1,3})/);
-      if (pairMatch) {
-        const [, n1, s1, n2, s2] = pairMatch;
-        const aNorm = normalizeKey(awayName);
-        const hNorm = normalizeKey(homeName);
-        const n1Norm = normalizeKey(n1);
-        const n2Norm = normalizeKey(n2);
-
-        // 1. Exact matches first (prevents "Triton" matching "Triton Central", "Madison" matching "Madison-Grant", etc.)
-        if (n1Norm === aNorm && n2Norm === hNorm) {
-          awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
-        } else if (n1Norm === hNorm && n2Norm === aNorm) {
-          homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
-        } else if (n1Norm === aNorm) {
-          awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
-        } else if (n1Norm === hNorm) {
-          homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
-        } else if (n2Norm === hNorm) {
-          awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10);
-        } else if (n2Norm === aNorm) {
-          homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10);
-        } else {
-          // 2. Fallback: test the longer name first so prefixes don't collide
-          const aLen = aNorm.length, hLen = hNorm.length;
-          if (aLen >= hLen) {
-            if (n1Norm.includes(aNorm)) { awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10); }
-            else if (n1Norm.includes(hNorm)) { homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10); }
-          } else {
-            if (n1Norm.includes(hNorm)) { homeScore = parseInt(s1, 10); awayScore = parseInt(s2, 10); }
-            else if (n1Norm.includes(aNorm)) { awayScore = parseInt(s1, 10); homeScore = parseInt(s2, 10); }
-          }
-        }
+      const simple = str.match(/(\d{1,3})\s*[-–]\s*(\d{1,3})/);
+      if (simple) {
+        awayScore = parseInt(simple[1], 10);
+        homeScore = parseInt(simple[2], 10);
       }
-
-      if (awayScore === null || homeScore === null) {
-        const simple = str.match(/(\d{1,3})\s*[-–]\s*(\d{1,3})/);
-        if (simple) {
-          awayScore = parseInt(simple[1], 10);
-          homeScore = parseInt(simple[2], 10);
-        }
-      }
-
       if (awayScore !== null && homeScore !== null) {
         const winner = awayScore > homeScore ? "away" : (homeScore > awayScore ? "home" : "tie");
         return { awayScore, homeScore, winner, raw: str };
@@ -1227,7 +599,6 @@
       return { awayScore: null, homeScore: null, winner: null, raw: str };
     }
 
-    // C. LIVE JSON LOADER (games_2026_27.json + school_coords.json)
     function parseSchoolRaw(rawName) {
       let s = String(rawName || "").trim();
       let cls = null;
@@ -1243,34 +614,31 @@
       return String(str || "").trim().toLowerCase().replace(/\b(high school|hs)\b/g, "").replace(/[^a-z0-9]+/g, "");
     }
 
-    function matchSchoolId(nameOrId) {
-      if (typeof nameOrId !== "string") return null;
-      const norm = normalizeKey(nameOrId);
-      if (!norm) return null;
-      if (SCHOOLS[norm]) return norm;
-      for (const s of Object.values(SCHOOLS)) {
-        if (normalizeKey(s.name) === norm || normalizeKey(s.id) === norm) return s.id;
-      }
-      return null;
-    }
-
     function ensureSchoolEntry(rawName, coordMap = {}) {
       const { cleanName, cls } = parseSchoolRaw(rawName);
-      const existing = matchSchoolId(cleanName) || matchSchoolId(rawName);
-      if (existing) {
-        const s = SCHOOLS[existing];
-        if (cls && (!s.cls || s.cls === "—")) s.cls = cls;
-        if ((typeof s.lat !== "number" || typeof s.lng !== "number") && coordMap[existing]) {
-          s.lat = coordMap[existing].lat;
-          s.lng = coordMap[existing].lng;
-          s.address = coordMap[existing].address || s.address;
-          s.hasCoords = true;
-        }
-        return existing;
-      }
-
       const id = normalizeKey(cleanName);
       if (!id) return null;
+
+      // Hard override for Cascade High School so Silver Cascade Falls never shows up
+      const isCascade = id === "cascade" || id.startsWith("cascade") || cleanName.toLowerCase().includes("cascade");
+      if (isCascade) {
+        SCHOOLS[id] = {
+          id,
+          name: cleanName,
+          cls: cls || "2A",
+          rank: null,
+          isRanked: false,
+          record: "—",
+          conf: "Monon Athletic",
+          city: "Clayton",
+          lat: 39.6650,
+          lng: -86.5600,
+          hasCoords: true,
+          gym: "Cascade High School Gymnasium",
+          address: "6565 S County Rd 200 W, Clayton, IN 46118"
+        };
+        return id;
+      }
 
       if (!SCHOOLS[id]) {
         const hit = coordMap[id] || coordMap[normalizeKey(rawName)];
@@ -1304,16 +672,11 @@
 
         const res = await fetch("games_2026_27.json", { cache: "no-store" });
         if (!res.ok) {
-          if (badge) badge.textContent = `● Sample Data (JSON HTTP ${res.status})`;
+          if (badge) badge.textContent = "● No games_2026_27.json yet";
           return;
         }
         const data = await res.json();
         const rows = Array.isArray(data) ? data : (data.games || []);
-        if (!rows.length) {
-          if (badge) badge.textContent = "● Sample Data (JSON empty)";
-          return;
-        }
-
         const mapped = [];
         rows.forEach(r => {
           if (!r || typeof r !== "object") return;
@@ -1327,11 +690,7 @@
               time: r.time || r.info || "TBA",
               tag: r.tag || "Live Sync",
               result: r.result || null,
-              venue: r.venue || null,
-              home_sagarin_overall: r.home_sagarin_overall || null,
-              home_sagarin_class: r.home_sagarin_class || null,
-              away_sagarin_overall: r.away_sagarin_overall || null,
-              away_sagarin_class: r.away_sagarin_class || null
+              venue: r.venue || null
             });
           }
         });
@@ -1347,15 +706,13 @@
           populateDropdowns();
           updateUI();
         } else if (badge) {
-          badge.textContent = "● Sample Data (0 games mapped)";
+          badge.textContent = "● 0 games in games_2026_27.json";
         }
       } catch (err) {
-        if (badge) badge.textContent = "● Sample Data (JSON load error)";
-        console.warn("Could not load games_2026_27.json:", err);
+        if (badge) badge.textContent = "● Add games_2026_27.json to load games";
       }
     }
 
-    // D. DROPDOWNS & MAP
     function populateDropdowns() {
       const confSelect = document.getElementById("conferenceSelect");
       confSelect.innerHTML = '<option value="All">All Conferences</option>';
@@ -1387,7 +744,6 @@
       document.getElementById("resetMapBtn").addEventListener("click", () => map.setView([39.82, -86.12], 7, { animate: true }));
     }
 
-    // E. CALENDAR
     function renderMonthTabs() {
       const tabs = document.getElementById("monthTabs");
       tabs.innerHTML = "";
@@ -1429,7 +785,7 @@
         const cell = document.createElement("button");
         cell.className = `h-10 sm:h-11 rounded-lg border flex flex-col items-center justify-center relative transition cursor-pointer ${
           isSelected ? "bg-hoosier-crimson text-white border-hoosier-crimson shadow-sm font-bold"
-            : count > 0 ? "bg-amber-50/70 hover:bg-amber-100 text-slate-900 border-amber-300/80 font-semibold"
+            : count > 0 ? "bg-amber-50/70 hover:bg-amber-100 text-slate-900 border-amber-400 font-semibold"
               : "bg-white hover:bg-stone-50 text-stone-400 border-stone-200"
         } ${isToday && !isSelected ? "ring-2 ring-hoosier-crimson ring-inset" : ""}`;
 
@@ -1443,7 +799,6 @@
       }
     }
 
-    // F. FILTERING
     function getFilteredGames() {
       return GAMES.filter(g => {
         const home = SCHOOLS[g.home];
@@ -1458,17 +813,6 @@
         }
         return true;
       });
-    }
-
-    // G. RENDER UI
-    function isTop10(overall, classRank) {
-      const o = parseInt(overall, 10), c = parseInt(classRank, 10);
-      return (!isNaN(o) && o > 0 && o <= 10) || (!isNaN(c) && c > 0 && c <= 10);
-    }
-    function isTopMatchup(g) {
-      const h = SCHOOLS[g.home] || {}, a = SCHOOLS[g.away] || {};
-      return isTop10(g.home_sagarin_overall ?? h.sagarin_overall, g.home_sagarin_class ?? h.sagarin_class) &&
-             isTop10(g.away_sagarin_overall ?? a.sagarin_overall, g.away_sagarin_class ?? a.sagarin_class);
     }
 
     function updateUI() {
@@ -1490,11 +834,11 @@
       document.getElementById("statsSummary").innerHTML = `
         <span class="text-white">Total: ${games.length}</span>
         <span class="text-emerald-300">Mapped: ${sb.mapped}</span>
-        <span class="text-red-300">4A: ${sb["4A"]}</span>
-        <span class="text-blue-300">3A: ${sb["3A"]}</span>
+        <span class="text-red-200">4A: ${sb["4A"]}</span>
+        <span class="text-sky-300">3A: ${sb["3A"]}</span>
         <span class="text-emerald-300">2A: ${sb["2A"]}</span>
         <span class="text-amber-300">1A: ${sb["1A"]}</span>
-        <span class="text-violet-300">Tourney/Neutral: ${sb.tourney}</span>
+        <span class="text-amber-200">Tourney/Neutral: ${sb.tourney}</span>
       `;
 
       const listEl = document.getElementById("gamesList");
@@ -1502,11 +846,10 @@
       markersLayer.clearLayers();
 
       if (games.length === 0) {
-        listEl.innerHTML = `<div class="col-span-full text-center py-10 px-4 text-stone-500"><p class="font-bold text-sm text-stone-700">No games found for ${formatDateShort(selectedDate)}.</p><p class="text-xs mt-1">Pick a highlighted date on the calendar or reset filters.</p></div>`;
+        listEl.innerHTML = `<div class="col-span-full text-center py-10 px-4 text-stone-500"><p class="font-bold text-sm text-stone-700">No boys games found for ${formatDateShort(selectedDate)}.</p><p class="text-xs mt-1">Once games_2026_27.json is populated, pick a highlighted date on the calendar.</p></div>`;
         return;
       }
 
-      // Group games by exact coordinates so tournament sites show ALL games in one popup
       const pinGroups = new Map();
       const coordKeyToMarker = new Map();
       games.forEach(g => {
@@ -1533,12 +876,12 @@
 
       pinGroups.forEach(group => {
         const count = group.games.length;
-        const pinColor = group.isTourney ? "#6D28D9" : "#990000";
+        const pinColor = "#990000";
         const icon = L.divIcon({
           className: "",
           html: group.isTourney
             ? `<div class="gym-marker tourney-pin" style="width:32px;height:32px;"><span class="pin-inner">${count > 1 ? count : "🏆"}</span></div>`
-            : `<div class="logo-pin-marker" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${count > 1 ? `<span class="top-badge" style="background:#990000;color:#fff;font-weight:700;">${count}</span>` : ""}</div>`,
+            : `<div class="logo-pin-marker" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${count > 1 ? `<span class="top-badge" style="background:#990000;color:#FBBF24;font-weight:700;">${count}</span>` : ""}</div>`,
           iconSize: group.isTourney ? [32, 32] : [34, 40],
           iconAnchor: group.isTourney ? [16, 16] : [17, 39],
           popupAnchor: group.isTourney ? [0, -18] : [0, -36]
@@ -1583,37 +926,44 @@
         const coordKey = hasPin ? `${pinLat.toFixed(5)},${pinLng.toFixed(5)}` : null;
         const gymName = venueObj ? venueObj.name : home.gym;
         const gymCity = venueObj ? venueObj.city : home.city;
-        const topMatchup = isTopMatchup(g);
         const matchupLabel = g.tag || (home.conf === away.conf ? home.conf : "Non-Conference");
 
         const parsed = parseResult(g.result, away.name, home.name);
         const hasScores = parsed && parsed.awayScore !== null && parsed.homeScore !== null;
         const awayWon = hasScores && parsed.winner === "away";
         const homeWon = hasScores && parsed.winner === "home";
+        const awayRec = getTeamRecords(away.id);
+        const homeRec = getTeamRecords(home.id);
 
         const card = document.createElement("div");
-        card.className = `bg-white rounded-xl border ${topMatchup ? "border-amber-400 ring-1 ring-amber-300/60" : isTourney ? "border-violet-300/90" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition ${hasPin ? "cursor-pointer" : ""} flex flex-col justify-between`;
+        card.className = `bg-white rounded-xl border ${isTourney ? "border-amber-400" : "border-stone-200"} hover:border-hoosier-crimson/70 hover:shadow-md p-3.5 transition ${hasPin ? "cursor-pointer" : ""} flex flex-col justify-between`;
         card.innerHTML = `
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <div class="flex items-center gap-1.5 flex-wrap">
                 <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-stone-100 text-stone-700 border-stone-200">${matchupLabel}</span>
-                ${isTourney ? `<span class="text-[10px] font-bold bg-violet-100 text-violet-800 border border-violet-300 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
+                ${isTourney ? `<span class="text-[10px] font-bold bg-amber-100 text-hoosier-dark border border-amber-400 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
                 ${!hasPin ? `<span class="text-[10px] font-semibold bg-stone-100 text-stone-500 border border-stone-200 px-1.5 py-0.5 rounded-full">Pin pending</span>` : ""}
               </div>
               <span class="text-xs font-bold ${g.result ? "text-emerald-700" : "text-hoosier-crimson"} shrink-0">${g.result ? "FINAL" : g.time}</span>
             </div>
             <div class="space-y-1">
               <div class="flex items-center justify-between gap-2 text-sm">
-                <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
-                  ${formatTeamLabel(away)}
-                </button>
+                <div>
+                  <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
+                    ${formatTeamLabel(away)}
+                  </button>
+                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${awayRec.overall}${awayRec.conf ? `, ${awayRec.conf}` : ""})</span>
+                </div>
                 ${hasScores ? `<span class="font-display text-base leading-none ${awayWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.awayScore}</span>` : ""}
               </div>
               <div class="flex items-center justify-between gap-2 text-sm">
-                <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
-                  <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}
-                </button>
+                <div>
+                  <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
+                    <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}
+                  </button>
+                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${homeRec.overall}${homeRec.conf ? `, ${homeRec.conf}` : ""})</span>
+                </div>
                 ${hasScores ? `<span class="font-display text-base leading-none ${homeWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.homeScore}</span>` : ""}
               </div>
             </div>
@@ -1637,14 +987,14 @@
       });
     }
 
-    // H. TEAM SCHEDULE MODAL
     window.openTeamModal = function(teamId) {
       const s = SCHOOLS[teamId];
       const modal = document.getElementById("teamModal");
       if (!s || !modal) return;
+      const rec = getTeamRecords(teamId);
       document.getElementById("modalTeamName").textContent = formatTeamLabel(s);
       document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
-      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${s.record} • ${s.city}, IN`;
+      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${rec.overall}${rec.conf ? ` (${rec.conf})` : ""} • ${s.city}, IN`;
       document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
       document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
       document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#990000";
@@ -1667,7 +1017,6 @@
       modal.classList.remove("hidden");
     };
 
-    // I. EVENTS
     function bindEvents() {
       document.getElementById("toggleCalendarBtn").addEventListener("click", () => {
         calendarOpen = !calendarOpen;
@@ -1718,10 +1067,6 @@
       document.getElementById("footerDataBtn").addEventListener("click", () => dataModal.classList.remove("hidden"));
       document.getElementById("closeDataModalBtn").addEventListener("click", () => dataModal.classList.add("hidden"));
       dataModal.addEventListener("click", (e) => { if (e.target === dataModal) dataModal.classList.add("hidden"); });
-      document.getElementById("closeDisclaimerModalBtn").addEventListener("click", () => document.getElementById("disclaimerModal").classList.add("hidden"));
-      document.getElementById("dismissDisclaimerBtn").addEventListener("click", () => document.getElementById("disclaimerModal").classList.add("hidden"));
-      document.getElementById("closeConstructionModalBtn").addEventListener("click", () => document.getElementById("constructionModal").classList.add("hidden"));
-      document.getElementById("dismissConstructionBtn").addEventListener("click", () => document.getElementById("constructionModal").classList.add("hidden"));
     }
 
     window.addEventListener("DOMContentLoaded", () => {
