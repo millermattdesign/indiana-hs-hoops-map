@@ -23,15 +23,16 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4
 
-      - name: Run scraper
-        run: python scraper.py
-             python girls_scraper.py
+      - name: Run scrapers
+        run: |
+          python scraper.py
+          python girls_scraper.py
 
       - name: Commit updated games JSON
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add games_2026_27.json girls_games_2026_27.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update games_2026_27.json"
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update games JSON"
           git pull --rebase origin main
           git push
