@@ -11,7 +11,20 @@ from requests.adapters import HTTPAdapter
 
 TEAMS_INDEX_URL = "https://scoreboard.homestead.com/boys/teams.htm"
 OUTPUT_FILE = "games_2026_27.json"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; IndianaHSHoopsMap/1.0)"}
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Upgrade-Insecure-Requests": "1",
+    "Referer": "https://indianahsbasketball.homestead.com/",
+}
 
 MONTH_MAP = {
     "jan": 1, "feb": 2, "mar": 3, "apr": 4,
@@ -38,7 +51,7 @@ SESSION = make_session()
 
 
 def safe_get(url: str, headers=None, timeout: int = 20, retries: int = 3) -> requests.Response:
-    """Fetch a URL with SSL retries and HTTP fallback if HTTPS drops."""
+    """Fetch a URL with browser headers, retries, and HTTP fallback."""
     last_err = None
     urls_to_try = [url]
     if url.startswith("https://"):
@@ -51,6 +64,7 @@ def safe_get(url: str, headers=None, timeout: int = 20, retries: int = 3) -> req
                 resp.raise_for_status()
                 return resp
             except (
+                requests.exceptions.HTTPError,
                 requests.exceptions.SSLError,
                 requests.exceptions.ConnectionError,
                 requests.exceptions.Timeout,
@@ -172,7 +186,12 @@ def scrape_team_page(team_name: str, url: str) -> list[dict]:
 
 def fetch_all_season_games():
     start = time.time()
-    teams = fetch_team_links()
+    try:
+        teams = fetch_team_links()
+    except Exception as e:
+        print(f"Could not fetch teams.htm ({e}) — keeping existing {OUTPUT_FILE} intact.")
+        return
+
     print(f"Found {len(teams)} team schedule pages on teams.htm")
 
     all_games = []
