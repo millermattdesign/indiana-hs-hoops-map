@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T07:55:20.223813Z",
+  "last_updated": "2026-12-22T09:39:47.324475Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4349,
@@ -4534,19 +4534,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10654,8 +10654,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -10934,9 +10934,9 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
-      "time": "2:30 PM",
+      "away": "North Montgomery",
+      "home": "North Newton",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Neutral"
     },
