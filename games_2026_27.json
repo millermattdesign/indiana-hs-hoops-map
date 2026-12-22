@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T19:39:22.934894Z",
+  "last_updated": "2026-12-22T20:31:20.837370Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4364,
+  "count": 4367,
   "games": [
     {
       "date": "2026-11-23",
@@ -4534,19 +4534,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10430,6 +10430,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Warren Central",
+      "home": "Ben Davis",
+      "time": "7:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "South Newton",
       "home": "Boone Grove",
       "time": "7:00 PM",
@@ -10457,6 +10465,14 @@
       "away": "Indianapolis Lutheran",
       "home": "Brownstown Central",
       "time": "1:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Waldron",
+      "home": "Brownstown Central",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10513,6 +10529,14 @@
       "away": "Park Tudor",
       "home": "Covenant Christian",
       "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Heritage Christian",
+      "home": "Covenant Christian",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10678,17 +10702,9 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "10:45 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10699,6 +10715,14 @@
       "time": "5:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "2:15 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -10758,6 +10782,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Park Tudor",
+      "home": "Hamilton Heights",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
       "away": "West Central",
       "home": "Hanover Central",
       "time": "9:30 AM",
@@ -10782,17 +10814,17 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Loser Game 2",
-      "home": "Heritage Christian",
-      "time": "5:00 PM",
+      "away": "New Albany",
+      "home": "Homestead",
+      "time": "12:45 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "New Albany",
+      "away": "Oak Hill",
       "home": "Homestead",
-      "time": "12:45 PM",
+      "time": "7:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -10878,6 +10910,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Indianapolis Lutheran",
+      "home": "Loogootee",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Waldron",
       "home": "Loogootee",
       "time": "12:00 PM",
@@ -10950,6 +10990,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Terre Haute North",
+      "home": "New Albany",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Franklin Central",
       "home": "New Palestine",
       "time": "7:30 PM",
@@ -10969,6 +11017,14 @@
       "away": "Mishawaka",
       "home": "Niles (Mich.)",
       "time": "2:45 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Crown Point",
+      "home": "Noblesville",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -10998,9 +11054,9 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
-      "time": "2:30 PM",
+      "away": "North Montgomery",
+      "home": "North Newton",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11033,14 +11089,6 @@
       "away": "Terre Haute North",
       "home": "Oak Hill",
       "time": "11:00 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Winner Game 2",
-      "home": "Oak Hill",
-      "time": "7:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11158,14 +11206,6 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Loser Game 2",
-      "home": "Terre Haute North",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Martinsville",
       "home": "Triton Central",
       "time": "7:30 PM",
@@ -11174,27 +11214,11 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Winner Game 4",
-      "home": "Waldron",
-      "time": "7:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Frankton",
       "home": "Wapahani",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Winner Game 2",
-      "home": "Warren Central",
-      "time": "7:45 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -12406,17 +12430,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
+      "away": "Rock Creek Academy",
       "home": "Mitchell",
-      "time": "7:30 PM",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
+      "away": "Seven Oaks",
       "home": "Mitchell",
-      "time": "1:30 PM",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12526,17 +12550,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Seven Oaks",
+      "home": "Rock Creek Academy",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Seven Oaks",
-      "time": "4:30 PM",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
