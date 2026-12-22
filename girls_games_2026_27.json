@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T20:31:26.131756Z",
+  "last_updated": "2026-12-22T21:25:26.216386Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4261,
+  "count": 4260,
   "games": [
     {
       "date": "2026-11-02",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -19870,17 +19870,17 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "4:00 PM",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "12:30 PM",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21091,14 +21091,6 @@
       "time": "11:30 AM",
       "result": null,
       "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Bellmont",
-      "home": "Fairfield",
-      "time": "7:30 PM",
-      "result": null,
-      "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
