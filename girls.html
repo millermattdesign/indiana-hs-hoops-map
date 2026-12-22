@@ -889,9 +889,18 @@
 
         const gamesHtml = group.games.map(g => {
           const h = SCHOOLS[g.home], a = SCHOOLS[g.away];
+          const aRec = getTeamRecords(a.id);
+          const hRec = getTeamRecords(h.id);
           return `
             <div class="py-1.5 border-b border-stone-100 last:border-b-0 flex items-center justify-between gap-2 text-xs">
-              <div class="font-bold text-slate-900">${formatTeamLabel(a)} <span class="text-stone-400 font-normal">${group.isTourney ? "vs" : "@"}</span> ${formatTeamLabel(h)}</div>
+              <div class="leading-snug">
+                <div class="font-bold text-slate-900">
+                  ${formatTeamLabel(a)} <span class="text-[10px] font-semibold text-stone-500">(${aRec.overall}${aRec.conf ? `, ${aRec.conf}` : ""})</span>
+                </div>
+                <div class="font-bold text-slate-900">
+                  <span class="text-stone-400 font-normal">${group.isTourney ? "vs" : "@"}</span> ${formatTeamLabel(h)} <span class="text-[10px] font-semibold text-stone-500">(${hRec.overall}${hRec.conf ? `, ${hRec.conf}` : ""})</span>
+                </div>
+              </div>
               <span class="font-semibold text-hoosier-crimson shrink-0">${g.result || g.time}</span>
             </div>`;
         }).join("");
