@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T18:33:39.367159Z",
+  "last_updated": "2026-12-23T19:38:32.054695Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4288,
+  "count": 4289,
   "games": [
     {
       "date": "2026-11-02",
@@ -1854,14 +1854,6 @@
     },
     {
       "date": "2026-11-07",
-      "away": "Shakamak",
-      "home": "Riverton Parke",
-      "time": "FINAL",
-      "result": "28-53",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-11-07",
       "away": "Caston",
       "home": "Rochester",
       "time": "FINAL",
@@ -1891,6 +1883,14 @@
       "time": "FINAL",
       "result": "56-19",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-11-07",
+      "away": "Riverton Parke",
+      "home": "Shakamak",
+      "time": "FINAL",
+      "result": "53-28",
+      "tag": "Neutral"
     },
     {
       "date": "2026-11-07",
@@ -7702,19 +7702,19 @@
     },
     {
       "date": "2026-11-21",
-      "away": "Hamilton Heights",
-      "home": "Greensburg",
-      "time": "FINAL",
-      "result": "55-66",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-11-21",
       "away": "Randolph Southern",
       "home": "Hagerstown",
       "time": "FINAL",
       "result": "41-47",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-11-21",
+      "away": "Greensburg",
+      "home": "Hamilton Heights",
+      "time": "FINAL",
+      "result": "66-55",
+      "tag": "Neutral"
     },
     {
       "date": "2026-11-21",
@@ -19030,19 +19030,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19230,14 +19230,6 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "49-45",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Winamac",
       "home": "Carroll (Flora)",
       "time": "FINAL",
@@ -19246,11 +19238,11 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Connersville",
-      "home": "Charlestown",
+      "away": "Western Boone",
+      "home": "Carroll (Flora)",
       "time": "FINAL",
-      "result": "24-50",
-      "tag": "Neutral"
+      "result": "49-45",
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-21",
@@ -19258,6 +19250,14 @@
       "home": "Charlestown",
       "time": "FINAL",
       "result": "37-55",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Charlestown",
+      "home": "Connersville",
+      "time": "FINAL",
+      "result": "50-24",
       "tag": "Neutral"
     },
     {
@@ -19590,10 +19590,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Western Boone",
+      "away": "Western Boone",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "32-52",
+      "result": "52-32",
       "tag": "Neutral"
     },
     {
@@ -20246,10 +20246,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Peru",
-      "home": "Park Tudor",
+      "away": "Park Tudor",
+      "home": "Peru",
       "time": "FINAL",
-      "result": "28-43",
+      "result": "43-28",
       "tag": "Neutral"
     },
     {
@@ -20446,6 +20446,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Central Noble",
+      "home": "Bremen",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Wawasee",
       "home": "Bremen",
       "time": "10:00 AM",
@@ -20494,8 +20502,8 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clarksville",
-      "home": "Clinton Prairie",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
       "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -20654,6 +20662,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Wawasee",
+      "home": "Mishawaka Marian",
+      "time": "7:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Loser Game 2",
       "home": "Monrovia",
       "time": "3:00 PM",
@@ -20709,17 +20725,9 @@
       "tag": "Neutral"
     },
     {
-      "date": "2026-12-23",
-      "away": "Winner Game 2",
-      "home": "Wawasee",
-      "time": "7:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -20982,14 +20990,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Munster",
-      "home": "McCutcheon",
-      "time": "4:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Newton (Ill.)",
       "home": "Mount Vernon (Posey)",
       "time": "3:00 PM",
@@ -21001,6 +21001,14 @@
       "away": "Edwards County (Ill.)",
       "home": "Mount Vernon (Posey)",
       "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "McCutcheon",
+      "home": "Munster",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21286,14 +21294,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21313,6 +21313,14 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22510,8 +22518,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -32894,7 +32902,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32902,7 +32910,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,

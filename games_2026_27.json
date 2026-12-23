@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T18:33:34.441903Z",
+  "last_updated": "2026-12-23T19:38:27.244892Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4394,
+  "count": 4395,
   "games": [
     {
       "date": "2026-11-23",
@@ -4606,19 +4606,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -6566,14 +6566,6 @@
     },
     {
       "date": "2026-12-12",
-      "away": "Blackford",
-      "home": "Barr-Reeve",
-      "time": "FINAL",
-      "result": "48-73",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6587,6 +6579,14 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Barr-Reeve",
+      "home": "Blackford",
+      "time": "FINAL",
+      "result": "73-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -10710,10 +10710,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11158,10 +11158,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11294,6 +11294,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Muncie Central",
+      "home": "Bloomington South",
+      "time": "7:15 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Indiana Math & Science",
       "home": "Borden",
       "time": "12:00 PM",
@@ -11350,7 +11358,7 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Loser Game 2",
+      "away": "West Lafayette",
       "home": "Decatur Central",
       "time": "5:30 PM",
       "result": null,
@@ -11414,8 +11422,8 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -11894,8 +11902,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -12558,19 +12566,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
