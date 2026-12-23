@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T15:36:58.033294Z",
+  "last_updated": "2026-12-23T16:37:03.441840Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4387,
+  "count": 4393,
   "games": [
     {
       "date": "2026-11-23",
@@ -10544,8 +10544,8 @@
       "date": "2026-12-22",
       "away": "Heritage Christian",
       "home": "Covenant Christian",
-      "time": "5:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "64-70",
       "tag": "Neutral"
     },
     {
@@ -10624,7 +10624,7 @@
       "date": "2026-12-22",
       "away": "Bowman Academy",
       "home": "Detroit Mumford (Mich.)",
-      "time": "3:30 PM",
+      "time": "TBD",
       "result": null,
       "tag": "Live Sync"
     },
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11158,10 +11158,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11278,6 +11278,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "North Newton",
+      "home": "Attica",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Decatur Central",
       "home": "Bloomington South",
       "time": "10:30 AM",
@@ -11350,11 +11358,27 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Rossville",
+      "home": "Delphi",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Pool A 3rd place",
+      "home": "East Central",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Greenwood Christian",
       "home": "Edinburgh",
       "time": "4:00 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-23",
@@ -11366,17 +11390,25 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "7:00 PM",
+      "away": "Pool A 2nd place",
+      "home": "Evansville Memorial",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne North",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Northrop",
-      "time": "2:15 AM",
+      "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11394,7 +11426,7 @@
       "home": "Hebron",
       "time": "5:30 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-23",
@@ -11406,9 +11438,9 @@
     },
     {
       "date": "2026-12-23",
-      "away": "TBA",
+      "away": "Russell County (Tenn.)",
       "home": "Indianapolis Ritter",
-      "time": "TBD",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11430,11 +11462,19 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Pool A 1st place",
+      "home": "Liberty Christian",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Salem",
       "home": "Loogootee",
       "time": "1:30 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-23",
@@ -11442,7 +11482,7 @@
       "home": "Manchester",
       "time": "8:30 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-23",
@@ -11488,7 +11528,15 @@
       "date": "2026-12-23",
       "away": "Woodlan",
       "home": "North Judson",
-      "time": "1:00 PM",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Pioneer",
+      "home": "North Montgomery",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -29102,7 +29150,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29118,7 +29166,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
