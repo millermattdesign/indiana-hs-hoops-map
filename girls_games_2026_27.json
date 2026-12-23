@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:02:33.632118Z",
+  "last_updated": "2026-12-23T01:36:38.965740Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4260,
@@ -19870,17 +19870,17 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "12:30 PM",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne North",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Snider",
-      "time": "4:00 PM",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20238,8 +20238,8 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Peru",
-      "home": "Park Tudor",
+      "away": "Park Tudor",
+      "home": "Peru",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -21214,17 +21214,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Lake Central",
-      "home": "Kankakee Valley",
-      "time": "9:00 AM",
+      "away": "Vincennes Rivet",
+      "home": "Lafayette Central Catholic",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Vincennes Rivet",
-      "home": "Lafayette Central Catholic",
-      "time": "5:00 PM",
+      "away": "Kankakee Valley",
+      "home": "Lake Central",
+      "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22286,8 +22286,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -32670,7 +32670,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32678,7 +32678,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
