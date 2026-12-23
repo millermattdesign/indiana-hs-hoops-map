@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:03:37.679241Z",
+  "last_updated": "2026-12-23T23:02:00.362471Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4289,
@@ -19030,19 +19030,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19230,18 +19230,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "18-56",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Western Boone",
       "home": "Carroll (Flora)",
       "time": "FINAL",
       "result": "49-45",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Winamac",
+      "home": "Carroll (Flora)",
+      "time": "FINAL",
+      "result": "18-56",
       "tag": "Live Sync"
     },
     {
@@ -19478,10 +19478,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19590,10 +19590,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Western Boone",
       "time": "FINAL",
-      "result": "52-32",
+      "result": "32-52",
       "tag": "Neutral"
     },
     {
@@ -20550,17 +20550,17 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
-      "time": "10:30 AM",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "5:00 PM",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
+      "time": "10:30 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21390,14 +21390,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Hammond Morton",
-      "home": "Greensburg",
-      "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Homestead",
       "home": "Greensburg",
       "time": "4:00 PM",
@@ -21411,6 +21403,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Greensburg",
+      "home": "Hammond Morton",
+      "time": "10:30 AM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -26486,19 +26486,19 @@
     },
     {
       "date": "2027-01-12",
+      "away": "Wes-Del",
+      "home": "Wapahani",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-12",
       "away": "Columbia City",
       "home": "Wawasee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-12",
-      "away": "Wapahani",
-      "home": "Wes-Del",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-12",
