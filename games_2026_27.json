@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T20:27:25.233456Z",
+  "last_updated": "2026-12-23T21:08:35.039460Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4395,
@@ -10710,10 +10710,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11766,14 +11766,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Columbus East",
-      "home": "Christian Academy",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11787,6 +11779,14 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Christian Academy",
+      "home": "Columbus East",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -13430,19 +13430,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Tri-West",
-      "home": "Norwell",
-      "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Pendleton Heights",
       "home": "Norwell",
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Tri-West",
+      "home": "Norwell",
+      "time": "4:15 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
