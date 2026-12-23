@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T16:37:09.940028Z",
+  "last_updated": "2026-12-23T17:34:44.190019Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4283,
@@ -7702,19 +7702,19 @@
     },
     {
       "date": "2026-11-21",
+      "away": "Hamilton Heights",
+      "home": "Greensburg",
+      "time": "FINAL",
+      "result": "55-66",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-21",
       "away": "Randolph Southern",
       "home": "Hagerstown",
       "time": "FINAL",
       "result": "41-47",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-21",
-      "away": "Greensburg",
-      "home": "Hamilton Heights",
-      "time": "FINAL",
-      "result": "66-55",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-21",
@@ -19030,19 +19030,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19878,18 +19878,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "FINAL",
-      "result": "82-11",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Northrop",
       "time": "FINAL",
       "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -20486,8 +20486,8 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -20534,17 +20534,17 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
-      "time": "10:30 AM",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "5:00 PM",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
+      "time": "10:30 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20678,8 +20678,8 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -21342,6 +21342,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Hammond Morton",
+      "home": "Greensburg",
+      "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Homestead",
       "home": "Greensburg",
       "time": "4:00 PM",
@@ -21355,14 +21363,6 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Greensburg",
-      "home": "Hammond Morton",
-      "time": "10:30 AM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -26438,19 +26438,19 @@
     },
     {
       "date": "2027-01-12",
+      "away": "Wes-Del",
+      "home": "Wapahani",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-12",
       "away": "Columbia City",
       "home": "Wawasee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-12",
-      "away": "Wapahani",
-      "home": "Wes-Del",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-12",
