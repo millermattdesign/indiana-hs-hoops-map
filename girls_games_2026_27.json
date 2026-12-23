@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T21:08:39.880526Z",
+  "last_updated": "2026-12-23T22:03:37.679241Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4289,
@@ -19230,18 +19230,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "49-45",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Winamac",
       "home": "Carroll (Flora)",
       "time": "FINAL",
       "result": "18-56",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Western Boone",
+      "home": "Carroll (Flora)",
+      "time": "FINAL",
+      "result": "49-45",
       "tag": "Live Sync"
     },
     {
@@ -19590,10 +19590,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Western Boone",
+      "away": "Western Boone",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "32-52",
+      "result": "52-32",
       "tag": "Neutral"
     },
     {
@@ -19878,18 +19878,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "54-30",
+      "result": "82-11",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "11-82",
+      "result": "54-30",
       "tag": "Neutral"
     },
     {
@@ -20438,6 +20438,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Monrovia",
+      "home": "Boonville",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Marion",
       "home": "Borden",
       "time": "2:00 PM",
@@ -20478,14 +20486,6 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winner Game 2",
-      "home": "Brownstown Central",
-      "time": "4:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Mishawaka Marian",
       "home": "Central Noble",
       "time": "11:30 AM",
@@ -20502,8 +20502,8 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clarksville",
-      "home": "Clinton Prairie",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
       "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -20558,8 +20558,8 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -20646,6 +20646,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Brownstown Central",
+      "home": "Loogootee",
+      "time": "4:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Evansville Reitz",
       "home": "Madisonville-North Hopkins (Ky.)",
       "time": "12:00 PM",
@@ -20665,14 +20673,6 @@
       "away": "Wawasee",
       "home": "Mishawaka Marian",
       "time": "7:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
-      "away": "Loser Game 2",
-      "home": "Monrovia",
-      "time": "3:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20726,8 +20726,8 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -26486,19 +26486,19 @@
     },
     {
       "date": "2027-01-12",
-      "away": "Wes-Del",
-      "home": "Wapahani",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-12",
       "away": "Columbia City",
       "home": "Wawasee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-12",
+      "away": "Wapahani",
+      "home": "Wes-Del",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-12",
