@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T12:38:40.932364Z",
+  "last_updated": "2026-12-23T13:48:48.040695Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4283,
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakewood Park",
-      "home": "Lakeland",
+      "away": "Lakeland",
+      "home": "Lakewood Park",
       "time": "FINAL",
-      "result": "27-55",
+      "result": "55-27",
       "tag": "Neutral"
     },
     {
@@ -19478,10 +19478,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -19870,10 +19870,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "82-11",
+      "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -19883,14 +19891,6 @@
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "30-54",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20526,17 +20526,17 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "5:00 PM",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
+      "time": "10:30 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
-      "time": "10:30 AM",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20678,8 +20678,8 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -21246,6 +21246,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Evansville Memorial",
+      "home": "Evansville Harrison",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21265,14 +21273,6 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Evansville Harrison",
-      "home": "Evansville Memorial",
-      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -32854,7 +32854,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32862,7 +32862,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
