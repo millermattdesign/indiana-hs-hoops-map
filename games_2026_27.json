@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T19:38:27.244892Z",
+  "last_updated": "2026-12-23T20:27:25.233456Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4395,
@@ -4606,19 +4606,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -6566,6 +6566,14 @@
     },
     {
       "date": "2026-12-12",
+      "away": "Blackford",
+      "home": "Barr-Reeve",
+      "time": "FINAL",
+      "result": "48-73",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6579,14 +6587,6 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-12",
-      "away": "Barr-Reeve",
-      "home": "Blackford",
-      "time": "FINAL",
-      "result": "73-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -10710,10 +10710,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
       "tag": "Neutral"
     },
     {
@@ -10723,14 +10731,6 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11342,6 +11342,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Winner Game 7",
+      "home": "Cascade",
+      "time": "9:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Elkhart",
       "home": "Chesterton",
       "time": "4:00 PM",
@@ -11433,6 +11441,14 @@
       "away": "Tippecanoe Valley",
       "home": "Frontier",
       "time": "12:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Loser Game 7",
+      "home": "Hanover Central",
+      "time": "6:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11902,8 +11918,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -17294,17 +17310,9 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Delaware County Tournament",
-      "home": "Cowan",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-13",
-      "away": "Delaware County Tournament",
+      "away": "Yorktown",
       "home": "Daleville",
-      "time": "6:00 PM",
+      "time": "8:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -17406,16 +17414,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Delaware County Tournament",
+      "away": "Wes-Del",
       "home": "Wapahani",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-13",
-      "away": "Delaware County Tournament",
-      "home": "Wes-Del",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -17427,14 +17427,6 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-13",
-      "away": "Delaware County Tournament",
-      "home": "Yorktown",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-14",
@@ -17699,6 +17691,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-15",
+      "away": "Winner Game 1",
+      "home": "Cowan",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-15",
