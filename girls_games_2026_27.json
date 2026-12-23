@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T03:39:10.308445Z",
+  "last_updated": "2026-12-23T04:41:11.199029Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4260,
+  "count": 4283,
   "games": [
     {
       "date": "2026-11-02",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -19478,10 +19478,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19600,791 +19600,807 @@
       "date": "2026-12-22",
       "away": "Borden",
       "home": "Alexandria",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "34-67",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Southport",
       "home": "Alexandria",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "37-69",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Hanover Central",
       "home": "Andrean",
-      "time": "10:30 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "35-50",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Vincennes Lincoln",
       "home": "Barr-Reeve",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "41-37",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Rensselaer Central",
       "home": "Beech Grove",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "46-60",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Charlestown",
       "home": "Ben Davis",
-      "time": "10:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "36-58",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Huntington North",
       "home": "Ben Davis",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Winner Game 3",
-      "home": "Bethesda Christian",
-      "time": "3:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "22-59",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Southport",
       "home": "Borden",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "38-36",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Evansville Harrison",
       "home": "Breckinridge County (Ky.)",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "65-67",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Knightstown",
       "home": "Brown County",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "58-39",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Vincennes Rivet",
       "home": "Cannelton",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "71-8",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Western",
       "home": "Carroll (Flora)",
-      "time": "5:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "39-74",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Kokomo",
       "home": "Christian Academy",
-      "time": "4:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "68-44",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Indianapolis Scecina",
       "home": "Clarksville",
-      "time": "4:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "25-64",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Northeastern",
       "home": "Clarksville",
-      "time": "7:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "47-50",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Fort Wayne Concordia",
       "home": "Clinton Prairie",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "31-49",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Purdue Englewood",
       "home": "Connersville",
-      "time": "12:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "70-51",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Hagerstown",
+      "home": "Connersville",
+      "time": "FINAL",
+      "result": "33-56",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Speedway",
       "home": "Crawfordsville",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "53-24",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Knox",
       "home": "Culver",
-      "time": "5:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "18-51",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Lakewood Park",
       "home": "DeMotte Christian",
-      "time": "3:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "26-33",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "New Albany",
       "home": "Eastern Hancock",
-      "time": "12:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "46-44",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Indian Creek",
       "home": "Eastern Hancock",
-      "time": "7:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "54-59",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Bellmont",
       "home": "Eastside",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "34-35",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Brown County",
       "home": "Elwood",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "37-19",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Knightstown",
       "home": "Elwood",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "58-18",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Wood Memorial",
       "home": "Evansville Central",
-      "time": "5:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "44-30",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Floyd Central",
       "home": "Evansville Mater Dei",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "31-56",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Covington Holy Cross (Ky.)",
       "home": "Evansville Reitz",
-      "time": "1:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "53-64",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Western Boone",
       "home": "Faith Christian",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "49-36",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Churubusco",
       "home": "Fort Wayne Blackhawk",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "36-59",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Garrett",
       "home": "Fort Wayne Dwenger",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "29-49",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Peru",
       "home": "Fort Wayne Luers",
-      "time": "12:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "30-72",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Park Tudor",
       "home": "Fort Wayne Luers",
-      "time": "7:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "65-71",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Fort Wayne Snider",
       "home": "Fort Wayne North",
-      "time": "4:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "82-11",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "FINAL",
+      "result": "54-30",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
-      "time": "9:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "12:30 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Daleville",
       "home": "Frankfort",
-      "time": "2:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "30-61",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Greenwood",
       "home": "Franklin",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "30-79",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Clinton Prairie",
       "home": "Frankton",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "41-11",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Fort Wayne Concordia",
       "home": "Frankton",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "55-38",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Bethesda Christian",
       "home": "GEO Next Generation",
-      "time": "12:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "33-32",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "North Posey",
       "home": "Gibson Southern 3A \u00a9",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "27-69",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Terre Haute North",
       "home": "Greencastle",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "70-38",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Yorktown",
       "home": "Greenwood Christian",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "49-37",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Jennings County",
       "home": "Guerin Catholic",
-      "time": "12:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "49-36",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Providence",
       "home": "Guerin Catholic",
-      "time": "7:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "53-56",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Indianapolis HomeSchool",
       "home": "Hagerstown",
-      "time": "10:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "52-50",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "River Forest",
       "home": "Hammond Central",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "20-62",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "St. Francis (Ill.)",
       "home": "Hammond Noll",
-      "time": "10:30 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "55-43",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Tri-Township",
       "home": "Hanover Central",
-      "time": "1:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "9-53",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "TBA",
+      "away": "Lawrence Central",
       "home": "Hauser",
-      "time": "10:30 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "65-49",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Chesterton",
       "home": "Hobart",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "65-36",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Calumet",
       "home": "Illiana Christian",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "17-60",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "New Albany",
       "home": "Indian Creek",
-      "time": "4:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "60-41",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "East Central",
       "home": "Indianapolis Chatard",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "54-26",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Danville",
       "home": "Indianapolis Ritter",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "76-49",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Northeastern",
       "home": "Indianapolis Scecina",
-      "time": "12:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "64-18",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Norwell",
       "home": "Jeffersonville",
-      "time": "12:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "65-44",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Westfield",
       "home": "Jeffersonville",
-      "time": "4:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "63-50",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Providence",
       "home": "Jennings County",
-      "time": "4:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "67-42",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Lewis Cass",
       "home": "John Glenn",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "37-35",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Bethany Christian",
       "home": "Lakeland Christian",
-      "time": "1:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "13-33",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Beech Grove",
       "home": "Lapel",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "52-39",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Rensselaer Central",
       "home": "Lapel",
-      "time": "10:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "45-33",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "New Prairie",
       "home": "LaPorte",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "41-47",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Oldenburg Academy",
       "home": "Lebanon",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "53-43",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Parke Heritage",
       "home": "Linton",
-      "time": "5:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "54-41",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Lake Central",
       "home": "Lowell",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "59-36",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Wabash",
       "home": "Manchester",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "20-72",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Lebanon",
       "home": "Marion",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "47-39",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Oldenburg Academy",
       "home": "Marion",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "50-38",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Bedford North Lawrence",
       "home": "Mitchell",
-      "time": "1:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "69-22",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Sullivan",
       "home": "Mooresville",
-      "time": "4:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "38-58",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Columbus East",
       "home": "North Decatur",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "59-20",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "North Daviess",
       "home": "North Knox",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "33-49",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Tecumseh",
       "home": "Northeast Dubois",
-      "time": "5:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "55-46",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Southwood",
       "home": "Northfield",
-      "time": "3:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "30-43",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Terre Haute South",
       "home": "Northview",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "58-53",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Westfield",
       "home": "Norwell",
-      "time": "7:45 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "68-24",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Peru",
       "home": "Park Tudor",
-      "time": "4:15 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "28-43",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Indianapolis HomeSchool",
+      "home": "Purdue Englewood",
+      "time": "FINAL",
+      "result": "32-62",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Charlestown",
       "home": "Richmond",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "51-40",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Huntington North",
       "home": "Richmond",
-      "time": "12:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "42-29",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "West Central",
       "home": "Salem",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "50-57",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Corydon Central",
       "home": "Seymour",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "41-25",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Shoals",
       "home": "Shakamak",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "23-33",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Andrean",
       "home": "South Central (Union Mills)",
-      "time": "3:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "51-17",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Tri-Township",
       "home": "South Central (Union Mills)",
-      "time": "9:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "10-78",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "New Washington",
       "home": "South Dearborn",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "53-44",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "West Washington",
       "home": "Springs Valley 1A \u00a9",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "43-48",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Clinton Christian",
       "home": "St. Thomas More",
-      "time": "10:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "46-54",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "Salem",
       "home": "Tipton",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "62-28",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "West Central",
       "home": "Tipton",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "67-29",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Lafayette Central Catholic",
       "home": "Tri-West",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "48-61",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Winamac",
       "home": "University",
-      "time": "5:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "54-31",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
       "away": "South Vermillion",
       "home": "Washington Catholic",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "60-21",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Eastern (Greentown)",
       "home": "Wes-Del",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "41-34",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Prairie Heights",
       "home": "West Noble 3A \u00a9",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "34-58",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-22",
       "away": "Tippecanoe Valley",
       "home": "Whitko",
-      "time": "7:30 PM",
+      "time": "FINAL",
+      "result": "23-56",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Oldenburg Academy",
+      "home": "Alexandria",
+      "time": "2:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -20406,11 +20422,35 @@
     },
     {
       "date": "2026-12-23",
+      "away": "New Albany",
+      "home": "Beech Grove",
+      "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Marion",
+      "home": "Borden",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Wawasee",
       "home": "Bremen",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "West Central",
+      "home": "Brown County",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
@@ -20430,11 +20470,99 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Park Tudor",
+      "home": "Christian Academy",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Rossville",
       "home": "Delphi",
       "time": "4:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Rensselaer Central",
+      "home": "Eastern Hancock",
+      "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Tipton",
+      "home": "Elwood",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Northeastern",
+      "home": "Fort Wayne Concordia",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Kokomo",
+      "home": "Fort Wayne Luers",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
+      "time": "10:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "5:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Indianapolis Scecina",
+      "home": "Frankton",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Peru",
+      "home": "Frankton",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Norwell",
+      "home": "Guerin Catholic",
+      "time": "10:00 AM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
@@ -20446,9 +20574,41 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Jeffersonville",
+      "home": "Indian Creek",
+      "time": "10:00 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Lapel",
+      "home": "Jennings County",
+      "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Salem",
+      "home": "Knightstown",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Zionsville",
       "home": "Lawrence North",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Southport",
+      "home": "Lebanon",
+      "time": "2:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20467,6 +20627,14 @@
       "time": "12:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Northfield",
+      "home": "Manchester",
+      "time": "6:30 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
@@ -20493,9 +20661,25 @@
       "tag": "Live Sync"
     },
     {
+      "date": "2026-12-23",
+      "away": "Westfield",
+      "home": "Providence",
+      "time": "10:00 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Wabash",
+      "home": "Southwood",
+      "time": "3:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -21062,14 +21246,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21089,6 +21265,14 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21334,9 +21518,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
-      "time": "9:00 AM",
+      "away": "Princeton",
+      "home": "Providence",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22286,8 +22470,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -32670,7 +32854,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32678,7 +32862,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,

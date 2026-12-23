@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T03:39:06.108008Z",
+  "last_updated": "2026-12-23T04:41:03.737291Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4367,
@@ -4534,19 +4534,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -15534,14 +15534,6 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Waldron",
-      "home": "Triton Central",
-      "time": "8:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Portage",
       "home": "Valparaiso 4A \u00a9",
       "time": "7:00 PM",
@@ -15563,6 +15555,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Triton Central",
+      "home": "Waldron",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
