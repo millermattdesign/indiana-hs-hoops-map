@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T17:34:37.680827Z",
+  "last_updated": "2026-12-23T18:33:34.441903Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4393,
+  "count": 4394,
   "games": [
     {
       "date": "2026-11-23",
@@ -10489,7 +10489,7 @@
       "away": "Vincennes Rivet",
       "home": "Cannelton",
       "time": "FINAL",
-      "result": "71-8",
+      "result": "89-38",
       "tag": "Live Sync"
     },
     {
@@ -10569,7 +10569,7 @@
       "away": "Speedway",
       "home": "Crawfordsville",
       "time": "FINAL",
-      "result": "44-54",
+      "result": "49-59",
       "tag": "Live Sync"
     },
     {
@@ -10710,18 +10710,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -10731,6 +10723,14 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11350,6 +11350,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Loser Game 2",
+      "home": "Decatur Central",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Kokomo",
       "home": "DeKalb",
       "time": "2:30 PM",
@@ -11366,7 +11374,7 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Pool A 3rd place",
+      "away": "Rushville",
       "home": "East Central",
       "time": "4:00 PM",
       "result": null,
@@ -11390,7 +11398,7 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Pool A 2nd place",
+      "away": "West Washington",
       "home": "Evansville Memorial",
       "time": "5:00 PM",
       "result": null,
@@ -11406,8 +11414,8 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "2:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -11459,14 +11467,6 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-23",
-      "away": "Pool A 1st place",
-      "home": "Liberty Christian",
-      "time": "8:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
@@ -11553,6 +11553,14 @@
       "away": "Fishers",
       "home": "Parke Heritage",
       "time": "2:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Liberty Christian",
+      "home": "Scottsburg",
+      "time": "8:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12550,19 +12558,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",

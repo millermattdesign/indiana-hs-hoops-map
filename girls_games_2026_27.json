@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T17:34:44.190019Z",
+  "last_updated": "2026-12-23T18:33:39.367159Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4283,
+  "count": 4288,
   "games": [
     {
       "date": "2026-11-02",
@@ -19478,10 +19478,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19878,18 +19878,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "54-30",
+      "result": "82-11",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "11-82",
+      "result": "54-30",
       "tag": "Neutral"
     },
     {
@@ -20470,6 +20470,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Winner Game 2",
+      "home": "Brownstown Central",
+      "time": "4:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Mishawaka Marian",
       "home": "Central Noble",
       "time": "11:30 AM",
@@ -20534,17 +20542,17 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "5:00 PM",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
+      "time": "10:30 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
-      "time": "10:30 AM",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20577,6 +20585,14 @@
       "away": "Jeffersonville",
       "home": "Indian Creek",
       "time": "10:00 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Zionsville",
+      "home": "Indianapolis Roncalli",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -20638,6 +20654,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Loser Game 2",
+      "home": "Monrovia",
+      "time": "3:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Warren Central",
       "home": "Muncie Central",
       "time": "7:30 PM",
@@ -20662,6 +20686,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "Lawrence North",
+      "home": "Plainfield",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Westfield",
       "home": "Providence",
       "time": "10:00 AM",
@@ -20677,9 +20709,17 @@
       "tag": "Neutral"
     },
     {
+      "date": "2026-12-23",
+      "away": "Winner Game 2",
+      "home": "Wawasee",
+      "time": "7:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -21518,9 +21558,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
-      "time": "9:00 AM",
+      "away": "Princeton",
+      "home": "Providence",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
