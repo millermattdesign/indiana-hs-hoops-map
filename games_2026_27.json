@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T06:43:57.420737Z",
+  "last_updated": "2026-12-24T07:55:54.523502Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -4534,19 +4534,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -6566,14 +6566,6 @@
     },
     {
       "date": "2026-12-12",
-      "away": "Blackford",
-      "home": "Barr-Reeve",
-      "time": "FINAL",
-      "result": "48-73",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6587,6 +6579,14 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Barr-Reeve",
+      "home": "Blackford",
+      "time": "FINAL",
+      "result": "73-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11958,8 +11958,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13470,19 +13470,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Tri-West",
-      "home": "Norwell",
-      "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Pendleton Heights",
       "home": "Norwell",
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Tri-West",
+      "home": "Norwell",
+      "time": "4:15 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
