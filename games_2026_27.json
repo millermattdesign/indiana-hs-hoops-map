@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T17:29:57.858745Z",
+  "last_updated": "2026-12-24T18:08:53.455176Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -5086,19 +5086,19 @@
     },
     {
       "date": "2026-12-08",
+      "away": "South Decatur",
+      "home": "Seton Catholic",
+      "time": "FINAL",
+      "result": "62-58",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-08",
       "away": "St. Thomas More",
       "home": "South Bend Washington",
       "time": "FINAL",
       "result": "55-57",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-08",
-      "away": "Seton Catholic",
-      "home": "South Decatur",
-      "time": "FINAL",
-      "result": "58-62",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-08",
@@ -10686,10 +10686,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11046,10 +11046,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11414,10 +11414,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11638,10 +11638,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -11742,17 +11742,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11934,8 +11934,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -11950,17 +11950,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Paris (Ill.)",
+      "away": "Seeger",
       "home": "Providence Cristo Rey",
-      "time": "8:00 PM",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Providence Cristo Rey",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Paris (Ill.)",
+      "home": "Providence Cristo Rey",
+      "time": "8:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12598,19 +12598,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13470,8 +13470,8 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Seton Catholic",
-      "home": "Purdue Englewood",
+      "away": "Purdue Englewood",
+      "home": "Seton Catholic",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
