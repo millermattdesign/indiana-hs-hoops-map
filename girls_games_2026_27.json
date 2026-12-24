@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:39:05.109728Z",
+  "last_updated": "2026-12-24T13:49:09.860128Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -1854,6 +1854,14 @@
     },
     {
       "date": "2026-11-07",
+      "away": "Shakamak",
+      "home": "Riverton Parke",
+      "time": "FINAL",
+      "result": "28-53",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-07",
       "away": "Caston",
       "home": "Rochester",
       "time": "FINAL",
@@ -1883,14 +1891,6 @@
       "time": "FINAL",
       "result": "56-19",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-07",
-      "away": "Riverton Parke",
-      "home": "Shakamak",
-      "time": "FINAL",
-      "result": "53-28",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-07",
@@ -19030,19 +19030,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19478,10 +19478,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -20502,10 +20502,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clarksville",
-      "home": "Clinton Prairie",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
       "time": "FINAL",
-      "result": "42-47",
+      "result": "47-42",
       "tag": "Neutral"
     },
     {
@@ -20558,10 +20558,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
