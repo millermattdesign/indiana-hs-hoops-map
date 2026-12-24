@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T07:55:54.523502Z",
+  "last_updated": "2026-12-24T08:46:31.316091Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -6566,6 +6566,14 @@
     },
     {
       "date": "2026-12-12",
+      "away": "Blackford",
+      "home": "Barr-Reeve",
+      "time": "FINAL",
+      "result": "48-73",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6579,14 +6587,6 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-12",
-      "away": "Barr-Reeve",
-      "home": "Blackford",
-      "time": "FINAL",
-      "result": "73-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11158,10 +11158,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11438,10 +11438,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11606,10 +11606,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -11662,10 +11662,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -11958,8 +11958,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13470,19 +13470,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Pendleton Heights",
-      "home": "Norwell",
-      "time": "7:45 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Tri-West",
       "home": "Norwell",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Pendleton Heights",
+      "home": "Norwell",
+      "time": "7:45 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2027-01-01",
@@ -29214,7 +29214,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29222,7 +29222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
