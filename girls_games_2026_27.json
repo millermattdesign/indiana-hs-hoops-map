@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T14:39:04.130076Z",
+  "last_updated": "2026-12-24T15:37:17.078866Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4290,
+  "count": 4292,
   "games": [
     {
       "date": "2026-11-02",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -12006,14 +12006,6 @@
     },
     {
       "date": "2026-12-04",
-      "away": "Victory College Prep",
-      "home": "Irvington Prep 1A \u00a9",
-      "time": "TBD",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-04",
       "away": "Culver",
       "home": "Lakeland Christian",
       "time": "FINAL",
@@ -15742,14 +15734,6 @@
     },
     {
       "date": "2026-12-12",
-      "away": "Gary 21st Century",
-      "home": "Indianapolis Tindley",
-      "time": "TBD",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-12",
       "away": "South Newton",
       "home": "Iroquois West (Ill.)",
       "time": "FINAL",
@@ -16862,14 +16846,6 @@
     },
     {
       "date": "2026-12-15",
-      "away": "Peru",
-      "home": "Northwestern 3A \u00a9",
-      "time": "TBD",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-15",
       "away": "Woodlan",
       "home": "Norwell",
       "time": "FINAL",
@@ -17774,14 +17750,6 @@
     },
     {
       "date": "2026-12-17",
-      "away": "Clarksville",
-      "home": "Scottsburg",
-      "time": "TBD",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-17",
       "away": "Henryville",
       "home": "Shawe Memorial",
       "time": "FINAL",
@@ -18186,14 +18154,6 @@
       "home": "Indianapolis Scecina 2A \u00a9",
       "time": "FINAL",
       "result": "54-38",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-18",
-      "away": "Indiana Math & Science",
-      "home": "Indianapolis Tindley",
-      "time": "TBD",
-      "result": null,
       "tag": "Live Sync"
     },
     {
@@ -19478,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -20246,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Park Tudor",
-      "home": "Peru",
+      "away": "Peru",
+      "home": "Park Tudor",
       "time": "FINAL",
-      "result": "43-28",
+      "result": "28-43",
       "tag": "Neutral"
     },
     {
@@ -20550,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "29-52",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -21446,14 +21406,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Indianapolis Scecina",
-      "home": "Indianapolis Tindley",
-      "time": "5:30 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lake Central",
       "home": "Kankakee Valley",
       "time": "9:00 AM",
@@ -22110,6 +22062,14 @@
     },
     {
       "date": "2027-01-02",
+      "away": "Rossville",
+      "home": "Covington",
+      "time": "12:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
       "away": "Washington Catholic",
       "home": "Dugger Union",
       "time": "6:00 PM",
@@ -22526,8 +22486,16 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Indianapolis Scecina",
+      "home": "Indianapolis Tindley",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-04",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -22568,6 +22536,14 @@
       "date": "2027-01-04",
       "away": "Riverton Parke",
       "home": "South Newton",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-04",
+      "away": "Indianapolis Herron",
+      "home": "Traders Point Christian",
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
@@ -22617,6 +22593,14 @@
       "away": "Jennings County",
       "home": "Bedford North Lawrence 3A \u00a9",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-05",
+      "away": "Indianapolis Tindley",
+      "home": "Believe Circle City",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -23158,14 +23142,6 @@
     },
     {
       "date": "2027-01-05",
-      "away": "Indianapolis Tindley",
-      "home": "Purdue Englewood 3A \u00a9",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-05",
       "away": "Tri-Township",
       "home": "River Forest",
       "time": "6:30 PM",
@@ -23454,6 +23430,14 @@
     },
     {
       "date": "2027-01-06",
+      "away": "Victory College Prep",
+      "home": "Irvington Prep 1A \u00a9",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-06",
       "away": "Griffith",
       "home": "Kankakee Valley",
       "time": "7:00 PM",
@@ -23529,6 +23513,14 @@
       "away": "South Putnam",
       "home": "North Montgomery",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-06",
+      "away": "Peru",
+      "home": "Northwestern 3A \u00a9",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -24590,6 +24582,14 @@
     },
     {
       "date": "2027-01-08",
+      "away": "Indianapolis Tindley",
+      "home": "Purdue Englewood 3A \u00a9",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
       "away": "Union City",
       "home": "Randolph Southern",
       "time": "7:30 PM",
@@ -24785,14 +24785,6 @@
       "away": "Goshen",
       "home": "Concord 4A \u00a9",
       "time": "7:45 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-09",
-      "away": "Rossville",
-      "home": "Covington",
-      "time": "12:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -25633,14 +25625,6 @@
       "away": "East Central",
       "home": "Batesville 3A \u00a9",
       "time": "7:30 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-12",
-      "away": "Indianapolis Tindley",
-      "home": "Believe Circle City",
-      "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -28489,6 +28473,14 @@
       "away": "Hamilton Heights",
       "home": "Tipton 2A \u00a9",
       "time": "12:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-16",
+      "away": "Victory College Prep",
+      "home": "Traders Point Christian",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -31558,6 +31550,14 @@
     },
     {
       "date": "2027-01-23",
+      "away": "Clarksville",
+      "home": "Scottsburg",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-23",
       "away": "Seeger",
       "home": "Sheridan",
       "time": "1:00 PM",
@@ -32278,6 +32278,14 @@
     },
     {
       "date": "2027-01-26",
+      "away": "Indiana Math & Science",
+      "home": "Indianapolis Tindley",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-26",
       "away": "South Ripley",
       "home": "Jac-Cen-Del 1A \u00a9",
       "time": "7:30 PM",
@@ -32910,7 +32918,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32918,7 +32926,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -34273,6 +34281,14 @@
       "away": "South Bend Riley",
       "home": "Triton Central",
       "time": "1:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-30",
+      "away": "University",
+      "home": "Victory College Prep",
+      "time": "3:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
