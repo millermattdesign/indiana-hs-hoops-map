@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T10:42:38.120673Z",
+  "last_updated": "2026-12-24T11:35:33.843295Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -10710,10 +10710,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11070,10 +11070,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11606,10 +11606,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -13470,19 +13470,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Tri-West",
-      "home": "Norwell",
-      "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Pendleton Heights",
       "home": "Norwell",
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Tri-West",
+      "home": "Norwell",
+      "time": "4:15 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
@@ -29214,7 +29214,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29222,7 +29222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
