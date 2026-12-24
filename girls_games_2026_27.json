@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:49:09.860128Z",
+  "last_updated": "2026-12-24T14:39:04.130076Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakewood Park",
-      "home": "Lakeland",
+      "away": "Lakeland",
+      "home": "Lakewood Park",
       "time": "FINAL",
-      "result": "27-55",
+      "result": "55-27",
       "tag": "Neutral"
     },
     {
@@ -20246,10 +20246,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Peru",
-      "home": "Park Tudor",
+      "away": "Park Tudor",
+      "home": "Peru",
       "time": "FINAL",
-      "result": "28-43",
+      "result": "43-28",
       "tag": "Neutral"
     },
     {
@@ -20550,18 +20550,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "29-52",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Snider",
       "time": "FINAL",
       "result": "52-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
+      "time": "FINAL",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
@@ -20734,8 +20734,8 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"

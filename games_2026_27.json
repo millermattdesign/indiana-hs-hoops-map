@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:49:04.677896Z",
+  "last_updated": "2026-12-24T14:38:57.745871Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -1822,14 +1822,6 @@
     },
     {
       "date": "2026-11-28",
-      "away": "Mississinewa",
-      "home": "South Adams",
-      "time": "TBD",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-28",
       "away": "Crawford County",
       "home": "South Central (Elizabeth)",
       "time": "FINAL",
@@ -2482,14 +2474,6 @@
       "home": "Speedway",
       "time": "FINAL",
       "result": "64-58",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-01",
-      "away": "South Adams",
-      "home": "Union City",
-      "time": "TBD",
-      "result": null,
       "tag": "Live Sync"
     },
     {
@@ -5610,14 +5594,6 @@
       "home": "Edgewood",
       "time": "FINAL",
       "result": "63-53",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-11",
-      "away": "Lakeland Christian",
-      "home": "Elkhart Christian 1A \u00a9",
-      "time": "TBD",
-      "result": null,
       "tag": "Live Sync"
     },
     {
@@ -10718,19 +10694,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11438,10 +11414,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -11766,17 +11742,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -17454,8 +17430,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wes-Del",
-      "home": "Wapahani",
+      "away": "Wapahani",
+      "home": "Wes-Del",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -19976,6 +19952,14 @@
       "date": "2027-01-19",
       "away": "Culver",
       "home": "Triton",
+      "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-19",
+      "away": "South Adams",
+      "home": "Union City",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
@@ -22518,6 +22502,14 @@
     },
     {
       "date": "2027-01-26",
+      "away": "Mississinewa",
+      "home": "South Adams",
+      "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-26",
       "away": "Vincennes Lincoln",
       "home": "South Putnam 2A \u00a9",
       "time": "7:30 PM",
@@ -24289,6 +24281,14 @@
       "away": "Warsaw",
       "home": "Elkhart",
       "time": "2:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-30",
+      "away": "Lakeland Christian",
+      "home": "Elkhart Christian 1A \u00a9",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -29214,7 +29214,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29222,7 +29222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
