@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T15:37:09.006638Z",
+  "last_updated": "2026-12-24T16:35:47.859308Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -6542,6 +6542,14 @@
     },
     {
       "date": "2026-12-12",
+      "away": "Blackford",
+      "home": "Barr-Reeve",
+      "time": "FINAL",
+      "result": "48-73",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6555,14 +6563,6 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-12",
-      "away": "Barr-Reeve",
-      "home": "Blackford",
-      "time": "FINAL",
-      "result": "73-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -12598,19 +12598,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -17430,8 +17430,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wapahani",
-      "home": "Wes-Del",
+      "away": "Wes-Del",
+      "home": "Wapahani",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29222,7 +29222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
