@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T19:17:18.813607Z",
+  "last_updated": "2026-12-24T20:03:33.690434Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4292,
+  "count": 4290,
   "games": [
     {
       "date": "2026-11-02",
@@ -21118,9 +21118,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Centerville Tournament",
+      "away": "Franklin County",
       "home": "Blackford",
-      "time": "TBD",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21166,6 +21166,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Switzerland County",
+      "home": "Centerville",
+      "time": "1:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Evansville North",
       "home": "Columbus North",
       "time": "12:45 PM",
@@ -21206,9 +21214,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Centerville Tournament",
+      "away": "South Ripley",
       "home": "Delta",
-      "time": "TBD",
+      "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21238,9 +21246,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Centerville Tournament",
+      "away": "Fort Wayne Blackhawk",
       "home": "Edinburgh",
-      "time": "TBD",
+      "time": "10:30 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21257,6 +21265,22 @@
       "away": "Hammond Morton",
       "home": "Elkhart",
       "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Vincennes Lincoln",
+      "home": "Evansville Central",
+      "time": "6:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Memorial",
+      "home": "Evansville Harrison",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21286,14 +21310,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Harrison",
-      "home": "Evansville Memorial",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Penn",
       "home": "Floyd Central",
       "time": "12:00 PM",
@@ -21310,25 +21326,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Centerville Tournament",
-      "home": "Fort Wayne Blackhawk",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "NorthWood",
       "home": "Fort Wayne Dwenger",
       "time": "11:45 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Centerville Tournament",
-      "home": "Franklin County",
-      "time": "TBD",
       "result": null,
       "tag": "Neutral"
     },
@@ -21566,27 +21566,11 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Centerville Tournament",
-      "home": "South Ripley",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Indianapolis Rooted",
       "home": "Southwestern (Shelbyville)",
       "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Centerville Tournament",
-      "home": "Switzerland County",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
