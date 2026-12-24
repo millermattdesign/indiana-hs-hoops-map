@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T20:03:29.568790Z",
+  "last_updated": "2026-12-24T21:05:03.388635Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10686,10 +10686,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11046,10 +11046,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29222,7 +29222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
