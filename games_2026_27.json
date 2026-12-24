@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T01:51:35.146839Z",
+  "last_updated": "2026-12-24T02:40:16.043012Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -10710,10 +10710,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11241,7 +11241,7 @@
       "away": "South Vermillion",
       "home": "Washington Catholic",
       "time": "FINAL",
-      "result": "59-18",
+      "result": "53-35",
       "tag": "Live Sync"
     },
     {
@@ -11342,7 +11342,7 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winner Game 7",
+      "away": "Frontier",
       "home": "Cascade",
       "time": "9:00 PM",
       "result": null,
@@ -11454,7 +11454,7 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Loser Game 7",
+      "away": "Tippecanoe Valley",
       "home": "Hanover Central",
       "time": "6:30 PM",
       "result": null,
@@ -11558,6 +11558,14 @@
     },
     {
       "date": "2026-12-23",
+      "away": "West Central",
+      "home": "North Judson",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
       "away": "Woodlan",
       "home": "North Judson",
       "time": "2:00 PM",
@@ -11654,15 +11662,7 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winner Game 8",
-      "home": "West Central",
-      "time": "5:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
-      "away": "Loser Game 8",
+      "away": "Woodlan",
       "home": "Winamac",
       "time": "4:00 PM",
       "result": null,
@@ -11958,8 +11958,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -29206,14 +29206,6 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
-      "home": "PAAC Crossover",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-12",
       "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
@@ -29223,6 +29215,14 @@
     {
       "date": "2027-02-12",
       "away": "Indianapolis Shortridge",
+      "home": "PAAC Crossover",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-02-12",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
