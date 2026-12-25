@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T01:51:19.064407Z",
+  "last_updated": "2026-12-25T02:40:21.938734Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -9302,14 +9302,6 @@
     },
     {
       "date": "2026-12-19",
-      "away": "Evansville Mater Dei",
-      "home": "Austin",
-      "time": "FINAL",
-      "result": "63-77",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "East Central",
       "home": "Batesville",
       "time": "FINAL",
@@ -9562,6 +9554,14 @@
       "home": "Evansville Central",
       "time": "FINAL",
       "result": "63-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Austin",
+      "home": "Evansville Mater Dei",
+      "time": "FINAL",
+      "result": "77-63",
       "tag": "Neutral"
     },
     {
@@ -10686,10 +10686,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
       "tag": "Neutral"
     },
     {
@@ -10699,14 +10707,6 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11134,10 +11134,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11638,10 +11638,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -11934,8 +11934,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -11993,6 +11993,14 @@
       "away": "Valparaiso",
       "home": "Anderson",
       "time": "4:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "West Central",
+      "home": "Andrean",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12590,19 +12598,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -12947,14 +12955,6 @@
       "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Andrean",
-      "home": "West Central",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
