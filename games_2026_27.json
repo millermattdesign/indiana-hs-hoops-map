@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:42:11.846539Z",
+  "last_updated": "2026-12-25T06:47:24.978938Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -11734,17 +11734,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13422,17 +13422,17 @@
     },
     {
       "date": "2027-01-01",
-      "away": "North White",
-      "home": "North Central (Farmersburg)",
-      "time": "4:15 PM",
+      "away": "Shenandoah",
+      "home": "North Judson",
+      "time": "6:45 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
-      "away": "Shenandoah",
-      "home": "North Judson",
-      "time": "6:45 PM",
+      "away": "North Central (Farmersburg)",
+      "home": "North White",
+      "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -17422,8 +17422,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wapahani",
-      "home": "Wes-Del",
+      "away": "Wes-Del",
+      "home": "Wapahani",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
