@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T09:37:56.606029Z",
+  "last_updated": "2026-12-25T11:29:43.113786Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19838,10 +19838,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "82-11",
+      "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -19851,14 +19859,6 @@
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "30-54",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clarksville",
-      "home": "Clinton Prairie",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
       "time": "FINAL",
-      "result": "42-47",
+      "result": "47-42",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -20606,18 +20606,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Brownstown Central",
-      "home": "Loogootee",
-      "time": "FINAL",
-      "result": "61-47",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Boonville",
       "home": "Loogootee",
       "time": "FINAL",
       "result": "18-54",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Brownstown Central",
+      "home": "Loogootee",
+      "time": "FINAL",
+      "result": "61-47",
       "tag": "Live Sync"
     },
     {
@@ -20694,8 +20694,8 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "12:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -21894,8 +21894,8 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Clay City",
-      "home": "Cascade",
+      "away": "Cascade",
+      "home": "Clay City",
       "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
@@ -22478,8 +22478,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -26462,19 +26462,19 @@
     },
     {
       "date": "2027-01-12",
+      "away": "Wes-Del",
+      "home": "Wapahani",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-12",
       "away": "Columbia City",
       "home": "Wawasee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-12",
-      "away": "Wapahani",
-      "home": "Wes-Del",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-12",
