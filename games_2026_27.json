@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T06:47:24.978938Z",
+  "last_updated": "2026-12-25T07:56:37.056132Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11734,17 +11734,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Bethesda Christian",
+      "home": "Believe Circle City",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Believe Circle City",
-      "home": "Bethesda Christian",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11774,14 +11774,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Columbus East",
-      "home": "Christian Academy",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11795,6 +11787,14 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Christian Academy",
+      "home": "Columbus East",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -13422,17 +13422,17 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Shenandoah",
-      "home": "North Judson",
-      "time": "6:45 PM",
+      "away": "North White",
+      "home": "North Central (Farmersburg)",
+      "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
-      "away": "North Central (Farmersburg)",
-      "home": "North White",
-      "time": "4:15 PM",
+      "away": "Shenandoah",
+      "home": "North Judson",
+      "time": "6:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -15782,14 +15782,6 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Waldron",
-      "home": "Triton Central",
-      "time": "8:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Portage",
       "home": "Valparaiso 4A \u00a9",
       "time": "7:00 PM",
@@ -15811,6 +15803,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Triton Central",
+      "home": "Waldron",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29214,7 +29214,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
