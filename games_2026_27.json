@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T14:13:54.803369Z",
+  "last_updated": "2026-12-25T15:07:27.221289Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -12590,19 +12590,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
