@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25T02:40:21.938734Z",
+  "last_updated": "2026-12-25T03:40:28.122593Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4400,
+  "count": 4399,
   "games": [
     {
       "date": "2026-11-23",
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -9302,6 +9302,14 @@
     },
     {
       "date": "2026-12-19",
+      "away": "Evansville Mater Dei",
+      "home": "Austin",
+      "time": "FINAL",
+      "result": "63-77",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "East Central",
       "home": "Batesville",
       "time": "FINAL",
@@ -9554,14 +9562,6 @@
       "home": "Evansville Central",
       "time": "FINAL",
       "result": "63-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "Austin",
-      "home": "Evansville Mater Dei",
-      "time": "FINAL",
-      "result": "77-63",
       "tag": "Neutral"
     },
     {
@@ -10263,9 +10263,9 @@
     {
       "date": "2026-12-21",
       "away": "Bowman Academy",
-      "home": "Detroit Western (Mich.)",
-      "time": "TBD",
-      "result": null,
+      "home": "Detroit Mumford (Mich.)",
+      "time": "FINAL",
+      "result": "56-59",
       "tag": "Live Sync"
     },
     {
@@ -10598,14 +10598,6 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Bowman Academy",
-      "home": "Detroit Mumford (Mich.)",
-      "time": "TBD",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Liberty Christian",
       "home": "East Central",
       "time": "FINAL",
@@ -10686,18 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -10707,6 +10691,14 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11046,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11414,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11454,10 +11446,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Russell County (Tenn.)",
+      "away": "Cookeville (Tenn.)",
       "home": "Indianapolis Ritter",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "61-54",
       "tag": "Neutral"
     },
     {
@@ -12598,19 +12590,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
