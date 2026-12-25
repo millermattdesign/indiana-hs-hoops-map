@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T21:58:43.363971Z",
+  "last_updated": "2026-12-25T22:34:33.476810Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "South Bend St. Joseph",
-      "home": "Silver Creek",
-      "time": "FINAL",
-      "result": "64-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Silver Creek",
+      "home": "South Bend St. Joseph",
+      "time": "FINAL",
+      "result": "76-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10678,10 +10678,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
       "tag": "Neutral"
     },
     {
@@ -10691,14 +10699,6 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -13422,17 +13422,17 @@
     },
     {
       "date": "2027-01-01",
-      "away": "North White",
-      "home": "North Central (Farmersburg)",
-      "time": "4:15 PM",
+      "away": "Shenandoah",
+      "home": "North Judson",
+      "time": "6:45 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
-      "away": "Shenandoah",
-      "home": "North Judson",
-      "time": "6:45 PM",
+      "away": "North Central (Farmersburg)",
+      "home": "North White",
+      "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -29198,14 +29198,6 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
-      "home": "PAAC Crossover",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-12",
       "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
@@ -29215,6 +29207,14 @@
     {
       "date": "2027-02-12",
       "away": "International",
+      "home": "PAAC Crossover",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-02-12",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
