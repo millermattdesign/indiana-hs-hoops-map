@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T07:56:37.056132Z",
+  "last_updated": "2026-12-25T08:44:37.463353Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11774,6 +11774,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11787,14 +11795,6 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -15782,6 +15782,14 @@
     },
     {
       "date": "2027-01-08",
+      "away": "Waldron",
+      "home": "Triton Central",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-08",
       "away": "Portage",
       "home": "Valparaiso 4A \u00a9",
       "time": "7:00 PM",
@@ -15803,14 +15811,6 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-08",
-      "away": "Triton Central",
-      "home": "Waldron",
-      "time": "8:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
