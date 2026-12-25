@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T11:29:35.004788Z",
+  "last_updated": "2026-12-25T12:06:31.679790Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -11774,14 +11774,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Columbus East",
-      "home": "Christian Academy",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11795,6 +11787,14 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Christian Academy",
+      "home": "Columbus East",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -11926,8 +11926,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -11942,17 +11942,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Paris (Ill.)",
+      "away": "Seeger",
       "home": "Providence Cristo Rey",
-      "time": "8:00 PM",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Providence Cristo Rey",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Paris (Ill.)",
+      "home": "Providence Cristo Rey",
+      "time": "8:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12590,19 +12590,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
