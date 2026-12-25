@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T17:04:47.966705Z",
+  "last_updated": "2026-12-25T17:57:56.204653Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -6542,6 +6542,14 @@
     },
     {
       "date": "2026-12-12",
+      "away": "Blackford",
+      "home": "Barr-Reeve",
+      "time": "FINAL",
+      "result": "48-73",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6555,14 +6563,6 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-12",
-      "away": "Barr-Reeve",
-      "home": "Blackford",
-      "time": "FINAL",
-      "result": "73-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
