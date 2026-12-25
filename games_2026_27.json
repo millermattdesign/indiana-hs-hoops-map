@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T22:34:33.476810Z",
+  "last_updated": "2026-12-25T23:24:52.480701Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4399,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -13422,17 +13422,17 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Shenandoah",
-      "home": "North Judson",
-      "time": "6:45 PM",
+      "away": "North White",
+      "home": "North Central (Farmersburg)",
+      "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
-      "away": "North Central (Farmersburg)",
-      "home": "North White",
-      "time": "4:15 PM",
+      "away": "Shenandoah",
+      "home": "North Judson",
+      "time": "6:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -29198,6 +29198,14 @@
     },
     {
       "date": "2027-02-12",
+      "away": "Indianapolis Shortridge",
+      "home": "PAAC Crossover",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-02-12",
       "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
@@ -29207,14 +29215,6 @@
     {
       "date": "2027-02-12",
       "away": "International",
-      "home": "PAAC Crossover",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,

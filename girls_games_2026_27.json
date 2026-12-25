@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T22:34:41.518421Z",
+  "last_updated": "2026-12-25T23:25:00.547179Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -19190,18 +19190,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "49-45",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Winamac",
       "home": "Carroll (Flora)",
       "time": "FINAL",
       "result": "18-56",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Western Boone",
+      "home": "Carroll (Flora)",
+      "time": "FINAL",
+      "result": "49-45",
       "tag": "Live Sync"
     },
     {
@@ -19550,10 +19550,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Western Boone",
+      "away": "Western Boone",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "32-52",
+      "result": "52-32",
       "tag": "Neutral"
     },
     {
@@ -19838,18 +19838,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "54-30",
+      "result": "82-11",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "11-82",
+      "result": "54-30",
       "tag": "Neutral"
     },
     {
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Peru",
-      "home": "Park Tudor",
+      "away": "Park Tudor",
+      "home": "Peru",
       "time": "FINAL",
-      "result": "28-43",
+      "result": "43-28",
       "tag": "Neutral"
     },
     {
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "29-52",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -21278,6 +21278,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Evansville Memorial",
+      "home": "Evansville Harrison",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21297,14 +21305,6 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Evansville Harrison",
-      "home": "Evansville Memorial",
-      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22478,8 +22478,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
