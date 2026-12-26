@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26T19:12:01.308064Z",
+  "last_updated": "2026-12-26T20:22:30.463463Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4398,
+  "count": 4400,
   "games": [
     {
       "date": "2026-11-23",
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Randolph Southern",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Randolph Southern",
       "time": "FINAL",
-      "result": "89-33",
+      "result": "33-89",
       "tag": "Neutral"
     },
     {
@@ -11662,6 +11662,14 @@
     },
     {
       "date": "2026-12-26",
+      "away": "Evansville Day",
+      "home": "Dugger Union",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-26",
       "away": "Northview",
       "home": "Edgewood",
       "time": "11:30 AM",
@@ -11689,6 +11697,14 @@
       "away": "Evansville Day",
       "home": "North Daviess",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-26",
+      "away": "Pike Central",
+      "home": "North Daviess",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -11734,17 +11750,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11926,8 +11942,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -29198,7 +29214,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29206,7 +29222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
