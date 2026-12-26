@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T18:25:07.226598Z",
+  "last_updated": "2026-12-26T19:12:01.308064Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4398,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -17414,8 +17414,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wapahani",
-      "home": "Wes-Del",
+      "away": "Wes-Del",
+      "home": "Wapahani",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -29198,7 +29198,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
