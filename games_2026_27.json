@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T13:36:09.032585Z",
+  "last_updated": "2026-12-26T14:22:06.834724Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4398,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -12670,17 +12670,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
+      "away": "Rock Creek Academy",
       "home": "Mitchell",
-      "time": "7:30 PM",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
+      "away": "Seven Oaks",
       "home": "Mitchell",
-      "time": "1:30 PM",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12790,17 +12790,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Seven Oaks",
+      "home": "Rock Creek Academy",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Seven Oaks",
-      "time": "4:30 PM",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -29190,7 +29190,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29198,7 +29198,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
