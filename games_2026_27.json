@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T07:29:44.569112Z",
+  "last_updated": "2026-12-26T08:14:32.603603Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4398,
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -11774,6 +11774,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11787,14 +11795,6 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "3:20 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -29198,7 +29198,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,

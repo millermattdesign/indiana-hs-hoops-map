@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T07:29:50.428245Z",
+  "last_updated": "2026-12-26T08:14:40.882023Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -1854,14 +1854,6 @@
     },
     {
       "date": "2026-11-07",
-      "away": "Shakamak",
-      "home": "Riverton Parke",
-      "time": "FINAL",
-      "result": "28-53",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-11-07",
       "away": "Caston",
       "home": "Rochester",
       "time": "FINAL",
@@ -1891,6 +1883,14 @@
       "time": "FINAL",
       "result": "56-19",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-11-07",
+      "away": "Riverton Parke",
+      "home": "Shakamak",
+      "time": "FINAL",
+      "result": "53-28",
+      "tag": "Neutral"
     },
     {
       "date": "2026-11-07",
@@ -12694,6 +12694,14 @@
     },
     {
       "date": "2026-12-05",
+      "away": "North Central (Farmersburg)",
+      "home": "Mount Vernon (Posey)",
+      "time": "FINAL",
+      "result": "7-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12707,14 +12715,6 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Mount Vernon (Posey)",
-      "home": "North Central (Farmersburg)",
-      "time": "FINAL",
-      "result": "54-7",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Park Tudor",
-      "home": "Peru",
+      "away": "Peru",
+      "home": "Park Tudor",
       "time": "FINAL",
-      "result": "43-28",
+      "result": "28-43",
       "tag": "Neutral"
     },
     {
@@ -20510,10 +20510,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "29-52",
       "tag": "Neutral"
     },
     {
@@ -21278,6 +21278,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Evansville Memorial",
+      "home": "Evansville Harrison",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21297,14 +21305,6 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Evansville Harrison",
-      "home": "Evansville Memorial",
-      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22478,8 +22478,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
