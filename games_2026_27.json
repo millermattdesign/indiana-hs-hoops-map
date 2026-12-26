@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26T00:37:26.313393Z",
+  "last_updated": "2026-12-26T01:47:01.142921Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4399,
+  "count": 4398,
   "games": [
     {
       "date": "2026-11-23",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -12009,14 +12009,6 @@
       "away": "Delta",
       "home": "Batesville",
       "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "TBA",
-      "home": "Bedford North Lawrence",
-      "time": "TBD",
       "result": null,
       "tag": "Neutral"
     },
