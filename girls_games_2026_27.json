@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T22:56:52.966470Z",
+  "last_updated": "2026-12-26T23:22:58.061848Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakewood Park",
-      "home": "Lakeland",
+      "away": "Lakeland",
+      "home": "Lakewood Park",
       "time": "FINAL",
-      "result": "27-55",
+      "result": "55-27",
       "tag": "Neutral"
     },
     {
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -21278,14 +21278,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21305,6 +21297,14 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21526,9 +21526,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
-      "time": "9:00 AM",
+      "away": "Princeton",
+      "home": "Providence",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
