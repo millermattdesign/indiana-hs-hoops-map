@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T08:14:32.603603Z",
+  "last_updated": "2026-12-26T09:05:03.896827Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4398,
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -29198,7 +29198,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,

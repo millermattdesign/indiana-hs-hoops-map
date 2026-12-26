@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T08:14:40.882023Z",
+  "last_updated": "2026-12-26T09:05:08.965528Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -1854,6 +1854,14 @@
     },
     {
       "date": "2026-11-07",
+      "away": "Shakamak",
+      "home": "Riverton Parke",
+      "time": "FINAL",
+      "result": "28-53",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-07",
       "away": "Caston",
       "home": "Rochester",
       "time": "FINAL",
@@ -1883,14 +1891,6 @@
       "time": "FINAL",
       "result": "56-19",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-07",
-      "away": "Riverton Parke",
-      "home": "Shakamak",
-      "time": "FINAL",
-      "result": "53-28",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-07",
@@ -19838,18 +19838,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "FINAL",
-      "result": "82-11",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Northrop",
       "time": "FINAL",
       "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -21278,14 +21278,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21305,6 +21297,14 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -32902,7 +32902,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32910,7 +32910,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
