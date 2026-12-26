@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T09:05:03.896827Z",
+  "last_updated": "2026-12-26T09:59:56.361426Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4398,
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11734,17 +11734,17 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "12:00 PM",
+      "away": "Northwestern",
+      "home": "Bellmont",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
-      "away": "Northwestern",
-      "home": "Bellmont",
-      "time": "10:00 AM",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -15774,14 +15774,6 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Waldron",
-      "home": "Triton Central",
-      "time": "8:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Portage",
       "home": "Valparaiso 4A \u00a9",
       "time": "7:00 PM",
@@ -15803,6 +15795,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Triton Central",
+      "home": "Waldron",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
@@ -29198,7 +29198,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29206,7 +29206,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
