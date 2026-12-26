@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T22:25:52.917946Z",
+  "last_updated": "2026-12-26T22:56:47.002325Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4400,
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -11942,8 +11942,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
