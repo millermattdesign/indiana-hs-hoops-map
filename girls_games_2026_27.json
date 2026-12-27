@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:59:08.367306Z",
+  "last_updated": "2026-12-27T16:30:17.169592Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakewood Park",
-      "home": "Lakeland",
+      "away": "Lakeland",
+      "home": "Lakewood Park",
       "time": "FINAL",
-      "result": "27-55",
+      "result": "55-27",
       "tag": "Neutral"
     },
     {
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19838,6 +19838,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "FINAL",
+      "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne Snider",
       "time": "FINAL",
@@ -19851,14 +19859,6 @@
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "30-54",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "FINAL",
-      "result": "37-46",
+      "result": "46-37",
       "tag": "Neutral"
     },
     {
@@ -32902,7 +32902,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32910,7 +32910,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
