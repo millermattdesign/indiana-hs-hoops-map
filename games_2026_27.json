@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27T02:36:37.459706Z",
+  "last_updated": "2026-12-27T03:39:13.473704Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4400,
+  "count": 4408,
   "games": [
     {
       "date": "2026-11-23",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11630,50 +11630,50 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Marshall (Ill.)",
       "home": "Bloomfield",
-      "time": "5:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "23-65",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "South Vermillion",
       "home": "Cloverdale",
-      "time": "8:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "32-81",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Pike Central",
       "home": "Dugger Union",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "42-40",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Evansville Day",
       "home": "Dugger Union",
-      "time": "6:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "65-51",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Northview",
       "home": "Edgewood",
-      "time": "11:30 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "70-58",
       "tag": "Neutral"
     },
     {
@@ -11688,56 +11688,56 @@
       "date": "2026-12-26",
       "away": "Casey-Westfield (Ill.)",
       "home": "Greencastle",
-      "time": "2:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "33-43",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Evansville Day",
       "home": "North Daviess",
-      "time": "11:30 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "33-70",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-26",
       "away": "Pike Central",
       "home": "North Daviess",
-      "time": "7:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "10-66",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-26",
       "away": "Parke Heritage",
       "home": "North Vermillion",
-      "time": "7:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "60-47",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Sullivan",
       "home": "Shakamak",
-      "time": "4:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "78-45",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Martinsville",
       "home": "Terre Haute North",
-      "time": "10:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "38-62",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-26",
       "away": "West Vigo",
       "home": "Terre Haute South",
-      "time": "1:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "50-55",
       "tag": "Neutral"
     },
     {
@@ -11771,6 +11771,14 @@
       "time": "8:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Sullivan",
+      "home": "Bloomfield",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -11814,6 +11822,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Parke Heritage",
+      "home": "Cloverdale",
+      "time": "8:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Madison",
       "home": "Columbus East",
       "time": "7:00 PM",
@@ -11825,6 +11841,14 @@
       "away": "New Castle",
       "home": "Covington",
       "time": "3:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Martinsville",
+      "home": "Edgewood",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11857,6 +11881,14 @@
       "away": "TBA",
       "home": "Gary West",
       "time": "TBD",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Terre Haute South",
+      "home": "Greencastle",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11942,8 +11974,24 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "South Vermillion",
+      "home": "North Vermillion",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Terre Haute North",
+      "home": "Northview",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -11974,11 +12022,27 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Marshall (Ill.)",
+      "home": "Shakamak",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Bedford North Lawrence",
       "home": "Southwestern (Hanover)",
       "time": "5:10 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Casey-Westfield (Ill.)",
+      "home": "West Vigo",
+      "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -17430,8 +17494,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wapahani",
-      "home": "Wes-Del",
+      "away": "Wes-Del",
+      "home": "Wapahani",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
