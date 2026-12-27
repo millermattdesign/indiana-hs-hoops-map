@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:04:50.186090Z",
+  "last_updated": "2026-12-27T10:57:49.743508Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4408,
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -11798,6 +11798,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11817,14 +11825,6 @@
       "away": "Parke Heritage",
       "home": "Cloverdale",
       "time": "8:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "3:20 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11990,8 +11990,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -12662,19 +12662,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13534,8 +13534,8 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Purdue Englewood",
-      "home": "Seton Catholic",
+      "away": "Seton Catholic",
+      "home": "Purdue Englewood",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -29278,7 +29278,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29286,7 +29286,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
