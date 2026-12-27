@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T00:29:59.532378Z",
+  "last_updated": "2026-12-27T01:34:58.326120Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -20696,56 +20696,56 @@
       "date": "2026-12-26",
       "away": "Batesville",
       "home": "Alexandria",
-      "time": "12:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Tri-West",
       "home": "Batesville",
-      "time": "5:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "49-59",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "North Knox",
       "home": "Evansville Reitz",
-      "time": "12:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "41-58",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "North Daviess",
       "home": "Heritage Hills",
-      "time": "1:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "45-60",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-26",
       "away": "Alexandria",
       "home": "New Castle",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "49-46",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-26",
       "away": "Tri-West",
       "home": "New Castle",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "58-62",
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-26",
       "away": "Linton",
       "home": "Washington",
-      "time": "4:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "36-37",
       "tag": "Live Sync"
     },
     {
@@ -22478,8 +22478,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -24230,19 +24230,19 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Centerville",
-      "home": "Cambridge City Lincoln",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Fort Wayne Dwenger",
       "home": "Carroll (Fort Wayne) 4A \u00a9",
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Cambridge City Lincoln",
+      "home": "Centerville",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
@@ -32902,7 +32902,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32910,7 +32910,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
