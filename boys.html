@@ -392,7 +392,7 @@
             <h2 id="modalTeamName" class="font-display text-2xl font-bold tracking-wide leading-none">Team Name</h2>
             <span id="modalTeamClass" class="text-[11px] font-bold bg-white/20 px-2 py-0.5 rounded-full">Class —</span>
           </div>
-          <p id="modalTeamMeta" class="text-xs text-white/90 mt-1">Conference • Record • City</p>
+          <p id="modalTeamMeta" class="text-xs text-white/90 mt-1">Record • City</p>
         </div>
         <button id="closeTeamModalBtn" type="button"
                 class="text-white/90 hover:text-white hover:bg-white/15 p-1 rounded-lg transition cursor-pointer">
@@ -476,16 +476,122 @@
 
   <!-- APP JAVASCRIPT -->
   <script>
-    const TOURNAMENT_HOSTS = {};
+    const TOURNAMENT_HOSTS = {
+      // Completed / Early Season
+      "chicago bloom": "chicagobloom",
+      "byrd thanksgiving": "chicagobloom",
+      "indianapolis riverside": "indianapolisriverside",
+      "riverside argonaut": "indianapolisriverside",
+      "loogootee classic": "loogootee",
+      "loughmiller": "loogootee",
+      "michigan city tournament": "michigancity",
+      "cass county": "logansport",
+      "lafayette tournament": "lafayettejeff",
+      "iu health hoops": "lafayettejeff",
+      "banks of wabash": "northvermillion",
+      "banks of the wabash": "northvermillion",
+      "linton classic": "linton",
+      "bi county": "fountaincentral",
+      "washington county": "westwashington",
+      "1st harrison bank": "westwashington",
+      "carroll county (ky.)": "carrollcountyky",
+      "henderson county (ky.)": "hendersoncountyky",
+      "lakeland christian": "gracecollege",
+      "cougar classic": "gracecollege",
+      "tennessee classic": "gatlinburgtn",
+      "smoky mountain christmas": "gatlinburgtn",
+      "crawford county": "crawfordcounty",
+      "wolfpack holiday": "crawfordcounty",
+      "delphi tournament": "delphi",
+      "indiana kitchen": "delphi",
+      "edinburgh tournament": "edinburgh",
+      "johnson memorial": "edinburgh",
+      "fort wayne tournament": "fortwaynesouthside",
+      "fwcs holiday": "fortwaynesouthside",
+      "hall of fame": "newcastle",
+      "hamilton heights": "hamiltonheights",
+      "hebron tournament": "hebron",
+      "hawk classic": "hebron",
+      "henryville tournament": "henryville",
+      "mckee munk": "henryville",
+      "hoosier crossroads": "loogootee",
+      "bobcat of north daviess": "loogootee",
+      "noblesville tournament": "noblesville",
+      "north judson": "northjudson",
+      "bailey's discount": "northjudson",
+      "scottsburg tournament": "scottsburg",
+      "jim barley": "scottsburg",
+      "wabash county": "manchester",
+      "bloomington south": "bloomingtonsouth",
+      "community ford": "bloomingtonsouth",
+      "tecumseh classic": "tecumseh",
+      "jrd classic": "tecumseh",
+
+      // Holiday Tournaments (Dec 26 - Dec 30)
+      "rich south": "richsouthil",
+      "big dipper": "richsouthil",
+      "north daviess": "northdaviess",
+      "santa slam": "northdaviess",
+      "wabash valley": "terrehautenorth",
+      "bethesda christian": "bethesdachristian",
+      "bill hawkins": "bethesdachristian",
+      "bhra (ill.)": "bismarckil",
+      "clay city": "claycity",
+      "jefferson county": "southwesternhanover",
+      "kankakee valley": "kankakeevalley",
+      "kougar holiday": "kankakeevalley",
+      "kokomo tournament": "kokomo",
+      "phil cox": "kokomo",
+      "miami county": "peru",
+      "beef o'brady's": "peru",
+      "eminence tournament": "eminence",
+      "christmas at the tank": "eminence",
+      "fishers tournament": "fishers",
+      "holiday hoops": "fishers",
+      "gibson county": "princeton",
+      "toyota classic": "princeton",
+      "goshen classic": "goshen",
+      "goshen holiday": "goshen",
+      "grant 4": "mississinewa",
+      "homestead tournament": "homestead",
+      "huntington north": "huntingtonnorth",
+      "jac-cen-del": "jaccendel",
+      "bruns-gutzwiller": "jaccendel",
+      "laporte tournament": "laporte",
+      "lawrenceburg tournament": "lawrenceburg",
+      "ray furney": "lawrenceburg",
+      "logansport tournament": "logansport",
+      "workman & associates": "logansport",
+      "mitchell tournament": "mitchell",
+      "cement city": "mitchell",
+      "north central classic": "northcentralindianapolis",
+      "paul loggan": "northcentralindianapolis",
+      "perry-spencer": "southspencer",
+      "psc fiber": "southspencer",
+      "plymouth tournament": "plymouth"
+    };
+
     const EVENT_OVERRIDES = [];
+
     const SCHOOLS = {
       cascade: { id: "cascade", name: "Cascade", cls: "2A", rank: null, isRanked: false, record: "—", conf: "Monon Athletic", city: "Clayton", lat: 39.6650, lng: -86.5600, gym: "Cascade High School Gymnasium", address: "6565 S County Rd 200 W, Clayton, IN 46118" }
     };
+
     const VENUES = {
       gainbridge: { name: "Gainbridge Fieldhouse", city: "Indianapolis", lat: 39.76400, lng: -86.15591, address: "125 S Pennsylvania St, Indianapolis, IN 46204" },
       hinkle: { name: "Hinkle Fieldhouse", city: "Indianapolis", lat: 39.84360, lng: -86.16743, address: "510 W 49th St, Indianapolis, IN 46208" },
       newcastle: { name: "New Castle Fieldhouse", city: "New Castle", lat: 39.91130, lng: -85.37720, address: "801 Parkview Dr, New Castle, IN 47362" },
-      hoosiergym: { name: "Historic Hoosier Gym", city: "Knightstown", lat: 39.79910, lng: -85.52620, address: "355 N Washington St, Knightstown, IN 46148" }
+      hoosiergym: { name: "Historic Hoosier Gym", city: "Knightstown", lat: 39.79910, lng: -85.52620, address: "355 N Washington St, Knightstown, IN 46148" },
+      gracecollege: { name: "Grace College (MOCC)", city: "Winona Lake, IN", lat: 41.2248, lng: -85.8229, address: "100 Publishers Dr, Winona Lake, IN 46590" },
+      chicagobloom: { name: "Bloom High School", city: "Chicago Heights, IL", lat: 41.5092, lng: -87.6384, address: "101 W 10th St, Chicago Heights, IL 60411" },
+      richsouthil: { name: "Rich Township High School", city: "Richton Park, IL", lat: 41.4842, lng: -87.7176, address: "5000 Sauk Trail, Richton Park, IL 60471" },
+      bismarckil: { name: "Bismarck-Henning High School", city: "Bismarck, IL", lat: 40.2642, lng: -87.6064, address: "17268 E 2750 North Rd, Bismarck, IL 61814" },
+      carrollcountyky: { name: "Carroll County High School", city: "Carrollton, KY", lat: 38.6723, lng: -85.1711, address: "1706 Highland Ave, Carrollton, KY 41008" },
+      hendersoncountyky: { name: "Henderson County High School", city: "Henderson, KY", lat: 37.8261, lng: -87.5819, address: "2424 Zion Rd, Henderson, KY 42420" },
+      gatlinburgtn: { name: "Gatlinburg Convention Center", city: "Gatlinburg, TN", lat: 35.7107, lng: -83.5191, address: "234 Historic Nature Trail, Gatlinburg, TN 37738" },
+      greendalems: { name: "Greendale Middle School", city: "Lawrenceburg, IN", lat: 39.1062, lng: -84.8644, address: "200 Tiger Blvd, Lawrenceburg, IN 47025" },
+      fortwaynesouthside: { name: "South Side High School", city: "Fort Wayne, IN", lat: 41.0556, lng: -85.1342, address: "3601 S Calhoun St, Fort Wayne, IN 46807" },
+      fortwaynenorthside: { name: "North Side High School", city: "Fort Wayne, IN", lat: 41.0931, lng: -85.1325, address: "475 E State Blvd, Fort Wayne, IN 46805" }
     };
 
     const CLASS_COLORS = { "4A": "#990000", "3A": "#1E3A8A", "2A": "#166534", "1A": "#B45309", "—": "#475569" };
@@ -521,8 +627,7 @@
     }
 
     function getTeamRecords(teamId) {
-      let w = 0, l = 0, cw = 0, cl = 0;
-      const team = SCHOOLS[teamId];
+      let w = 0, l = 0;
       GAMES.forEach(g => {
         if (g.home !== teamId && g.away !== teamId) return;
         const parsed = parseResult(g.result, "", "");
@@ -533,20 +638,8 @@
         const lost = (isHome && parsed.winner === "away") || (!isHome && parsed.winner === "home");
         if (won) w++;
         if (lost) l++;
-
-        const opp = SCHOOLS[isHome ? g.away : g.home];
-        const isConf = team && opp &&
-          team.conf && team.conf !== "Other / Unlisted" &&
-          team.conf === opp.conf;
-        if (isConf) {
-          if (won) cw++;
-          if (lost) cl++;
-        }
       });
-      return {
-        overall: `${w}-${l}`,
-        conf: (cw + cl > 0) ? `${cw}-${cl} conf` : ""
-      };
+      return { overall: `${w}-${l}` };
     }
 
     function formatTeamLabel(school) {
@@ -895,10 +988,10 @@
             <div class="py-1.5 border-b border-stone-100 last:border-b-0 flex items-center justify-between gap-2 text-xs">
               <div class="leading-snug">
                 <div class="font-bold text-slate-900">
-                  ${formatTeamLabel(a)} <span class="text-[10px] font-semibold text-stone-500">(${aRec.overall}${aRec.conf ? `, ${aRec.conf}` : ""})</span>
+                  ${formatTeamLabel(a)} <span class="text-[10px] font-semibold text-stone-500">(${aRec.overall})</span>
                 </div>
                 <div class="font-bold text-slate-900">
-                  <span class="text-stone-400 font-normal">${group.isTourney ? "vs" : "@"}</span> ${formatTeamLabel(h)} <span class="text-[10px] font-semibold text-stone-500">(${hRec.overall}${hRec.conf ? `, ${hRec.conf}` : ""})</span>
+                  <span class="text-stone-400 font-normal">${group.isTourney ? "vs" : "@"}</span> ${formatTeamLabel(h)} <span class="text-[10px] font-semibold text-stone-500">(${hRec.overall})</span>
                 </div>
               </div>
               <span class="font-semibold text-hoosier-crimson shrink-0">${g.result || g.time}</span>
@@ -962,7 +1055,7 @@
                   <button type="button" data-team="${away.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${awayWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
                     ${formatTeamLabel(away)}
                   </button>
-                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${awayRec.overall}${awayRec.conf ? `, ${awayRec.conf}` : ""})</span>
+                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${awayRec.overall})</span>
                 </div>
                 ${hasScores ? `<span class="font-display text-base leading-none ${awayWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.awayScore}</span>` : ""}
               </div>
@@ -971,7 +1064,7 @@
                   <button type="button" data-team="${home.id}" class="team-link hover:text-hoosier-crimson hover:underline text-left cursor-pointer ${homeWon ? "font-extrabold text-slate-900" : hasScores ? "font-medium text-stone-500" : "font-bold text-slate-900"}">
                     <span class="text-stone-400 font-normal text-xs mr-1">${isTourney ? "vs" : "@"}</span>${formatTeamLabel(home)}
                   </button>
-                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${homeRec.overall}${homeRec.conf ? `, ${homeRec.conf}` : ""})</span>
+                  <span class="ml-1.5 text-[10px] font-semibold text-stone-500">(${homeRec.overall})</span>
                 </div>
                 ${hasScores ? `<span class="font-display text-base leading-none ${homeWon ? "font-bold text-slate-900" : "font-semibold text-stone-400"}">${parsed.homeScore}</span>` : ""}
               </div>
@@ -1003,7 +1096,7 @@
       const rec = getTeamRecords(teamId);
       document.getElementById("modalTeamName").textContent = formatTeamLabel(s);
       document.getElementById("modalTeamClass").textContent = `Class ${s.cls}`;
-      document.getElementById("modalTeamMeta").textContent = `${s.conf} • Record: ${rec.overall}${rec.conf ? ` (${rec.conf})` : ""} • ${s.city}, IN`;
+      document.getElementById("modalTeamMeta").textContent = `Record: ${rec.overall} • ${s.city}, IN`;
       document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
       document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
       document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#990000";
