@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-28T18:34:14.920488Z",
+  "last_updated": "2026-12-28T20:28:21.567303Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4413,
+  "count": 4414,
   "games": [
     {
       "date": "2026-11-23",
@@ -9302,6 +9302,14 @@
     },
     {
       "date": "2026-12-19",
+      "away": "Evansville Mater Dei",
+      "home": "Austin",
+      "time": "FINAL",
+      "result": "63-77",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "East Central",
       "home": "Batesville",
       "time": "FINAL",
@@ -9554,14 +9562,6 @@
       "home": "Evansville Central",
       "time": "FINAL",
       "result": "63-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "Austin",
-      "home": "Evansville Mater Dei",
-      "time": "FINAL",
-      "result": "77-63",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11473,7 +11473,7 @@
       "away": "Salem",
       "home": "Loogootee",
       "time": "FINAL",
-      "result": "36-28",
+      "result": "34-28",
       "tag": "Live Sync"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Randolph Southern",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Randolph Southern",
       "time": "FINAL",
-      "result": "89-33",
+      "result": "33-89",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -11753,6 +11753,14 @@
       "away": "Bethesda Christian",
       "home": "Believe Circle City",
       "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Loser Game 4",
+      "home": "Believe Circle City",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12118,6 +12126,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Delta",
+      "home": "Batesville",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "North Decatur",
       "home": "Beech Grove",
       "time": "12:00 PM",
@@ -12313,14 +12329,6 @@
       "away": "Guerin Catholic",
       "home": "Delta",
       "time": "2:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Batesville",
-      "home": "Delta",
-      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
