@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-28T16:39:30.267581Z",
+  "last_updated": "2026-12-28T18:34:14.920488Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4409,
+  "count": 4413,
   "games": [
     {
       "date": "2026-11-23",
@@ -9302,14 +9302,6 @@
     },
     {
       "date": "2026-12-19",
-      "away": "Evansville Mater Dei",
-      "home": "Austin",
-      "time": "FINAL",
-      "result": "63-77",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "East Central",
       "home": "Batesville",
       "time": "FINAL",
@@ -9562,6 +9554,14 @@
       "home": "Evansville Central",
       "time": "FINAL",
       "result": "63-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Austin",
+      "home": "Evansville Mater Dei",
+      "time": "FINAL",
+      "result": "77-63",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -11760,7 +11760,7 @@
       "date": "2026-12-28",
       "away": "Northwestern",
       "home": "Bellmont",
-      "time": "10:00 AM",
+      "time": "11:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -11854,6 +11854,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Indianapolis Metropolitan",
+      "home": "Faith Christian",
+      "time": "3:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "University",
       "home": "Faith Christian",
       "time": "9:00 AM",
@@ -11918,9 +11926,25 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Northwestern",
+      "home": "John Glenn",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Bellmont",
+      "home": "Kankakee Valley",
+      "time": "6:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
       "away": "John Glenn",
       "home": "Kankakee Valley",
-      "time": "11:30 AM",
+      "time": "12:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -11982,8 +12006,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -12027,6 +12051,14 @@
       "time": "5:10 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "University",
+      "home": "Speedway",
+      "time": "4:30 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-28",
@@ -12081,14 +12113,6 @@
       "away": "Guerin Catholic",
       "home": "Batesville",
       "time": "10:45 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Delta",
-      "home": "Batesville",
-      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12289,6 +12313,14 @@
       "away": "Guerin Catholic",
       "home": "Delta",
       "time": "2:15 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Batesville",
+      "home": "Delta",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },

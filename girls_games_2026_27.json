@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-28T16:39:38.540298Z",
+  "last_updated": "2026-12-28T18:34:23.576849Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4291,
+  "count": 4294,
   "games": [
     {
       "date": "2026-11-02",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -18494,14 +18494,6 @@
     },
     {
       "date": "2026-12-19",
-      "away": "Covington",
-      "home": "Attica",
-      "time": "FINAL",
-      "result": "47-40",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Switzerland County",
       "home": "Austin",
       "time": "FINAL",
@@ -18587,6 +18579,14 @@
       "time": "FINAL",
       "result": "69-32",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Attica",
+      "home": "Covington",
+      "time": "FINAL",
+      "result": "40-47",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19134,14 +19134,6 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Pioneer",
-      "home": "Attica",
-      "time": "FINAL",
-      "result": "56-31",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Purdue Englewood",
       "home": "Ben Davis",
       "time": "FINAL",
@@ -19190,18 +19182,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "49-45",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Winamac",
       "home": "Carroll (Flora)",
       "time": "FINAL",
       "result": "18-56",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Western Boone",
+      "home": "Carroll (Flora)",
+      "time": "FINAL",
+      "result": "49-45",
       "tag": "Live Sync"
     },
     {
@@ -19222,18 +19214,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Attica",
-      "home": "Delphi",
-      "time": "FINAL",
-      "result": "45-68",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Pioneer",
       "home": "Delphi",
       "time": "FINAL",
       "result": "24-49",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Attica",
+      "home": "Delphi",
+      "time": "FINAL",
+      "result": "45-68",
       "tag": "Live Sync"
     },
     {
@@ -19438,10 +19430,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -19490,6 +19482,14 @@
       "home": "Parke Heritage",
       "time": "FINAL",
       "result": "60-56",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Attica",
+      "home": "Pioneer",
+      "time": "FINAL",
+      "result": "31-56",
       "tag": "Neutral"
     },
     {
@@ -19550,10 +19550,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Western Boone",
+      "away": "Western Boone",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "32-52",
+      "result": "52-32",
       "tag": "Neutral"
     },
     {
@@ -19838,18 +19838,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "82-11",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "54-30",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -19859,6 +19851,14 @@
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "30-54",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20382,14 +20382,6 @@
     },
     {
       "date": "2026-12-23",
-      "away": "North Newton",
-      "home": "Attica",
-      "time": "FINAL",
-      "result": "33-43",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "New Albany",
       "home": "Beech Grove",
       "time": "FINAL",
@@ -20510,18 +20502,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "29-52",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Snider",
       "time": "FINAL",
       "result": "52-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
+      "time": "FINAL",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
@@ -20658,6 +20650,14 @@
       "home": "North Montgomery",
       "time": "FINAL",
       "result": "46-32",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Attica",
+      "home": "North Newton",
+      "time": "FINAL",
+      "result": "43-33",
       "tag": "Neutral"
     },
     {
@@ -20811,6 +20811,14 @@
       "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Bloomfield",
+      "home": "Cloverdale",
+      "time": "3:00 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-28",
@@ -20998,6 +21006,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Southwestern (Shelbyville)",
+      "home": "North Central (Farmersburg)",
+      "time": "1:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Union City",
       "home": "North Decatur",
       "time": "7:00 PM",
@@ -21081,6 +21097,14 @@
       "away": "Trinity Lutheran",
       "home": "Springs Valley",
       "time": "10:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Winner Game 2",
+      "home": "Trinity Lutheran",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21278,14 +21302,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21305,6 +21321,14 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22478,8 +22502,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -24230,19 +24254,19 @@
     },
     {
       "date": "2027-01-08",
+      "away": "Centerville",
+      "home": "Cambridge City Lincoln",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-08",
       "away": "Fort Wayne Dwenger",
       "home": "Carroll (Fort Wayne) 4A \u00a9",
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-08",
-      "away": "Cambridge City Lincoln",
-      "home": "Centerville",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
@@ -32910,7 +32934,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -32918,7 +32942,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
