@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T06:57:03.449182Z",
+  "last_updated": "2026-12-28T08:23:48.642030Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4408,
@@ -6542,14 +6542,6 @@
     },
     {
       "date": "2026-12-12",
-      "away": "Blackford",
-      "home": "Barr-Reeve",
-      "time": "FINAL",
-      "result": "48-73",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6563,6 +6555,14 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Barr-Reeve",
+      "home": "Blackford",
+      "time": "FINAL",
+      "result": "73-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11982,8 +11982,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -12662,19 +12662,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -17494,8 +17494,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wes-Del",
-      "home": "Wapahani",
+      "away": "Wapahani",
+      "home": "Wes-Del",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
