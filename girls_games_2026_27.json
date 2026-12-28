@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T01:56:20.192455Z",
+  "last_updated": "2026-12-28T03:45:47.054812Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4290,
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19190,18 +19190,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "18-56",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Western Boone",
       "home": "Carroll (Flora)",
       "time": "FINAL",
       "result": "49-45",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Winamac",
+      "home": "Carroll (Flora)",
+      "time": "FINAL",
+      "result": "18-56",
       "tag": "Live Sync"
     },
     {
@@ -19550,10 +19550,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Western Boone",
       "time": "FINAL",
-      "result": "52-32",
+      "result": "32-52",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "52-68",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Fort Wayne Northrop",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "52-29",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "FINAL",
-      "result": "37-46",
+      "result": "46-37",
       "tag": "Neutral"
     },
     {
