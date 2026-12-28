@@ -477,7 +477,6 @@
   <!-- APP JAVASCRIPT -->
   <script>
     const TOURNAMENT_HOSTS = {
-      // Completed / Early Season
       "chicago bloom": "chicagobloom",
       "byrd thanksgiving": "chicagobloom",
       "indianapolis riverside": "indianapolisriverside",
@@ -526,8 +525,6 @@
       "community ford": "bloomingtonsouth",
       "tecumseh classic": "tecumseh",
       "jrd classic": "tecumseh",
-
-      // Holiday Tournaments (Dec 26 - Dec 30)
       "rich south": "richsouthil",
       "big dipper": "richsouthil",
       "north daviess": "northdaviess",
@@ -571,7 +568,166 @@
       "plymouth tournament": "plymouth"
     };
 
-    const EVENT_OVERRIDES = [];
+    const EVENT_OVERRIDES = [
+      // Wabash Valley Classic (Terre Haute North)
+      {
+        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["terrehautenorth", "terrehautenorthvigo", "martinsville", "northview", "edgewood", "terrehautesouth", "terrehautesouthvigo", "westvigo", "greencastle", "caseywestfield", "sullivan", "shakamak", "bloomfield", "marshall", "parkeheritage", "northvermillion", "cloverdale", "southvermillion"],
+        venue: "terrehautenorth"
+      },
+      // Rich South Big Dipper (IL)
+      {
+        dates: ["2026-12-26", "2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["garywest", "garywestside", "whitneyyoung", "thornwood"],
+        venue: "richsouthil"
+      },
+      // Bethesda Christian (Bill Hawkins Classic)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["university", "faithchristian", "indianapolismetropolitan", "speedway", "believecirclecity", "bethesdachristian", "southmont", "irvingtonprep"],
+        venue: "bethesdachristian"
+      },
+      // BHRA Classic (Bismarck, IL)
+      {
+        dates: ["2026-12-28", "2026-12-29", "2026-12-30"],
+        teams: ["fountaincentral", "paris", "seeger", "providencecristorey", "georgetownridgefarm", "bhra"],
+        venue: "bismarckil"
+      },
+      // Clay City Classic
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["northputnam", "owenvalley", "covington", "claycity", "orleans", "newcastle"],
+        venue: "claycity"
+      },
+      // Jefferson County Invitational (Southwestern Hanover)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["henryville", "southwesternhanover", "christianacademy", "madison", "bedfordnorthlawrence", "columbuseast"],
+        venue: "southwesternhanover"
+      },
+      // Kankakee Valley (Kougar Holiday Classic)
+      {
+        dates: ["2026-12-28"],
+        teams: ["northwestern", "bellmont", "johnglenn", "kankakeevalley"],
+        venue: "kankakeevalley"
+      },
+      // Kokomo (Phil Cox Memorial)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["greenwood", "kokomo", "northridge", "merrillville", "newhaven", "lawrencenorth", "indianapolischatard", "brownsburg"],
+        venue: "kokomo"
+      },
+      // Miami County (Peru)
+      {
+        dates: ["2026-12-28", "2026-12-29"],
+        teams: ["maconaquah", "northmiami", "caston", "peru"],
+        venue: "peru"
+      },
+      // Eminence (Christmas at the Tank)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["crothersville", "rivertonparke", "horizonchristian", "legacychristian", "frankfort", "eminence"],
+        venue: "eminence"
+      },
+      // Fishers Holiday Hoops
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["griffith", "fishers", "chesterton", "evansvillenorth", "evansvillereitz", "lawrencecentral"],
+        venue: "fishers"
+      },
+      // Gibson County (Toyota Classic)
+      {
+        dates: ["2026-12-29"],
+        teams: ["southknox", "gibsonsouthern", "mcleancounty", "floydcentral"],
+        venue: "gibsonsouthern"
+      },
+      {
+        dates: ["2026-12-29"],
+        teams: ["austin", "woodmemorial", "evansvillecentral", "princeton"],
+        venue: "woodmemorial"
+      },
+      {
+        dates: ["2026-12-30"],
+        teams: ["southknox", "gibsonsouthern", "mcleancounty", "floydcentral", "austin", "woodmemorial", "evansvillecentral", "princeton"],
+        venue: "princeton"
+      },
+      // Goshen Classic
+      {
+        dates: ["2026-12-29"],
+        teams: ["hammondmorton", "goshen", "andrean", "westcentral"],
+        venue: "goshen"
+      },
+      // Grant 4 (Mississinewa)
+      {
+        dates: ["2026-12-29"],
+        teams: ["madisongrant", "mississinewa", "eastbrook", "oakhill"],
+        venue: "mississinewa"
+      },
+      // Homestead Tournament
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["hamiltonsoutheastern", "carrollfortwayne", "southbendstjoseph", "mountvernonfortville", "portage", "homestead", "zionsville", "penn"],
+        venue: "homestead"
+      },
+      // Huntington North Holiday Hoops
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["fortwaynedwenger", "huntingtonnorth", "columbiacity", "indianapolistindley", "eastchicagocentral", "southbendadams"],
+        venue: "huntingtonnorth"
+      },
+      // Jac-Cen-Del Classic
+      {
+        dates: ["2026-12-29"],
+        teams: ["lanesville", "hauser", "newwashington", "jaccendel"],
+        venue: "jaccendel"
+      },
+      // LaPorte Tournament
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["lowell", "laporte", "harrisonwestlafayette", "franklin", "marquettecatholic", "warsaw", "munster", "michigancity"],
+        venue: "laporte"
+      },
+      // Lawrenceburg (Ray Furney Holiday Classic)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["whiteland", "bloomingtonsouth", "plainfield", "centerville", "newpalestine", "lawrenceburg", "guerincatholic", "batesville", "fortwayneblackhawk", "hammondnoll", "delta", "silvercreek"],
+        venue: "lawrenceburg"
+      },
+      // Logansport Tournament
+      {
+        dates: ["2026-12-29"],
+        teams: ["crawfordsville", "logansport", "yorktown", "tricounty"],
+        venue: "logansport"
+      },
+      // Mitchell (Cement City Classic)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["charlestown", "northharrison", "rockcreekacademy", "mitchell", "perrymeridian", "sevenoaks"],
+        venue: "mitchell"
+      },
+      // North Central (Paul Loggan)
+      {
+        dates: ["2026-12-29", "2026-12-30"],
+        teams: ["jeffersonville", "pike", "evansvillematerdei", "northcentralindianapolis", "lakecentral", "evansvilleharrison", "munciecentral"],
+        venue: "northcentralindianapolis"
+      },
+      // Perry-Spencer (PSC Fiber Holiday Classic)
+      {
+        dates: ["2026-12-29"],
+        teams: ["corydoncentral", "perrycentral", "easternpekin", "tellcity"],
+        venue: "tellcity"
+      },
+      {
+        dates: ["2026-12-29"],
+        teams: ["hancockcounty", "southspencer", "boonville", "heritagehills"],
+        venue: "heritagehills"
+      },
+      {
+        dates: ["2026-12-30"],
+        teams: ["corydoncentral", "perrycentral", "easternpekin", "tellcity", "hancockcounty", "southspencer", "boonville", "heritagehills"],
+        venue: "southspencer"
+      }
+    ];
 
     const SCHOOLS = {
       cascade: { id: "cascade", name: "Cascade", cls: "2A", rank: null, isRanked: false, record: "—", conf: "Monon Athletic", city: "Clayton", lat: 39.6650, lng: -86.5600, gym: "Cascade High School Gymnasium", address: "6565 S County Rd 200 W, Clayton, IN 46118" }
@@ -582,6 +738,7 @@
       hinkle: { name: "Hinkle Fieldhouse", city: "Indianapolis", lat: 39.84360, lng: -86.16743, address: "510 W 49th St, Indianapolis, IN 46208" },
       newcastle: { name: "New Castle Fieldhouse", city: "New Castle", lat: 39.91130, lng: -85.37720, address: "801 Parkview Dr, New Castle, IN 47362" },
       hoosiergym: { name: "Historic Hoosier Gym", city: "Knightstown", lat: 39.79910, lng: -85.52620, address: "355 N Washington St, Knightstown, IN 46148" },
+      terrehautenorth: { name: "Terre Haute North Vigo High School", city: "Terre Haute, IN", lat: 39.51210, lng: -87.35960, address: "3434 Maple Ave, Terre Haute, IN 47804" },
       gracecollege: { name: "Grace College (MOCC)", city: "Winona Lake, IN", lat: 41.2248, lng: -85.8229, address: "100 Publishers Dr, Winona Lake, IN 46590" },
       chicagobloom: { name: "Bloom High School", city: "Chicago Heights, IL", lat: 41.5092, lng: -87.6384, address: "101 W 10th St, Chicago Heights, IL 60411" },
       richsouthil: { name: "Rich Township High School", city: "Richton Park, IL", lat: 41.4842, lng: -87.7176, address: "5000 Sauk Trail, Richton Park, IL 60471" },
