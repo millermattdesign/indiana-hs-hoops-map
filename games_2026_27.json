@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T14:43:24.730104Z",
+  "last_updated": "2026-12-28T15:38:28.745300Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4409,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -6542,14 +6542,6 @@
     },
     {
       "date": "2026-12-12",
-      "away": "Blackford",
-      "home": "Barr-Reeve",
-      "time": "FINAL",
-      "result": "48-73",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-12",
       "away": "Hamilton Heights",
       "home": "Benton Central 2A \u00a9",
       "time": "FINAL",
@@ -6563,6 +6555,14 @@
       "time": "FINAL",
       "result": "71-32",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-12",
+      "away": "Barr-Reeve",
+      "home": "Blackford",
+      "time": "FINAL",
+      "result": "73-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-12",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -12224,7 +12224,7 @@
       "date": "2026-12-29",
       "away": "Evansville North",
       "home": "Chesterton",
-      "time": "10:45 AM",
+      "time": "11:45 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12232,7 +12232,7 @@
       "date": "2026-12-29",
       "away": "Lawrence Central",
       "home": "Chesterton",
-      "time": "5:45 PM",
+      "time": "6:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12344,7 +12344,7 @@
       "date": "2026-12-29",
       "away": "Lawrence Central",
       "home": "Evansville North",
-      "time": "2:15 PM",
+      "time": "3:15 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12352,7 +12352,7 @@
       "date": "2026-12-29",
       "away": "Griffith",
       "home": "Evansville Reitz",
-      "time": "12:30 PM",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12360,7 +12360,7 @@
       "date": "2026-12-29",
       "away": "Evansville Reitz",
       "home": "Fishers",
-      "time": "4:00 PM",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12368,7 +12368,7 @@
       "date": "2026-12-29",
       "away": "Griffith",
       "home": "Fishers",
-      "time": "9:00 AM",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12750,17 +12750,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
+      "away": "Seven Oaks",
       "home": "Mitchell",
-      "time": "1:30 PM",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
+      "away": "Rock Creek Academy",
       "home": "Mitchell",
-      "time": "7:30 PM",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12870,17 +12870,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Rock Creek Academy",
-      "time": "4:30 PM",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
-      "time": "3:30 PM",
+      "away": "Rock Creek Academy",
+      "home": "Seven Oaks",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
