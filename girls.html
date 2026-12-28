@@ -24,13 +24,13 @@
         extend: {
           colors: {
             hoosier: {
-              crimson: '#990000',
-              dark: '#7A0000',
-              cream: '#FBF9F4',
-              parchment: '#F3EFE6',
-              navy: '#1E3A8A',
+              crimson: '#002D62',
+              dark: '#001D40',
+              cream: '#F6F8FB',
+              parchment: '#EBF0F7',
+              navy: '#002D62',
               green: '#166534',
-              gold: '#FBBF24',
+              gold: '#FDBB30',
               slate: '#1E293B'
             }
           },
@@ -45,13 +45,13 @@
 
   <style>
     body {
-      background-color: #FBF9F4;
+      background-color: #F6F8FB;
       color: #1E293B;
       font-family: 'Inter', sans-serif;
     }
 
     .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
-    .custom-scroll::-webkit-scrollbar-track { background: #F3EFE6; border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar-track { background: #EBF0F7; border-radius: 9999px; }
     .custom-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
     .custom-scroll::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
 
@@ -67,7 +67,7 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
-      filter: drop-shadow(0 3px 6px rgba(153, 0, 0, 0.4));
+      filter: drop-shadow(0 3px 6px rgba(0, 45, 98, 0.45));
     }
     .logo-pin-marker:hover {
       transform: scale(1.18);
@@ -81,8 +81,8 @@
       width: 15px;
       height: 15px;
       border-radius: 9999px;
-      background: #FBBF24;
-      color: #7A0000;
+      background: #FDBB30;
+      color: #002D62;
       border: 1.5px solid #FFFFFF;
       display: flex;
       align-items: center;
@@ -100,7 +100,7 @@
       justify-content: center;
       border-radius: 9999px;
       border: 2.5px solid #FFFFFF;
-      box-shadow: 0 3px 10px rgba(153, 0, 0, 0.35);
+      box-shadow: 0 3px 10px rgba(0, 45, 98, 0.4);
       color: #FFFFFF;
       font-family: 'Oswald', sans-serif;
       font-weight: 700;
@@ -108,11 +108,11 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
     .gym-marker.tourney-pin {
-      background: linear-gradient(135deg, #990000, #B91C1C) !important;
-      border: 2.5px solid #FBBF24;
+      background: linear-gradient(135deg, #002D62, #00468B) !important;
+      border: 2.5px solid #FDBB30;
       border-radius: 8px;
       transform: rotate(45deg);
-      box-shadow: 0 4px 14px rgba(153, 0, 0, 0.45);
+      box-shadow: 0 4px 14px rgba(0, 45, 98, 0.45);
     }
     .gym-marker.tourney-pin .pin-inner {
       transform: rotate(-45deg);
@@ -146,11 +146,11 @@
         <div>
           <div class="flex flex-wrap items-center gap-2">
             <h1 class="font-display text-2xl sm:text-3xl font-bold tracking-wide leading-none">INDIANA HIGH SCHOOL HOOPS MAP</h1>
-            <span class="bg-amber-400 text-slate-900 font-display text-xs sm:text-sm font-bold tracking-wider px-2.5 py-0.5 rounded-full uppercase shadow-xs">
+            <span class="bg-amber-400 text-[#002D62] font-display text-xs sm:text-sm font-bold tracking-wider px-2.5 py-0.5 rounded-full uppercase shadow-xs">
               Girls Basketball
             </span>
           </div>
-          <p class="text-[11px] sm:text-xs text-amber-100 mt-0.5">2026-27 Indiana High School Girls Basketball • Daily Venue &amp; Schedule Explorer</p>
+          <p class="text-[11px] sm:text-xs text-amber-200 mt-0.5">2026-27 Indiana High School Girls Basketball • Daily Venue &amp; Schedule Explorer</p>
         </div>
       </div>
 
@@ -165,7 +165,7 @@
              class="px-2.5 py-1 rounded-md text-white/90 hover:text-white hover:bg-white/10 font-semibold transition">
             Boys
           </a>
-          <span class="px-2.5 py-1 rounded-md bg-amber-400 text-slate-900 font-bold shadow-xs">
+          <span class="px-2.5 py-1 rounded-md bg-amber-400 text-[#002D62] font-bold shadow-xs">
             Girls
           </span>
         </div>
@@ -179,7 +179,7 @@
           Team Schedules ↗
         </a>
         <button id="openDataModalBtn" type="button"
-                class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold px-3 py-1.5 rounded-lg shadow-sm transition cursor-pointer">
+                class="bg-amber-400 hover:bg-amber-300 text-[#002D62] font-bold px-3 py-1.5 rounded-lg shadow-sm transition cursor-pointer">
           About
         </button>
       </div>
@@ -211,14 +211,14 @@
   <!-- STARTUP DISCLAIMER MODAL -->
   <div id="disclaimerModal" class="fixed inset-0 z-[55] flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs">
     <div class="bg-white rounded-2xl shadow-2xl border-2 border-amber-400 max-w-md w-full overflow-hidden">
-      <div class="bg-amber-400 text-slate-900 px-5 py-3.5 flex items-center justify-between gap-2">
+      <div class="bg-amber-400 text-[#002D62] px-5 py-3.5 flex items-center justify-between gap-2">
         <div class="flex items-center gap-2">
           <span class="text-lg leading-none">⚠️</span>
           <h2 class="font-display text-lg font-bold tracking-wide">Heads Up — AI &amp; Schedule Disclaimer</h2>
         </div>
         <button id="closeDisclaimerModalBtn" type="button" aria-label="Close disclaimer"
                 onclick="document.getElementById('disclaimerModal').classList.add('hidden')"
-                class="text-slate-900 hover:bg-amber-500/30 p-1 rounded-lg transition cursor-pointer">
+                class="text-[#002D62] hover:bg-amber-500/30 p-1 rounded-lg transition cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
@@ -295,7 +295,7 @@
             Loading...
           </span>
           <span id="selectedDateCountBadge"
-                class="px-2.5 py-0.5 rounded-full bg-amber-100 text-hoosier-dark border border-amber-400 text-xs font-bold">
+                class="px-2.5 py-0.5 rounded-full bg-amber-100 text-[#002D62] border border-amber-400 text-xs font-bold">
             0 Games
           </span>
         </div>
@@ -728,7 +728,7 @@
       fortwaynenorthside: { name: "North Side High School", city: "Fort Wayne, IN", lat: 41.0931, lng: -85.1325, address: "475 E State Blvd, Fort Wayne, IN 46805" }
     };
 
-    const CLASS_COLORS = { "4A": "#990000", "3A": "#1E3A8A", "2A": "#166534", "1A": "#B45309", "—": "#475569" };
+    const CLASS_COLORS = { "4A": "#002D62", "3A": "#1E3A8A", "2A": "#166534", "1A": "#B45309", "—": "#475569" };
 
     const SEASON_MONTHS = [
       { key: "2026-11", label: "Nov 2026", year: 2026, month: 10 },
@@ -1016,7 +1016,7 @@
               : "bg-white hover:bg-stone-50 text-stone-400 border-stone-200"
         } ${isToday && !isSelected ? "ring-2 ring-hoosier-crimson ring-inset" : ""}`;
 
-        cell.innerHTML = `<span class="text-xs leading-none">${d}</span>${count > 0 ? `<span class="mt-0.5 text-[9px] font-bold px-1.5 rounded-full leading-tight bg-amber-400 text-slate-900">${count}</span>` : ""}`;
+        cell.innerHTML = `<span class="text-xs leading-none">${d}</span>${count > 0 ? `<span class="mt-0.5 text-[9px] font-bold px-1.5 rounded-full leading-tight bg-amber-400 text-[#002D62]">${count}</span>` : ""}`;
         cell.addEventListener("click", () => {
           selectedDate = dateStr;
           document.getElementById("nativeDatePicker").value = dateStr;
@@ -1061,7 +1061,7 @@
       document.getElementById("statsSummary").innerHTML = `
         <span class="text-white">Total: ${games.length}</span>
         <span class="text-emerald-300">Mapped: ${sb.mapped}</span>
-        <span class="text-red-200">4A: ${sb["4A"]}</span>
+        <span class="text-sky-200">4A: ${sb["4A"]}</span>
         <span class="text-sky-300">3A: ${sb["3A"]}</span>
         <span class="text-emerald-300">2A: ${sb["2A"]}</span>
         <span class="text-amber-300">1A: ${sb["1A"]}</span>
@@ -1103,12 +1103,12 @@
 
       pinGroups.forEach(group => {
         const count = group.games.length;
-        const pinColor = "#990000";
+        const pinColor = "#002D62";
         const icon = L.divIcon({
           className: "",
           html: group.isTourney
             ? `<div class="gym-marker tourney-pin" style="width:32px;height:32px;"><span class="pin-inner">${count > 1 ? count : "🏆"}</span></div>`
-            : `<div class="logo-pin-marker" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${count > 1 ? `<span class="top-badge" style="background:#990000;color:#FBBF24;font-weight:700;">${count}</span>` : ""}</div>`,
+            : `<div class="logo-pin-marker" style="width:34px;height:40px;"><img src="logo.png" alt="Game Pin" />${count > 1 ? `<span class="top-badge" style="background:#002D62;color:#FDBB30;font-weight:700;">${count}</span>` : ""}</div>`,
           iconSize: group.isTourney ? [32, 32] : [34, 40],
           iconAnchor: group.isTourney ? [16, 16] : [17, 39],
           popupAnchor: group.isTourney ? [0, -18] : [0, -36]
@@ -1178,7 +1178,7 @@
             <div class="flex items-center justify-between gap-2 mb-2">
               <div class="flex items-center gap-1.5 flex-wrap">
                 <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border bg-stone-100 text-stone-700 border-stone-200">${matchupLabel}</span>
-                ${isTourney ? `<span class="text-[10px] font-bold bg-amber-100 text-hoosier-dark border border-amber-400 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
+                ${isTourney ? `<span class="text-[10px] font-bold bg-amber-100 text-[#002D62] border border-amber-400 px-1.5 py-0.5 rounded-full">🏆 Neutral</span>` : ""}
                 ${!hasPin ? `<span class="text-[10px] font-semibold bg-stone-100 text-stone-500 border border-stone-200 px-1.5 py-0.5 rounded-full">Pin pending</span>` : ""}
               </div>
               <span class="text-xs font-bold ${g.result ? "text-emerald-700" : "text-hoosier-crimson"} shrink-0">${g.result ? "FINAL" : g.time}</span>
@@ -1233,7 +1233,7 @@
       document.getElementById("modalTeamMeta").textContent = `Record: ${rec.overall} • ${s.city}, IN`;
       document.getElementById("modalGymInfo").textContent = `${s.gym} (${s.address})`;
       document.getElementById("modalDirectionsLink").href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.gym + ", " + s.address)}`;
-      document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#990000";
+      document.getElementById("teamModalHeader").style.backgroundColor = CLASS_COLORS[s.cls] || "#002D62";
 
       const teamGames = GAMES.filter(g => g.home === teamId || g.away === teamId).sort((a, b) => a.date.localeCompare(b.date));
       const tbody = document.getElementById("modalScheduleBody");
