@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T21:09:14.828925Z",
+  "last_updated": "2026-12-29T22:01:54.052514Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4458,
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -15094,8 +15094,8 @@
     },
     {
       "date": "2027-01-07",
-      "away": "Cambridge City Lincoln",
-      "home": "Centerville",
+      "away": "Centerville",
+      "home": "Cambridge City Lincoln",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
