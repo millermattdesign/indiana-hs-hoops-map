@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29T17:14:32.060622Z",
+  "last_updated": "2026-12-29T19:25:32.212371Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4441,
+  "count": 4456,
   "games": [
     {
       "date": "2026-11-23",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -12254,6 +12254,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Northridge",
+      "home": "Brownsburg",
+      "time": "7:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Fort Wayne North",
       "home": "Career Academy",
       "time": "11:30 AM",
@@ -12350,6 +12358,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Lewis Cass",
+      "home": "Christel House",
+      "time": "5:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Owen Valley",
       "home": "Clay City",
       "time": "5:30 PM",
@@ -12393,6 +12409,14 @@
       "away": "Orleans",
       "home": "Covington",
       "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Tri-County",
+      "home": "Crawfordsville",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12449,6 +12473,22 @@
       "away": "Oak Hill",
       "home": "Eastbrook",
       "time": "11:45 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Madison-Grant",
+      "home": "Eastbrook",
+      "time": "6:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "South Central (Elizabeth)",
+      "home": "Eastern Greene",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12670,6 +12710,22 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Lawrence North",
+      "home": "Greenwood",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Loser Game 2",
+      "home": "Hammond Morton",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Whiteland",
       "home": "Hammond Noll",
       "time": "11:30 AM",
@@ -12846,19 +12902,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -12899,6 +12955,22 @@
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Yorktown",
+      "home": "Logansport",
+      "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Loser Game 2",
+      "home": "Lowell",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -12950,9 +13022,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Mitchell",
-      "time": "1:30 PM",
+      "away": "Oak Hill",
+      "home": "Mississinewa",
+      "time": "8:15 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -12961,6 +13033,14 @@
       "away": "Seven Oaks",
       "home": "Mitchell",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Rock Creek Academy",
+      "home": "Mitchell",
+      "time": "1:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -13094,9 +13174,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Rock Creek Academy",
-      "time": "4:30 PM",
+      "away": "Trinity Academy",
+      "home": "Rochester",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13105,6 +13185,14 @@
       "away": "Georgetown-RidgeFarm (Ill.)",
       "home": "Seeger",
       "time": "3:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Rock Creek Academy",
+      "home": "Seven Oaks",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13126,6 +13214,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Benton Central",
+      "home": "Sheridan",
+      "time": "5:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lewis Cass",
       "home": "Sheridan",
       "time": "12:00 PM",
@@ -13134,9 +13230,25 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Loser Game 2",
+      "home": "South Knox",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Hancock County (Ky.)",
       "home": "South Spencer",
       "time": "10:00 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Winner Game 6",
+      "home": "South Spencer",
+      "time": "7:15 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13193,6 +13305,14 @@
       "away": "Eastern Greene",
       "home": "Switzerland County",
       "time": "9:30 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Franklin County",
+      "home": "Switzerland County",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -17742,8 +17862,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wes-Del",
-      "home": "Wapahani",
+      "away": "Wapahani",
+      "home": "Wes-Del",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -29542,7 +29662,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -29550,7 +29670,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
