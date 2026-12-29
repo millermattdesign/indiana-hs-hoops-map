@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29T22:58:14.509459Z",
+  "last_updated": "2026-12-29T23:28:35.718647Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4342,
+  "count": 4346,
   "games": [
     {
       "date": "2026-11-02",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -21190,6 +21190,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Winner Game 4",
+      "home": "Blackford",
+      "time": "7:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Chesterton",
       "home": "Bloomington North",
       "time": "11:00 AM",
@@ -21198,9 +21206,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Loser Game 8",
+      "away": "Lafayette Jeff",
       "home": "Bloomington North",
       "time": "2:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Penn",
+      "home": "Bloomington South",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21270,7 +21286,7 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Winner Game 8",
+      "away": "Fountain Central",
       "home": "Chesterton",
       "time": "1:00 PM",
       "result": null,
@@ -21446,14 +21462,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21478,6 +21486,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Providence",
       "home": "Evansville Reitz",
       "time": "4:30 PM",
@@ -21494,6 +21510,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Mishawaka Marian",
+      "home": "Fishers",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Penn",
       "home": "Floyd Central",
       "time": "12:00 PM",
@@ -21502,7 +21526,7 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Loser Game 3",
+      "away": "Indianapolis Cathedral",
       "home": "Floyd Central",
       "time": "4:00 PM",
       "result": null,
@@ -21537,6 +21561,14 @@
       "away": "Southmont",
       "home": "Franklin Central",
       "time": "11:00 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Loser Game 4",
+      "home": "Franklin County",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21734,14 +21766,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Winner Game 6",
-      "home": "Mishawaka Marian",
-      "time": "5:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Loser Game 7",
       "home": "Mount Vernon (Fortville)",
       "time": "6:00 PM",
@@ -21854,14 +21878,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Winner Game 3",
-      "home": "Penn",
-      "time": "4:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "South Central (Elizabeth)",
       "home": "Perry Central",
       "time": "3:00 PM",
@@ -21894,9 +21910,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
-      "time": "9:00 AM",
+      "away": "Princeton",
+      "home": "Providence",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21907,6 +21923,14 @@
       "time": "6:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Whiteland",
+      "home": "Rushville",
+      "time": "7:45 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -21969,6 +21993,14 @@
       "away": "Mishawaka Marian",
       "home": "Twin Lakes",
       "time": "12:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Munster",
+      "home": "Twin Lakes",
+      "time": "3:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -22878,8 +22910,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"

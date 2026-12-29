@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29T22:58:10.278026Z",
+  "last_updated": "2026-12-29T23:28:27.100065Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4458,
+  "count": 4465,
   "games": [
     {
       "date": "2026-11-23",
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "South Bend St. Joseph",
-      "home": "Silver Creek",
-      "time": "FINAL",
-      "result": "64-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Silver Creek",
+      "home": "South Bend St. Joseph",
+      "time": "FINAL",
+      "result": "76-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "FINAL",
-      "result": "55-61",
+      "result": "61-55",
       "tag": "Neutral"
     },
     {
@@ -12678,6 +12678,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Lowell",
+      "home": "Franklin",
+      "time": "6:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "South Central (Elizabeth)",
       "home": "Franklin County",
       "time": "11:00 AM",
@@ -12691,6 +12699,14 @@
       "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Floyd Central",
+      "home": "Gibson Southern",
+      "time": "8:30 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-29",
@@ -12806,6 +12822,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "NorthWood",
+      "home": "Hobart",
+      "time": "6:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Portage",
       "home": "Homestead",
       "time": "6:00 PM",
@@ -12902,6 +12926,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Springs Valley",
+      "home": "Jennings County",
+      "time": "6:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Valparaiso",
       "home": "KIPP Indy Legacy",
       "time": "10:30 AM",
@@ -12990,17 +13022,17 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Loser Game 2",
-      "home": "Lowell",
-      "time": "5:30 PM",
+      "away": "Warsaw",
+      "home": "Marquette Catholic",
+      "time": "1:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Warsaw",
+      "away": "Michigan City",
       "home": "Marquette Catholic",
-      "time": "1:00 PM",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13126,6 +13158,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Western",
+      "home": "Northeastern",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "River Forest",
       "home": "NorthWood",
       "time": "4:15 PM",
@@ -13137,6 +13177,14 @@
       "away": "Union (Modoc)",
       "home": "Oregon-Davis",
       "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Connersville Christian",
+      "home": "Oregon-Davis",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13254,7 +13302,7 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Loser Game 2",
+      "away": "McLean County (Ky.)",
       "home": "South Knox",
       "time": "7:00 PM",
       "result": null,
@@ -13377,6 +13425,14 @@
       "away": "Indian Creek",
       "home": "Trinity Lutheran",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Union (Modoc)",
+      "home": "Union County",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
