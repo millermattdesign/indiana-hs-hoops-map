@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T09:19:42.291478Z",
+  "last_updated": "2026-12-29T10:16:40.770142Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4318,
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -19838,18 +19838,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "FINAL",
-      "result": "82-11",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Northrop",
       "time": "FINAL",
       "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -21374,6 +21374,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Evansville Memorial",
+      "home": "Evansville Harrison",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "5:30 PM",
@@ -21393,14 +21401,6 @@
       "away": "North Knox",
       "home": "Evansville Memorial",
       "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Evansville Harrison",
-      "home": "Evansville Memorial",
-      "time": "2:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21718,9 +21718,9 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Princeton",
-      "home": "Providence",
-      "time": "10:00 AM",
+      "away": "Providence",
+      "home": "Princeton",
+      "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -24438,19 +24438,19 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Centerville",
-      "home": "Cambridge City Lincoln",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Fort Wayne Dwenger",
       "home": "Carroll (Fort Wayne) 4A \u00a9",
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Cambridge City Lincoln",
+      "home": "Centerville",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
@@ -26670,19 +26670,19 @@
     },
     {
       "date": "2027-01-12",
-      "away": "Wes-Del",
-      "home": "Wapahani",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-12",
       "away": "Columbia City",
       "home": "Wawasee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-12",
+      "away": "Wapahani",
+      "home": "Wes-Del",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-12",
