@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T14:19:56.828325Z",
+  "last_updated": "2026-12-29T15:14:21.991456Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4441,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -12758,14 +12758,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Irvington Prep",
-      "home": "Indianapolis Metropolitan",
-      "time": "4:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Phalen Academy",
       "home": "Indianapolis Scecina",
       "time": "9:00 AM",
@@ -12785,6 +12777,14 @@
       "away": "Phalen Academy",
       "home": "Indianapolis Washington",
       "time": "1:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Indianapolis Metropolitan",
+      "home": "Irvington Prep",
+      "time": "4:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -29534,14 +29534,6 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
-      "home": "PAAC Crossover",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-12",
       "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
@@ -29551,6 +29543,14 @@
     {
       "date": "2027-02-12",
       "away": "Indianapolis Shortridge",
+      "home": "PAAC Crossover",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-02-12",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
