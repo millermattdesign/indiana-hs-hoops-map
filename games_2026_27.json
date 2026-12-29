@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T23:59:37.093608Z",
+  "last_updated": "2026-12-29T01:18:08.771407Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4417,
@@ -3694,14 +3694,6 @@
     },
     {
       "date": "2026-12-04",
-      "away": "West Lafayette",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "70-33",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-04",
       "away": "Southridge",
       "home": "Washington 3A \u00a9",
       "time": "FINAL",
@@ -3715,6 +3707,14 @@
       "time": "FINAL",
       "result": "51-68",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-04",
+      "away": "Twin Lakes",
+      "home": "West Lafayette",
+      "time": "FINAL",
+      "result": "33-70",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-04",
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11814,6 +11814,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "3:20 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "12:30 PM",
@@ -11833,14 +11841,6 @@
       "away": "Parke Heritage",
       "home": "Cloverdale",
       "time": "8:30 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "3:20 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -12038,8 +12038,8 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
