@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T14:41:29.433351Z",
+  "last_updated": "2026-12-30T15:38:02.848950Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4523,
+  "count": 4526,
   "games": [
     {
       "date": "2026-11-23",
@@ -10678,18 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -10699,6 +10691,14 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -13038,6 +13038,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Michigan City",
+      "home": "Marquette Catholic",
+      "time": "FINAL",
+      "result": "54-67",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13058,14 +13066,6 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Marquette Catholic",
-      "home": "Michigan City",
-      "time": "FINAL",
-      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -13384,8 +13384,8 @@
       "date": "2026-12-29",
       "away": "Franklin County",
       "home": "Switzerland County",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "67-32",
       "tag": "Live Sync"
     },
     {
@@ -13686,8 +13686,8 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville North",
-      "home": "Evansville Reitz",
+      "away": "Evansville Reitz",
+      "home": "Evansville North",
       "time": "3:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13699,6 +13699,14 @@
       "time": "5:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Monroe Central",
+      "home": "Forest Park",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -13742,6 +13750,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Jennings County",
+      "home": "Franklin County",
+      "time": "1:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Kenwood (Ill.)",
       "home": "Gary West",
       "time": "9:00 AM",
@@ -13755,6 +13771,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Providence",
+      "home": "Greensburg",
+      "time": "5:45 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -13841,14 +13865,6 @@
       "away": "Valparaiso",
       "home": "Indianapolis Scecina",
       "time": "11:00 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Winner Game 5",
-      "home": "Jennings County",
-      "time": "1:45 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -14046,11 +14062,11 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 5",
-      "home": "Springs Valley",
-      "time": "12:00 PM",
+      "away": "South Ripley",
+      "home": "Southridge",
+      "time": "7:30 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-30",
@@ -14059,6 +14075,14 @@
       "time": "6:30 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Springs Valley",
+      "home": "Switzerland County",
+      "time": "12:00 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2026-12-30",
@@ -30198,7 +30222,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30206,7 +30230,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
