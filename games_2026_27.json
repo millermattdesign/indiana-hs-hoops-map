@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T04:44:35.676289Z",
+  "last_updated": "2026-12-30T05:42:40.104268Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4508,
+  "count": 4523,
   "games": [
     {
       "date": "2026-11-23",
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -13534,6 +13534,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Bloomington South",
+      "home": "Batesville",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "West Creek (Tenn.)",
       "home": "Beech Grove",
       "time": "9:30 AM",
@@ -13598,9 +13606,41 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Fort Wayne Dwenger",
+      "home": "Columbia City",
+      "time": "3:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Heritage Hills",
       "home": "Corydon Central",
       "time": "4:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Eminence",
+      "home": "Crothersville",
+      "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Hammond Noll",
+      "home": "Delta",
+      "time": "10:00 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Indianapolis Tindley",
+      "home": "East Chicago Central",
+      "time": "11:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13646,6 +13686,30 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Evansville Reitz",
+      "home": "Evansville North",
+      "time": "3:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Chesterton",
+      "home": "Fishers",
+      "time": "5:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "New Palestine",
+      "home": "Fort Wayne Blackhawk",
+      "time": "11:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Mishawaka Marian",
       "home": "Fort Wayne North",
       "time": "11:30 AM",
@@ -13657,6 +13721,14 @@
       "away": "Southport",
       "home": "Fort Wayne Snider",
       "time": "9:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Legacy Christian",
+      "home": "Frankfort",
+      "time": "10:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13694,6 +13766,22 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Lawrence Central",
+      "home": "Griffith",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Whiteland",
+      "home": "Guerin Catholic",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Mount Vernon (Fortville)",
       "home": "Hamilton Southeastern",
       "time": "10:00 AM",
@@ -13721,6 +13809,22 @@
       "away": "Penn",
       "home": "Homestead",
       "time": "11:30 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Riverton Parke",
+      "home": "Horizon Christian",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "South Bend Adams",
+      "home": "Huntington North",
+      "time": "1:45 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -13782,8 +13886,16 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Michigan City",
-      "home": "Lowell",
+      "away": "Centerville",
+      "home": "Lawrenceburg",
+      "time": "8:30 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Lowell",
+      "home": "Michigan City",
       "time": "1:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13865,6 +13977,14 @@
       "away": "Rochester",
       "home": "NorthWood",
       "time": "4:15 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Silver Creek",
+      "home": "Plainfield",
+      "time": "11:30 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -14302,19 +14422,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Tri-West",
-      "home": "Norwell",
-      "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Pendleton Heights",
       "home": "Norwell",
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Tri-West",
+      "home": "Norwell",
+      "time": "4:15 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
