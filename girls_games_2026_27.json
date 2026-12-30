@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:48:27.023513Z",
+  "last_updated": "2026-12-30T14:41:34.787760Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4366,
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -21478,14 +21478,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "FINAL",
-      "result": "56-38",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21506,6 +21498,14 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -23070,8 +23070,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -33510,7 +33510,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33518,7 +33518,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,

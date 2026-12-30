@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:48:21.844069Z",
+  "last_updated": "2026-12-30T14:41:29.433351Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4523,
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -11814,6 +11814,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "FINAL",
+      "result": "38-22",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "FINAL",
@@ -11834,14 +11842,6 @@
       "home": "Cloverdale",
       "time": "FINAL",
       "result": "52-54",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "FINAL",
-      "result": "22-38",
       "tag": "Neutral"
     },
     {
@@ -13038,14 +13038,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Michigan City",
-      "home": "Marquette Catholic",
-      "time": "FINAL",
-      "result": "54-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13066,6 +13058,14 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Marquette Catholic",
+      "home": "Michigan City",
+      "time": "FINAL",
+      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -13742,9 +13742,9 @@
     },
     {
       "date": "2026-12-30",
-      "away": "TBA",
+      "away": "Kenwood (Ill.)",
       "home": "Gary West",
-      "time": "TBD",
+      "time": "9:00 AM",
       "result": null,
       "tag": "Neutral"
     },
