@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T20:31:49.936021Z",
+  "last_updated": "2026-12-30T21:28:58.979330Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4544,
+  "count": 4549,
   "games": [
     {
       "date": "2026-11-23",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "FINAL",
-      "result": "39-70",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "FINAL",
+      "result": "70-39",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13094,18 +13094,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Mitchell",
-      "time": "FINAL",
-      "result": "29-54",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Seven Oaks",
       "home": "Mitchell",
       "time": "FINAL",
       "result": "27-62",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Rock Creek Academy",
+      "home": "Mitchell",
+      "time": "FINAL",
+      "result": "29-54",
       "tag": "Live Sync"
     },
     {
@@ -13262,18 +13262,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Rock Creek Academy",
-      "time": "FINAL",
-      "result": "44-56",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Georgetown-RidgeFarm (Ill.)",
       "home": "Seeger",
       "time": "FINAL",
       "result": "34-81",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Rock Creek Academy",
+      "home": "Seven Oaks",
+      "time": "FINAL",
+      "result": "56-44",
       "tag": "Neutral"
     },
     {
@@ -13542,6 +13542,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "New Palestine",
+      "home": "Batesville",
+      "time": "5:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "West Creek (Tenn.)",
       "home": "Beech Grove",
       "time": "9:30 AM",
@@ -13558,8 +13566,16 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 20",
+      "away": "Indianapolis Scecina",
       "home": "Bloomington North",
+      "time": "5:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Fort Wayne Blackhawk",
+      "home": "Bloomington South",
       "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13718,8 +13734,8 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville North",
-      "home": "Evansville Reitz",
+      "away": "Evansville Reitz",
+      "home": "Evansville North",
       "time": "3:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13745,14 +13761,6 @@
       "away": "New Palestine",
       "home": "Fort Wayne Blackhawk",
       "time": "11:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Loser Game 18",
-      "home": "Fort Wayne Blackhawk",
-      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13862,6 +13870,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Silver Creek",
+      "home": "Guerin Catholic",
+      "time": "8:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Mount Vernon (Fortville)",
       "home": "Hamilton Southeastern",
       "time": "10:00 AM",
@@ -13878,7 +13894,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 8",
+      "away": "Munster",
       "home": "Harrison (West Lafayette)",
       "time": "8:00 PM",
       "result": null,
@@ -13886,7 +13902,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 8",
+      "away": "Lafayette Jeff",
       "home": "Highland",
       "time": "6:45 PM",
       "result": null,
@@ -13915,6 +13931,14 @@
       "time": "11:30 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Loser Game 8",
+      "home": "Horizon Christian",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -13977,6 +14001,14 @@
       "away": "Harrison (West Lafayette)",
       "home": "LaPorte",
       "time": "11:00 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Warsaw",
+      "home": "LaPorte",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -14046,14 +14078,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 18",
-      "home": "New Palestine",
-      "time": "5:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Lake Central",
       "home": "North Central (Indianapolis)",
       "time": "12:30 PM",
@@ -14118,7 +14142,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 17",
+      "away": "Whiteland",
       "home": "Plainfield",
       "time": "6:30 PM",
       "result": null,
@@ -14166,17 +14190,25 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Paris (Ill.)",
-      "home": "Seeger",
-      "time": "5:00 PM",
+      "away": "Valparaiso",
+      "home": "Richmond",
+      "time": "2:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Winner Game 8",
+      "home": "Riverton Parke",
+      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 17",
-      "home": "Silver Creek",
-      "time": "8:00 PM",
+      "away": "Paris (Ill.)",
+      "home": "Seeger",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -14265,6 +14297,14 @@
       "away": "Highland",
       "home": "Wheeler",
       "time": "10:00 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "River Forest",
+      "home": "Wheeler",
+      "time": "5:00 PM",
       "result": null,
       "tag": "Live Sync"
     },

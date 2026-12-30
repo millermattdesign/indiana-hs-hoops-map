@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T20:31:53.658427Z",
+  "last_updated": "2026-12-30T21:29:03.326307Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4376,
+  "count": 4379,
   "games": [
     {
       "date": "2026-11-02",
@@ -19838,18 +19838,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "FINAL",
-      "result": "82-11",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Northrop",
       "time": "FINAL",
       "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Park Tudor",
-      "home": "Peru",
+      "away": "Peru",
+      "home": "Park Tudor",
       "time": "FINAL",
-      "result": "43-28",
+      "result": "28-43",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -20606,18 +20606,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Brownstown Central",
-      "home": "Loogootee",
-      "time": "FINAL",
-      "result": "61-47",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Boonville",
       "home": "Loogootee",
       "time": "FINAL",
       "result": "18-54",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Brownstown Central",
+      "home": "Loogootee",
+      "time": "FINAL",
+      "result": "61-47",
       "tag": "Live Sync"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Princeton",
-      "home": "Providence",
+      "away": "Providence",
+      "home": "Princeton",
       "time": "FINAL",
-      "result": "47-67",
+      "result": "67-47",
       "tag": "Neutral"
     },
     {
@@ -22014,7 +22014,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 2",
+      "away": "South Knox",
       "home": "Anderson",
       "time": "5:00 PM",
       "result": null,
@@ -22110,6 +22110,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Brownsburg",
+      "home": "Center Grove",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Edinburgh",
       "home": "Centerville",
       "time": "11:00 AM",
@@ -22121,6 +22129,14 @@
       "away": "Pendleton Heights",
       "home": "Columbia City",
       "time": "12:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Loser Game 1",
+      "home": "Columbia City",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22182,6 +22198,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Evansville North",
+      "home": "Eastern (Pekin)",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "West Noble",
       "home": "Eastside 2A \u00a9",
       "time": "6:00 PM",
@@ -22222,25 +22246,17 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Evansville Reitz",
+      "home": "Evansville Mater Dei",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Madison",
       "home": "Evansville North",
       "time": "10:00 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Winner Game 8",
-      "home": "Evansville North",
-      "time": "5:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Evansville Mater Dei",
-      "home": "Evansville Reitz",
-      "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22398,14 +22414,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 8",
-      "home": "Madison",
-      "time": "4:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Oak Hill",
       "home": "Madison-Grant",
       "time": "10:00 AM",
@@ -22486,6 +22494,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Winner Game 1",
+      "home": "Pendleton Heights",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "New Prairie",
       "home": "Plymouth",
       "time": "3:15 PM",
@@ -22521,6 +22537,14 @@
       "away": "Eastern (Pekin)",
       "home": "Scottsburg",
       "time": "12:45 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Madison",
+      "home": "Scottsburg",
+      "time": "4:15 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -23150,8 +23174,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -33590,7 +33614,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33598,7 +33622,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
