@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T16:34:50.487261Z",
+  "last_updated": "2026-12-30T17:31:29.737001Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4366,
+  "count": 4367,
   "games": [
     {
       "date": "2026-11-02",
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20510,10 +20510,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
       "time": "FINAL",
-      "result": "29-52",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "FINAL",
-      "result": "46-37",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
@@ -21472,8 +21472,8 @@
       "date": "2026-12-29",
       "away": "Vincennes Lincoln",
       "home": "Evansville Christian",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "30-34",
       "tag": "Live Sync"
     },
     {
@@ -21577,7 +21577,7 @@
       "away": "Southmont",
       "home": "Franklin Central",
       "time": "FINAL",
-      "result": "9-64",
+      "result": "45-64",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -22174,6 +22174,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "West Noble",
+      "home": "Eastside 2A \u00a9",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Greensburg",
       "home": "Elkhart",
       "time": "11:30 AM",
@@ -22307,6 +22315,14 @@
       "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Pool B 4th place",
+      "home": "Lake Central",
+      "time": "1:30 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -22457,14 +22473,6 @@
       "away": "Indianapolis Ritter",
       "home": "Warsaw",
       "time": "10:00 AM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Eastside",
-      "home": "West Noble 3A \u00a9",
-      "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -23070,8 +23078,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -26582,14 +26590,6 @@
     },
     {
       "date": "2027-01-12",
-      "away": "Marquette Catholic",
-      "home": "Lake Central",
-      "time": "7:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-12",
       "away": "Trinity Lutheran",
       "home": "Lanesville",
       "time": "7:30 PM",
@@ -26633,6 +26633,14 @@
       "away": "Mississinewa",
       "home": "Marion",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-12",
+      "away": "Lake Central",
+      "home": "Marquette Catholic",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
