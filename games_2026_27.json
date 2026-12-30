@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T02:39:57.912102Z",
+  "last_updated": "2026-12-30T03:42:57.697409Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4465,
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -12958,19 +12958,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "10:00 AM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "1:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -29726,6 +29726,14 @@
     },
     {
       "date": "2027-02-12",
+      "away": "Indianapolis Herron",
+      "home": "PAAC Crossover",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-02-12",
       "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
@@ -29735,14 +29743,6 @@
     {
       "date": "2027-02-12",
       "away": "International",
-      "home": "PAAC Crossover",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-12",
-      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
