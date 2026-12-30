@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:31:27.631946Z",
+  "last_updated": "2026-12-30T12:35:36.927267Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4367,
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19846,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "FINAL",
+      "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "30-54",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Park Tudor",
-      "home": "Peru",
+      "away": "Peru",
+      "home": "Park Tudor",
       "time": "FINAL",
-      "result": "43-28",
+      "result": "28-43",
       "tag": "Neutral"
     },
     {
@@ -21478,6 +21478,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Evansville Memorial",
+      "home": "Evansville Harrison",
+      "time": "FINAL",
+      "result": "56-38",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21498,14 +21506,6 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Evansville Harrison",
-      "home": "Evansville Memorial",
-      "time": "FINAL",
-      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -21918,10 +21918,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
