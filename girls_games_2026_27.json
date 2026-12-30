@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:00:46.208973Z",
+  "last_updated": "2026-12-30T23:57:20.436387Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4379,
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -7702,19 +7702,19 @@
     },
     {
       "date": "2026-11-21",
+      "away": "Hamilton Heights",
+      "home": "Greensburg",
+      "time": "FINAL",
+      "result": "55-66",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-21",
       "away": "Randolph Southern",
       "home": "Hagerstown",
       "time": "FINAL",
       "result": "41-47",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-21",
-      "away": "Greensburg",
-      "home": "Hamilton Heights",
-      "time": "FINAL",
-      "result": "66-55",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-21",
@@ -19190,18 +19190,18 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Winamac",
-      "home": "Carroll (Flora)",
-      "time": "FINAL",
-      "result": "18-56",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-21",
       "away": "Western Boone",
       "home": "Carroll (Flora)",
       "time": "FINAL",
       "result": "49-45",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Winamac",
+      "home": "Carroll (Flora)",
+      "time": "FINAL",
+      "result": "18-56",
       "tag": "Live Sync"
     },
     {
@@ -19550,10 +19550,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "Western Boone",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Western Boone",
       "time": "FINAL",
-      "result": "52-32",
+      "result": "32-52",
       "tag": "Neutral"
     },
     {
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Park Tudor",
-      "home": "Peru",
+      "away": "Peru",
+      "home": "Park Tudor",
       "time": "FINAL",
-      "result": "43-28",
+      "result": "28-43",
       "tag": "Neutral"
     },
     {
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clarksville",
-      "home": "Clinton Prairie",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
       "time": "FINAL",
-      "result": "42-47",
+      "result": "47-42",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "FINAL",
-      "result": "37-46",
+      "result": "46-37",
       "tag": "Neutral"
     },
     {
@@ -21630,6 +21630,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Homestead",
+      "home": "Greensburg",
+      "time": "FINAL",
+      "result": "78-50",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Speedway",
       "home": "Greenwood Christian",
       "time": "FINAL",
@@ -21658,14 +21666,6 @@
       "home": "Henryville",
       "time": "FINAL",
       "result": "40-26",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Greensburg",
-      "home": "Homestead",
-      "time": "FINAL",
-      "result": "50-78",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -22318,6 +22318,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Homestead",
+      "home": "Hammond Morton",
+      "time": "10:30 AM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Kankakee Valley",
       "home": "Hammond Morton",
       "time": "1:30 PM",
@@ -22329,14 +22337,6 @@
       "away": "Indianapolis Cathedral",
       "home": "Heritage Christian",
       "time": "2:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Hammond Morton",
-      "home": "Homestead",
-      "time": "11:30 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -23174,8 +23174,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
