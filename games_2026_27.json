@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T21:28:58.979330Z",
+  "last_updated": "2026-12-30T22:10:37.327246Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4549,
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "FINAL",
-      "result": "55-61",
+      "result": "61-55",
       "tag": "Neutral"
     },
     {
@@ -12870,14 +12870,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Irvington Prep",
-      "home": "Indianapolis Metropolitan",
-      "time": "FINAL",
-      "result": "58-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Phalen Academy",
       "home": "Indianapolis Scecina",
       "time": "FINAL",
@@ -12898,6 +12890,14 @@
       "home": "Indianapolis Washington",
       "time": "FINAL",
       "result": "60-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Indianapolis Metropolitan",
+      "home": "Irvington Prep",
+      "time": "FINAL",
+      "result": "67-58",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "FINAL",
+      "result": "39-70",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "FINAL",
-      "result": "70-39",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13094,18 +13094,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Mitchell",
-      "time": "FINAL",
-      "result": "27-62",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Rock Creek Academy",
       "home": "Mitchell",
       "time": "FINAL",
       "result": "29-54",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Seven Oaks",
+      "home": "Mitchell",
+      "time": "FINAL",
+      "result": "27-62",
       "tag": "Live Sync"
     },
     {
@@ -13262,18 +13262,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
+      "away": "Seven Oaks",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "34-81",
+      "result": "44-56",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Seven Oaks",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
       "time": "FINAL",
-      "result": "56-44",
+      "result": "34-81",
       "tag": "Neutral"
     },
     {
