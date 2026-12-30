@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T12:35:27.392150Z",
+  "last_updated": "2026-12-30T13:48:21.844069Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4523,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -11814,14 +11814,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Columbus East",
-      "home": "Christian Academy",
-      "time": "FINAL",
-      "result": "38-22",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "FINAL",
@@ -11842,6 +11834,14 @@
       "home": "Cloverdale",
       "time": "FINAL",
       "result": "52-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Christian Academy",
+      "home": "Columbus East",
+      "time": "FINAL",
+      "result": "22-38",
       "tag": "Neutral"
     },
     {
@@ -12296,8 +12296,8 @@
       "date": "2026-12-29",
       "away": "Mishawaka Marian",
       "home": "Career Academy",
-      "time": "8:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "77-73",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "FINAL",
+      "result": "39-70",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "FINAL",
-      "result": "70-39",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13137,7 +13137,7 @@
       "away": "Tippecanoe Valley",
       "home": "New Prairie",
       "time": "FINAL",
-      "result": "42-49",
+      "result": "59-54",
       "tag": "Neutral"
     },
     {
@@ -13264,8 +13264,8 @@
       "date": "2026-12-29",
       "away": "Seven Oaks",
       "home": "Rock Creek Academy",
-      "time": "4:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "44-56",
       "tag": "Neutral"
     },
     {
@@ -13384,7 +13384,7 @@
       "date": "2026-12-29",
       "away": "Franklin County",
       "home": "Switzerland County",
-      "time": "3:30 PM",
+      "time": "TBD",
       "result": null,
       "tag": "Live Sync"
     },
@@ -13686,8 +13686,8 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville Reitz",
-      "home": "Evansville North",
+      "away": "Evansville North",
+      "home": "Evansville Reitz",
       "time": "3:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13910,7 +13910,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "New Prairie",
+      "away": "Tippecanoe Valley",
       "home": "Morgan Twp.",
       "time": "5:00 PM",
       "result": null,
@@ -13990,9 +13990,9 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Tippecanoe Valley",
+      "away": "New Prairie",
       "home": "Plymouth",
-      "time": "1:45 PM",
+      "time": "12:45 PM",
       "result": null,
       "tag": "Live Sync"
     },

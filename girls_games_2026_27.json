@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T12:35:36.927267Z",
+  "last_updated": "2026-12-30T13:48:27.023513Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4367,
+  "count": 4366,
   "games": [
     {
       "date": "2026-11-02",
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakeland",
-      "home": "Lakewood Park",
+      "away": "Lakewood Park",
+      "home": "Lakeland",
       "time": "FINAL",
-      "result": "55-27",
+      "result": "27-55",
       "tag": "Neutral"
     },
     {
@@ -19838,18 +19838,18 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne North",
-      "time": "FINAL",
-      "result": "82-11",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Northrop",
       "time": "FINAL",
       "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "11-82",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "29-52",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -21192,8 +21192,8 @@
       "date": "2026-12-29",
       "away": "Switzerland County",
       "home": "Blackford",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "35-54",
       "tag": "Neutral"
     },
     {
@@ -21648,8 +21648,8 @@
       "date": "2026-12-29",
       "away": "South Spencer",
       "home": "Harrison (West Lafayette)",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "37-42",
       "tag": "Neutral"
     },
     {
@@ -21698,14 +21698,6 @@
       "home": "Jasper",
       "time": "FINAL",
       "result": "49-34",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Sardis (Ala.)",
-      "home": "Jay County",
-      "time": "FINAL",
-      "result": "54-69",
       "tag": "Neutral"
     },
     {
@@ -21776,8 +21768,8 @@
       "date": "2026-12-29",
       "away": "Mount Vernon (Fortville)",
       "home": "Merrillville",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "55-20",
       "tag": "Neutral"
     },
     {
@@ -21872,8 +21864,8 @@
       "date": "2026-12-29",
       "away": "South Dearborn",
       "home": "Oak Hills (Ohio)",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "17-52",
       "tag": "Live Sync"
     },
     {
@@ -21918,18 +21910,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Princeton",
-      "home": "Providence",
+      "away": "Providence",
+      "home": "Princeton",
       "time": "FINAL",
-      "result": "47-67",
+      "result": "67-47",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
       "away": "Griffith",
       "home": "River Forest 3A \u00a9",
-      "time": "TBD",
-      "result": null,
+      "time": "FINAL",
+      "result": "40-30",
       "tag": "Live Sync"
     },
     {
@@ -22049,6 +22041,14 @@
       "away": "Seeger",
       "home": "Benton Central",
       "time": "6:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Fort Wayne Blackhawk",
+      "home": "Blackford",
+      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22198,6 +22198,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Evansville Reitz",
+      "home": "Evansville Mater Dei",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Madison",
       "home": "Evansville North",
       "time": "10:00 AM",
@@ -22206,25 +22214,9 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville Mater Dei",
-      "home": "Evansville Reitz",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Greenfield-Central",
       "home": "Floyd Central",
       "time": "4:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Winner Game 8",
-      "home": "Fort Wayne Blackhawk",
-      "time": "3:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -22446,7 +22438,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 8",
+      "away": "Switzerland County",
       "home": "South Ripley",
       "time": "2:00 PM",
       "result": null,
