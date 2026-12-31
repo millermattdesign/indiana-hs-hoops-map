@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T14:42:18.926657Z",
+  "last_updated": "2026-12-31T15:38:34.164546Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4377,
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Peru",
-      "home": "Park Tudor",
+      "away": "Park Tudor",
+      "home": "Peru",
       "time": "FINAL",
-      "result": "28-43",
+      "result": "43-28",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "FINAL",
-      "result": "37-46",
+      "result": "46-37",
       "tag": "Neutral"
     },
     {
@@ -23174,8 +23174,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -33598,7 +33598,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33606,7 +33606,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
