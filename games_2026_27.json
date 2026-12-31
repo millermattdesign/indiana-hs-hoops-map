@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T17:36:04.125354Z",
+  "last_updated": "2026-12-31T18:33:01.193347Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4553,
+  "count": 4551,
   "games": [
     {
       "date": "2026-11-23",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "FINAL",
+      "result": "39-70",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "FINAL",
-      "result": "70-39",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -15118,14 +15118,6 @@
     },
     {
       "date": "2027-01-02",
-      "away": "South Bend Washington",
-      "home": "Portage",
-      "time": "2:30 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-02",
       "away": "Owen Valley",
       "home": "Riverton Parke",
       "time": "6:00 PM",
@@ -15137,6 +15129,14 @@
       "away": "Martinsville",
       "home": "Seymour",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
+      "away": "Portage",
+      "home": "South Bend Washington",
+      "time": "2:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -17281,14 +17281,6 @@
       "away": "Portage",
       "home": "East Chicago Central",
       "time": "7:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-09",
-      "away": "Cowan",
-      "home": "Eastbrook",
-      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -30430,7 +30422,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30438,7 +30430,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -31025,14 +31017,6 @@
       "away": "Batesville",
       "home": "East Central 4A \u00a9",
       "time": "1:30 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-13",
-      "away": "Tri-Central",
-      "home": "Eastbrook",
-      "time": "7:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
