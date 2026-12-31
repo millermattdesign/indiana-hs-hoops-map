@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:36:35.111872Z",
+  "last_updated": "2026-12-31T12:39:12.820614Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4550,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "FINAL",
-      "result": "55-61",
+      "result": "61-55",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "FINAL",
+      "result": "39-70",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "FINAL",
-      "result": "70-39",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13542,14 +13542,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Bloomington South",
-      "home": "Batesville",
-      "time": "FINAL",
-      "result": "59-62",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "New Palestine",
       "home": "Batesville",
       "time": "FINAL",
@@ -13586,6 +13578,14 @@
       "home": "Bloomington North",
       "time": "FINAL",
       "result": "48-65",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Batesville",
+      "home": "Bloomington South",
+      "time": "FINAL",
+      "result": "62-59",
       "tag": "Neutral"
     },
     {
