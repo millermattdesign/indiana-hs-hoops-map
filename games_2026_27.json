@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T23:57:11.936357Z",
+  "last_updated": "2026-12-31T00:37:21.145226Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4549,
+  "count": 4550,
   "games": [
     {
       "date": "2026-11-23",
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "FINAL",
-      "result": "39-70",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "FINAL",
+      "result": "70-39",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13558,6 +13558,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Fort Wayne Snider",
+      "home": "Beech Grove",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Fountain Central",
       "home": "BHRA (Ill.)",
       "time": "8:00 PM",
@@ -13609,6 +13617,14 @@
       "away": "St. Thomas More",
       "home": "Career Academy",
       "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "LaVille",
+      "home": "Career Academy",
+      "time": "4:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13670,6 +13686,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Riverton Parke",
+      "home": "Crothersville",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Hammond Noll",
       "home": "Delta",
       "time": "10:00 AM",
@@ -13710,6 +13734,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Frankfort",
+      "home": "Eminence",
+      "time": "4:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Gibson Southern",
       "home": "Evansville Central",
       "time": "7:30 PM",
@@ -13734,8 +13766,8 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville Reitz",
-      "home": "Evansville North",
+      "away": "Evansville North",
+      "home": "Evansville Reitz",
       "time": "3:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -13774,7 +13806,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Pool A 1st place",
+      "away": "Fort Wayne Guard",
       "home": "Fort Wayne North",
       "time": "8:30 PM",
       "result": null,
@@ -13785,14 +13817,6 @@
       "away": "Southport",
       "home": "Fort Wayne Snider",
       "time": "9:30 AM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Loser Game 17",
-      "home": "Fort Wayne Snider",
-      "time": "2:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -13934,19 +13958,11 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 8",
-      "home": "Horizon Christian",
-      "time": "4:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Riverton Parke",
       "home": "Horizon Christian",
       "time": "2:00 PM",
       "result": null,
-      "tag": "Live Sync"
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -13998,6 +14014,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Mishawaka Marian",
+      "home": "Lakewood Park",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Harrison (West Lafayette)",
       "home": "LaPorte",
       "time": "11:00 AM",
@@ -14014,14 +14038,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Pool B 4th place",
-      "home": "LaVille",
-      "time": "4:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Centerville",
       "home": "Lawrenceburg",
       "time": "8:30 AM",
@@ -14033,14 +14049,6 @@
       "away": "Michigan City",
       "home": "Lowell",
       "time": "1:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Pool A 2nd place",
-      "home": "Mishawaka Marian",
-      "time": "7:00 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -14198,14 +14206,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 8",
-      "home": "Riverton Parke",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Paris (Ill.)",
       "home": "Seeger",
       "time": "5:00 PM",
@@ -14230,7 +14230,7 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 17",
+      "away": "West Creek (Tenn.)",
       "home": "Southport",
       "time": "3:30 PM",
       "result": null,
@@ -14289,6 +14289,14 @@
       "away": "LaVille",
       "home": "Wawasee",
       "time": "10:00 AM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "St. Thomas More",
+      "home": "Wawasee",
+      "time": "5:30 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -15056,7 +15064,7 @@
       "date": "2027-01-02",
       "away": "Victory College Prep",
       "home": "Northeastern",
-      "time": "7:30 PM",
+      "time": "3:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -30406,7 +30414,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30414,7 +30422,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
