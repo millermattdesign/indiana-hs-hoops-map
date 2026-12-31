@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T05:42:35.764538Z",
+  "last_updated": "2026-12-31T06:48:42.730525Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4379,
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "FINAL",
-      "result": "46-37",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
@@ -21478,14 +21478,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "FINAL",
-      "result": "56-38",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21506,6 +21498,14 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -33614,7 +33614,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33622,7 +33622,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,

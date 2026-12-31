@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T05:42:27.780015Z",
+  "last_updated": "2026-12-31T06:48:38.217259Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4550,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "FINAL",
-      "result": "55-61",
+      "result": "61-55",
       "tag": "Neutral"
     },
     {
@@ -12870,6 +12870,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Irvington Prep",
+      "home": "Indianapolis Metropolitan",
+      "time": "FINAL",
+      "result": "58-67",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Phalen Academy",
       "home": "Indianapolis Scecina",
       "time": "FINAL",
@@ -12890,14 +12898,6 @@
       "home": "Indianapolis Washington",
       "time": "FINAL",
       "result": "60-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Indianapolis Metropolitan",
-      "home": "Irvington Prep",
-      "time": "FINAL",
-      "result": "67-58",
       "tag": "Neutral"
     },
     {
@@ -14670,8 +14670,8 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Purdue Englewood",
-      "home": "Seton Catholic",
+      "away": "Seton Catholic",
+      "home": "Purdue Englewood",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -30406,7 +30406,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30414,7 +30414,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
