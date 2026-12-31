@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T04:43:59.193415Z",
+  "last_updated": "2026-12-31T05:42:27.780015Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4551,
+  "count": 4550,
   "games": [
     {
       "date": "2026-11-23",
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12870,14 +12870,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Irvington Prep",
-      "home": "Indianapolis Metropolitan",
-      "time": "FINAL",
-      "result": "58-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Phalen Academy",
       "home": "Indianapolis Scecina",
       "time": "FINAL",
@@ -12898,6 +12890,14 @@
       "home": "Indianapolis Washington",
       "time": "FINAL",
       "result": "60-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Indianapolis Metropolitan",
+      "home": "Irvington Prep",
+      "time": "FINAL",
+      "result": "67-58",
       "tag": "Neutral"
     },
     {
@@ -14168,8 +14168,8 @@
       "date": "2026-12-30",
       "away": "Whiteland",
       "home": "Plainfield",
-      "time": "6:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "67-73",
       "tag": "Neutral"
     },
     {
@@ -14670,8 +14670,8 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Seton Catholic",
-      "home": "Purdue Englewood",
+      "away": "Purdue Englewood",
+      "home": "Seton Catholic",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
@@ -14907,14 +14907,6 @@
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-02",
-      "away": "Andrean",
-      "home": "Hammond Noll",
-      "time": "7:00 PM",
-      "result": null,
-      "tag": "Live Sync"
     },
     {
       "date": "2027-01-02",
@@ -15902,9 +15894,9 @@
     },
     {
       "date": "2027-01-07",
-      "away": "Rivertown Tournament",
+      "away": "Switzerland County",
       "home": "Lawrenceburg",
-      "time": "TBD",
+      "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -15934,14 +15926,6 @@
     },
     {
       "date": "2027-01-07",
-      "away": "Rivertown Tournament",
-      "home": "Rising Sun",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-07",
       "away": "Tri",
       "home": "Shenandoah",
       "time": "6:00 PM",
@@ -15950,11 +15934,11 @@
     },
     {
       "date": "2027-01-07",
-      "away": "Rivertown Tournament",
-      "home": "Switzerland County",
-      "time": "TBD",
+      "away": "Rising Sun",
+      "home": "South Dearborn",
+      "time": "6:00 PM",
       "result": null,
-      "tag": "Neutral"
+      "tag": "Live Sync"
     },
     {
       "date": "2027-01-08",
@@ -21857,6 +21841,14 @@
       "away": "Lafayette Central Catholic",
       "home": "Hamilton Heights 3A \u00a9",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-22",
+      "away": "Andrean",
+      "home": "Hammond Noll",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -30414,7 +30406,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30422,7 +30414,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
