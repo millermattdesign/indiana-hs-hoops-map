@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T23:24:32.012769Z",
+  "last_updated": "2026-12-31T23:56:36.862514Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4377,
@@ -12694,14 +12694,6 @@
     },
     {
       "date": "2026-12-05",
-      "away": "North Central (Farmersburg)",
-      "home": "Mount Vernon (Posey)",
-      "time": "FINAL",
-      "result": "7-54",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12715,6 +12707,14 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Mount Vernon (Posey)",
+      "home": "North Central (Farmersburg)",
+      "time": "FINAL",
+      "result": "54-7",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19450,14 +19450,6 @@
       "home": "North Newton",
       "time": "FINAL",
       "result": "61-30",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-21",
-      "away": "Pendleton Heights",
-      "home": "Northridge",
-      "time": "FINAL",
-      "result": "53-50",
       "tag": "Neutral"
     },
     {
@@ -19490,6 +19482,14 @@
       "home": "Parke Heritage",
       "time": "FINAL",
       "result": "60-56",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-21",
+      "away": "Northridge",
+      "home": "Pendleton Heights",
+      "time": "FINAL",
+      "result": "50-53",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -33598,7 +33598,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33606,7 +33606,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
