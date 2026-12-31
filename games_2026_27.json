@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T12:39:12.820614Z",
+  "last_updated": "2026-12-31T13:50:48.414248Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4550,
+  "count": 4553,
   "games": [
     {
       "date": "2026-11-23",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -11750,14 +11750,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "FINAL",
-      "result": "103-16",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Irvington Prep",
       "home": "Believe Circle City",
       "time": "FINAL",
@@ -11770,6 +11762,14 @@
       "home": "Bellmont",
       "time": "FINAL",
       "result": "58-53",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "FINAL",
+      "result": "16-103",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -13038,14 +13038,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Michigan City",
-      "home": "Marquette Catholic",
-      "time": "FINAL",
-      "result": "54-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13066,6 +13058,14 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Marquette Catholic",
+      "home": "Michigan City",
+      "time": "FINAL",
+      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -13526,9 +13526,9 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Winner Game 15",
+      "away": "Indianapolis HomeSchool",
       "home": "Anderson",
-      "time": "2:00 PM",
+      "time": "TBD",
       "result": null,
       "tag": "Neutral"
     },
@@ -13538,6 +13538,14 @@
       "home": "Austin",
       "time": "FINAL",
       "result": "85-86",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Bloomington South",
+      "home": "Batesville",
+      "time": "FINAL",
+      "result": "59-62",
       "tag": "Neutral"
     },
     {
@@ -13560,8 +13568,8 @@
       "date": "2026-12-30",
       "away": "Fort Wayne Snider",
       "home": "Beech Grove",
-      "time": "2:00 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "47-62",
       "tag": "Neutral"
     },
     {
@@ -13578,14 +13586,6 @@
       "home": "Bloomington North",
       "time": "FINAL",
       "result": "48-65",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Batesville",
-      "home": "Bloomington South",
-      "time": "FINAL",
-      "result": "62-59",
       "tag": "Neutral"
     },
     {
@@ -13998,17 +13998,17 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Loser Game 15",
+      "away": "North Decatur",
       "home": "Indianapolis Washington",
-      "time": "12:30 PM",
-      "result": null,
+      "time": "FINAL",
+      "result": "74-62",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
       "away": "Phalen Academy",
       "home": "KIPP Indy Legacy",
-      "time": "12:30 PM",
+      "time": "TBD",
       "result": null,
       "tag": "Neutral"
     },
@@ -14112,8 +14112,8 @@
       "date": "2026-12-30",
       "away": "Indianapolis HomeSchool",
       "home": "North Decatur",
-      "time": "8:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "74-50",
       "tag": "Neutral"
     },
     {
@@ -14406,17 +14406,17 @@
     },
     {
       "date": "2027-01-01",
-      "away": "TBA",
+      "away": "Chicago Hyde Park (Ill.)",
       "home": "Bowman Academy",
-      "time": "TBD",
+      "time": "2:00 PM",
       "result": null,
       "tag": "Neutral"
     },
     {
       "date": "2027-01-01",
-      "away": "TBA",
+      "away": "St. Francis De Sales (Ill.)",
       "home": "Calumet",
-      "time": "TBD",
+      "time": "11:00 AM",
       "result": null,
       "tag": "Neutral"
     },
@@ -14569,6 +14569,22 @@
       "away": "KIPP Indy Legacy",
       "home": "Frankton",
       "time": "2:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Detroit Mumford (Mich.)",
+      "home": "Gary 21st Century",
+      "time": "12:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Detroit Renaissance (Mich.)",
+      "home": "Gary Lighthouse",
+      "time": "6:30 PM",
       "result": null,
       "tag": "Neutral"
     },
@@ -21049,6 +21065,14 @@
       "away": "John Glenn",
       "home": "Oregon-Davis",
       "time": "7:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-19",
+      "away": "Riverton Parke",
+      "home": "Paris (Ill.)",
+      "time": "8:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
