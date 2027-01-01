@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T19:35:12.125112Z",
+  "last_updated": "2027-01-01T20:27:16.026227Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4377,
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "29-52",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Snider",
       "time": "FINAL",
       "result": "52-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
+      "time": "FINAL",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "FINAL",
-      "result": "46-37",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
@@ -21478,14 +21478,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "FINAL",
-      "result": "56-38",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21506,6 +21498,14 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -22246,18 +22246,18 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville Reitz",
-      "home": "Evansville Mater Dei",
-      "time": "FINAL",
-      "result": "56-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Madison",
       "home": "Evansville North",
       "time": "FINAL",
       "result": "18-60",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Evansville Mater Dei",
+      "home": "Evansville Reitz",
+      "time": "FINAL",
+      "result": "67-56",
       "tag": "Neutral"
     },
     {
@@ -23174,8 +23174,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -33598,7 +33598,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33606,7 +33606,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,

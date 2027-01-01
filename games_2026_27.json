@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T19:35:03.582428Z",
+  "last_updated": "2027-01-01T20:27:10.873167Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "South Bend St. Joseph",
+      "home": "Silver Creek",
+      "time": "FINAL",
+      "result": "64-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Silver Creek",
-      "home": "South Bend St. Joseph",
-      "time": "FINAL",
-      "result": "76-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
+      "away": "Twin Lakes",
+      "home": "Tri-County",
+      "time": "FINAL",
+      "result": "57-35",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Tri-County",
-      "home": "Twin Lakes",
-      "time": "FINAL",
-      "result": "35-57",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -14262,6 +14262,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Terre Haute South",
+      "home": "Sullivan",
+      "time": "FINAL",
+      "result": "64-77",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Springs Valley",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -14283,14 +14291,6 @@
       "time": "FINAL",
       "result": "56-61",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Sullivan",
-      "home": "Terre Haute South",
-      "time": "FINAL",
-      "result": "77-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
