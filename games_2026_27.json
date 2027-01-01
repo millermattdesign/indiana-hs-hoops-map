@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T20:27:10.873167Z",
+  "last_updated": "2027-01-01T21:05:48.107815Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
