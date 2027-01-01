@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T02:43:30.975257Z",
+  "last_updated": "2027-01-01T03:45:21.579183Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4377,
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Park Tudor",
-      "home": "Peru",
+      "away": "Peru",
+      "home": "Park Tudor",
       "time": "FINAL",
-      "result": "43-28",
+      "result": "28-43",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "29-52",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -21478,14 +21478,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "FINAL",
-      "result": "56-38",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21506,6 +21498,14 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -21606,6 +21606,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Hamilton Heights",
+      "home": "Greenfield-Central",
+      "time": "FINAL",
+      "result": "69-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Heritage Christian",
       "home": "Greenfield-Central",
       "time": "FINAL",
@@ -21635,14 +21643,6 @@
       "time": "FINAL",
       "result": "24-55",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Greenfield-Central",
-      "home": "Hamilton Heights",
-      "time": "FINAL",
-      "result": "68-69",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
