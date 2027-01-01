@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T00:38:47.213374Z",
+  "last_updated": "2027-01-01T01:55:33.106267Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12870,14 +12870,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Irvington Prep",
-      "home": "Indianapolis Metropolitan",
-      "time": "FINAL",
-      "result": "58-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Phalen Academy",
       "home": "Indianapolis Scecina",
       "time": "FINAL",
@@ -12898,6 +12890,14 @@
       "home": "Indianapolis Washington",
       "time": "FINAL",
       "result": "60-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Indianapolis Metropolitan",
+      "home": "Irvington Prep",
+      "time": "FINAL",
+      "result": "67-58",
       "tag": "Neutral"
     },
     {
@@ -13038,14 +13038,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Michigan City",
-      "home": "Marquette Catholic",
-      "time": "FINAL",
-      "result": "54-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13066,6 +13058,14 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Marquette Catholic",
+      "home": "Michigan City",
+      "time": "FINAL",
+      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -30422,7 +30422,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30430,7 +30430,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
