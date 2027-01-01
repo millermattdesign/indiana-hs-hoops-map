@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T09:14:29.558823Z",
+  "last_updated": "2027-01-01T10:13:40.047440Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10678,18 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -10699,6 +10691,14 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "FINAL",
-      "result": "39-70",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "FINAL",
+      "result": "70-39",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13038,6 +13038,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Michigan City",
+      "home": "Marquette Catholic",
+      "time": "FINAL",
+      "result": "54-67",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13058,14 +13066,6 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Marquette Catholic",
-      "home": "Michigan City",
-      "time": "FINAL",
-      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -14262,6 +14262,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Terre Haute South",
+      "home": "Sullivan",
+      "time": "FINAL",
+      "result": "64-77",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Springs Valley",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -14283,14 +14291,6 @@
       "time": "FINAL",
       "result": "56-61",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Sullivan",
-      "home": "Terre Haute South",
-      "time": "FINAL",
-      "result": "77-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
