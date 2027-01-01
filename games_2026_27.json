@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:00:46.843339Z",
+  "last_updated": "2027-01-01T13:26:48.449097Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10606,6 +10606,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Evansville Memorial",
+      "home": "East Central",
+      "time": "FINAL",
+      "result": "48-43",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Indiana Math & Science",
       "home": "Edinburgh",
       "time": "FINAL",
@@ -10654,14 +10662,6 @@
     },
     {
       "date": "2026-12-22",
-      "away": "East Central",
-      "home": "Evansville Memorial",
-      "time": "FINAL",
-      "result": "43-48",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Evansville Mater Dei",
       "home": "Evansville North 4A \u00a9",
       "time": "FINAL",
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11750,6 +11750,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Bethesda Christian",
+      "home": "Believe Circle City",
+      "time": "FINAL",
+      "result": "103-16",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Irvington Prep",
       "home": "Believe Circle City",
       "time": "FINAL",
@@ -11762,14 +11770,6 @@
       "home": "Bellmont",
       "time": "FINAL",
       "result": "58-53",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Believe Circle City",
-      "home": "Bethesda Christian",
-      "time": "FINAL",
-      "result": "16-103",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "FINAL",
+      "result": "39-70",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "FINAL",
-      "result": "70-39",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13038,6 +13038,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Michigan City",
+      "home": "Marquette Catholic",
+      "time": "FINAL",
+      "result": "54-67",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13058,14 +13066,6 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Marquette Catholic",
-      "home": "Michigan City",
-      "time": "FINAL",
-      "result": "67-54",
       "tag": "Neutral"
     },
     {
