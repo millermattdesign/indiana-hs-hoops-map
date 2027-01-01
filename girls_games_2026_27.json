@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T13:26:55.180498Z",
+  "last_updated": "2027-01-01T14:17:57.791893Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4377,
@@ -12694,6 +12694,14 @@
     },
     {
       "date": "2026-12-05",
+      "away": "North Central (Farmersburg)",
+      "home": "Mount Vernon (Posey)",
+      "time": "FINAL",
+      "result": "7-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12707,14 +12715,6 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Mount Vernon (Posey)",
-      "home": "North Central (Farmersburg)",
-      "time": "FINAL",
-      "result": "54-7",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -19846,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "54-30",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "30-54",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20206,10 +20206,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Peru",
-      "home": "Park Tudor",
+      "away": "Park Tudor",
+      "home": "Peru",
       "time": "FINAL",
-      "result": "28-43",
+      "result": "43-28",
       "tag": "Neutral"
     },
     {
@@ -21606,6 +21606,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Hamilton Heights",
+      "home": "Greenfield-Central",
+      "time": "FINAL",
+      "result": "69-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Heritage Christian",
       "home": "Greenfield-Central",
       "time": "FINAL",
@@ -21635,14 +21643,6 @@
       "time": "FINAL",
       "result": "24-55",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Greenfield-Central",
-      "home": "Hamilton Heights",
-      "time": "FINAL",
-      "result": "68-69",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -21702,14 +21702,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Lake Central",
-      "home": "Kankakee Valley",
-      "time": "FINAL",
-      "result": "17-39",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Vincennes Rivet",
       "home": "Lafayette Central Catholic",
       "time": "FINAL",
@@ -21723,6 +21715,14 @@
       "time": "FINAL",
       "result": "50-26",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Kankakee Valley",
+      "home": "Lake Central",
+      "time": "FINAL",
+      "result": "39-17",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
