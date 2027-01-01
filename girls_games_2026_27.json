@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T21:58:28.297953Z",
+  "last_updated": "2027-01-01T22:29:28.087780Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4377,
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19846,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "FINAL",
+      "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "30-54",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne South",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "29-52",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "FINAL",
-      "result": "46-37",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
@@ -21622,14 +21622,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Hammond Morton",
-      "home": "Greensburg",
-      "time": "FINAL",
-      "result": "46-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Homestead",
       "home": "Greensburg",
       "time": "FINAL",
@@ -21643,6 +21635,14 @@
       "time": "FINAL",
       "result": "24-55",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Greensburg",
+      "home": "Hammond Morton",
+      "time": "FINAL",
+      "result": "76-46",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Princeton",
-      "home": "Providence",
+      "away": "Providence",
+      "home": "Princeton",
       "time": "FINAL",
-      "result": "47-67",
+      "result": "67-47",
       "tag": "Neutral"
     },
     {
@@ -22422,10 +22422,10 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Mississinewa",
-      "home": "Madison-Grant",
+      "away": "Madison-Grant",
+      "home": "Mississinewa",
       "time": "FINAL",
-      "result": "62-20",
+      "result": "20-62",
       "tag": "Neutral"
     },
     {
@@ -24918,19 +24918,19 @@
     },
     {
       "date": "2027-01-08",
-      "away": "Centerville",
-      "home": "Cambridge City Lincoln",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-08",
       "away": "Fort Wayne Dwenger",
       "home": "Carroll (Fort Wayne) 4A \u00a9",
       "time": "6:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-08",
+      "away": "Cambridge City Lincoln",
+      "home": "Centerville",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-08",
@@ -33598,7 +33598,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33606,7 +33606,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,

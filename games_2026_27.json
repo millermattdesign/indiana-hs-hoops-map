@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T21:58:19.368942Z",
+  "last_updated": "2027-01-01T22:29:22.167982Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rising Sun",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Rising Sun",
       "time": "FINAL",
-      "result": "57-23",
+      "result": "23-57",
       "tag": "Neutral"
     },
     {
@@ -11750,14 +11750,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "FINAL",
-      "result": "103-16",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Irvington Prep",
       "home": "Believe Circle City",
       "time": "FINAL",
@@ -11770,6 +11762,14 @@
       "home": "Bellmont",
       "time": "FINAL",
       "result": "58-53",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "FINAL",
+      "result": "16-103",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Orleans",
-      "home": "Owen Valley",
+      "away": "Owen Valley",
+      "home": "Orleans",
       "time": "FINAL",
-      "result": "55-61",
+      "result": "61-55",
       "tag": "Neutral"
     },
     {
@@ -13038,6 +13038,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Michigan City",
+      "home": "Marquette Catholic",
+      "time": "FINAL",
+      "result": "54-67",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13058,14 +13066,6 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Marquette Catholic",
-      "home": "Michigan City",
-      "time": "FINAL",
-      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -14062,10 +14062,10 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Michigan City",
-      "home": "Lowell",
+      "away": "Lowell",
+      "home": "Michigan City",
       "time": "FINAL",
-      "result": "69-42",
+      "result": "42-69",
       "tag": "Neutral"
     },
     {
@@ -14262,14 +14262,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Terre Haute South",
-      "home": "Sullivan",
-      "time": "FINAL",
-      "result": "64-77",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Springs Valley",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -14291,6 +14283,14 @@
       "time": "FINAL",
       "result": "56-61",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Sullivan",
+      "home": "Terre Haute South",
+      "time": "FINAL",
+      "result": "77-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -14662,19 +14662,19 @@
     },
     {
       "date": "2027-01-01",
-      "away": "Pendleton Heights",
-      "home": "Norwell",
-      "time": "7:45 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-01",
       "away": "Tri-West",
       "home": "Norwell",
       "time": "4:15 PM",
       "result": null,
       "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-01",
+      "away": "Pendleton Heights",
+      "home": "Norwell",
+      "time": "7:45 PM",
+      "result": null,
+      "tag": "Live Sync"
     },
     {
       "date": "2027-01-01",
@@ -30422,14 +30422,6 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
-      "home": "PAAC Crossover",
-      "time": "6:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-02-12",
       "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
@@ -30439,6 +30431,14 @@
     {
       "date": "2027-02-12",
       "away": "Indianapolis Shortridge",
+      "home": "PAAC Crossover",
+      "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-02-12",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
