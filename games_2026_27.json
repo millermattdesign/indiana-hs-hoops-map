@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T15:12:07.087794Z",
+  "last_updated": "2027-01-01T16:10:51.963319Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "65-33",
+      "result": "33-65",
       "tag": "Neutral"
     },
     {
@@ -13038,6 +13038,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Michigan City",
+      "home": "Marquette Catholic",
+      "time": "FINAL",
+      "result": "54-67",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13058,14 +13066,6 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Marquette Catholic",
-      "home": "Michigan City",
-      "time": "FINAL",
-      "result": "67-54",
       "tag": "Neutral"
     },
     {
@@ -18614,8 +18614,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wes-Del",
-      "home": "Wapahani",
+      "away": "Wapahani",
+      "home": "Wes-Del",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -30422,7 +30422,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30430,7 +30430,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
