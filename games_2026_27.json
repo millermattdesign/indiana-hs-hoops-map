@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T17:07:44.329773Z",
+  "last_updated": "2027-01-01T17:56:34.620538Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -11750,14 +11750,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Bethesda Christian",
-      "home": "Believe Circle City",
-      "time": "FINAL",
-      "result": "103-16",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Irvington Prep",
       "home": "Believe Circle City",
       "time": "FINAL",
@@ -11770,6 +11762,14 @@
       "home": "Bellmont",
       "time": "FINAL",
       "result": "58-53",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Believe Circle City",
+      "home": "Bethesda Christian",
+      "time": "FINAL",
+      "result": "16-103",
       "tag": "Neutral"
     },
     {
@@ -11814,14 +11814,6 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Columbus East",
-      "home": "Christian Academy",
-      "time": "FINAL",
-      "result": "38-22",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "FINAL",
@@ -11842,6 +11834,14 @@
       "home": "Cloverdale",
       "time": "FINAL",
       "result": "52-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
+      "away": "Christian Academy",
+      "home": "Columbus East",
+      "time": "FINAL",
+      "result": "22-38",
       "tag": "Neutral"
     },
     {
@@ -12870,14 +12870,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Irvington Prep",
-      "home": "Indianapolis Metropolitan",
-      "time": "FINAL",
-      "result": "58-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Phalen Academy",
       "home": "Indianapolis Scecina",
       "time": "FINAL",
@@ -12898,6 +12890,14 @@
       "home": "Indianapolis Washington",
       "time": "FINAL",
       "result": "60-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Indianapolis Metropolitan",
+      "home": "Irvington Prep",
+      "time": "FINAL",
+      "result": "67-58",
       "tag": "Neutral"
     },
     {
