@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T11:09:23.873882Z",
+  "last_updated": "2027-01-01T12:00:46.843339Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4551,
@@ -10606,14 +10606,6 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Evansville Memorial",
-      "home": "East Central",
-      "time": "FINAL",
-      "result": "48-43",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Indiana Math & Science",
       "home": "Edinburgh",
       "time": "FINAL",
@@ -10662,6 +10654,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "East Central",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "43-48",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Evansville Mater Dei",
       "home": "Evansville North 4A \u00a9",
       "time": "FINAL",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "60-55",
+      "result": "55-60",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
-      "away": "LaVille",
-      "home": "Lakewood Park",
-      "time": "FINAL",
-      "result": "39-70",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Lakewood Park",
+      "home": "LaVille",
+      "time": "FINAL",
+      "result": "70-39",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -13038,14 +13038,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Michigan City",
-      "home": "Marquette Catholic",
-      "time": "FINAL",
-      "result": "54-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "West Vigo",
       "home": "Martinsville",
       "time": "FINAL",
@@ -13066,6 +13058,14 @@
       "home": "Michigan City",
       "time": "FINAL",
       "result": "54-45",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Marquette Catholic",
+      "home": "Michigan City",
+      "time": "FINAL",
+      "result": "67-54",
       "tag": "Neutral"
     },
     {
