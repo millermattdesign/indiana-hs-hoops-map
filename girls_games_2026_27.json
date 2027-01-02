@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T09:27:35.395784Z",
+  "last_updated": "2027-01-02T10:04:48.377059Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4385,
@@ -18494,14 +18494,6 @@
     },
     {
       "date": "2026-12-19",
-      "away": "Covington",
-      "home": "Attica",
-      "time": "FINAL",
-      "result": "47-40",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Switzerland County",
       "home": "Austin",
       "time": "FINAL",
@@ -18587,6 +18579,14 @@
       "time": "FINAL",
       "result": "69-32",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Attica",
+      "home": "Covington",
+      "time": "FINAL",
+      "result": "40-47",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19574,14 +19574,6 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Hanover Central",
-      "home": "Andrean",
-      "time": "FINAL",
-      "result": "35-50",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Vincennes Lincoln",
       "home": "Barr-Reeve",
       "time": "FINAL",
@@ -19838,18 +19830,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne North",
       "time": "FINAL",
-      "result": "54-30",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne North",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "11-82",
+      "result": "82-11",
       "tag": "Neutral"
     },
     {
@@ -19859,6 +19843,14 @@
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "30-54",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -19962,6 +19954,14 @@
       "home": "Hammond Noll",
       "time": "FINAL",
       "result": "55-43",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Andrean",
+      "home": "Hanover Central",
+      "time": "FINAL",
+      "result": "50-35",
       "tag": "Neutral"
     },
     {
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "29-52",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-23",
       "away": "Fort Wayne Wayne",
       "home": "Fort Wayne Snider",
       "time": "FINAL",
       "result": "52-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-23",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
+      "time": "FINAL",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -23230,8 +23230,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -33662,7 +33662,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33670,7 +33670,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
