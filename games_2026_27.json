@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T19:13:31.460742Z",
+  "last_updated": "2027-01-02T20:23:37.907279Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4571,
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
+      "time": "FINAL",
+      "result": "59-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "61-59",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -13094,18 +13094,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Mitchell",
-      "time": "FINAL",
-      "result": "27-62",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Rock Creek Academy",
       "home": "Mitchell",
       "time": "FINAL",
       "result": "29-54",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Seven Oaks",
+      "home": "Mitchell",
+      "time": "FINAL",
+      "result": "27-62",
       "tag": "Live Sync"
     },
     {
@@ -13262,18 +13262,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Georgetown-RidgeFarm (Ill.)",
-      "home": "Seeger",
+      "away": "Seven Oaks",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "34-81",
+      "result": "44-56",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Seven Oaks",
+      "away": "Georgetown-RidgeFarm (Ill.)",
+      "home": "Seeger",
       "time": "FINAL",
-      "result": "56-44",
+      "result": "34-81",
       "tag": "Neutral"
     },
     {
@@ -14142,18 +14142,18 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Parke Heritage",
-      "home": "Northview",
-      "time": "FINAL",
-      "result": "30-50",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Rochester",
       "home": "NorthWood",
       "time": "FINAL",
       "result": "42-62",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Northview",
+      "home": "Parke Heritage",
+      "time": "FINAL",
+      "result": "50-30",
       "tag": "Neutral"
     },
     {
@@ -18766,8 +18766,8 @@
     },
     {
       "date": "2027-01-13",
-      "away": "Wapahani",
-      "home": "Wes-Del",
+      "away": "Wes-Del",
+      "home": "Wapahani",
       "time": "6:00 PM",
       "result": null,
       "tag": "Neutral"
@@ -30582,7 +30582,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30590,7 +30590,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
