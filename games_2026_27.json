@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T10:04:43.416084Z",
+  "last_updated": "2027-01-02T11:26:02.418291Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4571,
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Randolph Southern",
-      "home": "Rock Creek Academy",
+      "away": "Rock Creek Academy",
+      "home": "Randolph Southern",
       "time": "FINAL",
-      "result": "89-33",
+      "result": "33-89",
       "tag": "Neutral"
     },
     {
@@ -14262,6 +14262,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Terre Haute South",
+      "home": "Sullivan",
+      "time": "FINAL",
+      "result": "64-77",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Springs Valley",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -14283,14 +14291,6 @@
       "time": "FINAL",
       "result": "56-61",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Sullivan",
-      "home": "Terre Haute South",
-      "time": "FINAL",
-      "result": "77-64",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
