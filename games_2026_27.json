@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-02T03:35:13.080987Z",
+  "last_updated": "2027-01-02T04:36:08.342895Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
-  "count": 4572,
+  "count": 4571,
   "games": [
     {
       "date": "2026-11-23",
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Winamac",
-      "home": "Woodlan",
+      "away": "Woodlan",
+      "home": "Winamac",
       "time": "FINAL",
-      "result": "44-51",
+      "result": "51-44",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -13094,18 +13094,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Rock Creek Academy",
-      "home": "Mitchell",
-      "time": "FINAL",
-      "result": "29-54",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Seven Oaks",
       "home": "Mitchell",
       "time": "FINAL",
       "result": "27-62",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Rock Creek Academy",
+      "home": "Mitchell",
+      "time": "FINAL",
+      "result": "29-54",
       "tag": "Live Sync"
     },
     {
@@ -13262,18 +13262,18 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Seven Oaks",
-      "home": "Rock Creek Academy",
-      "time": "FINAL",
-      "result": "44-56",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Georgetown-RidgeFarm (Ill.)",
       "home": "Seeger",
       "time": "FINAL",
       "result": "34-81",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Rock Creek Academy",
+      "home": "Seven Oaks",
+      "time": "FINAL",
+      "result": "56-44",
       "tag": "Neutral"
     },
     {
@@ -14262,14 +14262,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Terre Haute South",
-      "home": "Sullivan",
-      "time": "FINAL",
-      "result": "64-77",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Springs Valley",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -14291,6 +14283,14 @@
       "time": "FINAL",
       "result": "56-61",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Sullivan",
+      "home": "Terre Haute South",
+      "time": "FINAL",
+      "result": "77-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -14416,8 +14416,8 @@
       "date": "2027-01-01",
       "away": "St. Francis De Sales (Ill.)",
       "home": "Calumet",
-      "time": "11:00 AM",
-      "result": null,
+      "time": "FINAL",
+      "result": "78-65",
       "tag": "Neutral"
     },
     {
@@ -14766,7 +14766,7 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Pool C 1st place",
+      "away": "Greenfield-Central",
       "home": "Blackford",
       "time": "3:15 PM",
       "result": null,
@@ -14830,14 +14830,6 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Connersville",
-      "home": "Clinton Prairie",
-      "time": "6:45 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-02",
       "away": "Jeffersonville",
       "home": "Columbus North",
       "time": "8:30 PM",
@@ -14851,6 +14843,14 @@
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
+      "away": "Clinton Prairie",
+      "home": "Connersville",
+      "time": "6:45 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-02",
@@ -14926,6 +14926,14 @@
     },
     {
       "date": "2027-01-02",
+      "away": "Illiana Christian",
+      "home": "Evansville Bosse",
+      "time": "2:15 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-02",
       "away": "Jasper",
       "home": "Evansville Central 3A \u00a9",
       "time": "8:00 PM",
@@ -14950,7 +14958,7 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Pool E 2nd place",
+      "away": "Pendleton Heights",
       "home": "Fort Wayne Luers",
       "time": "1:30 PM",
       "result": null,
@@ -14979,14 +14987,6 @@
       "time": "6:45 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-02",
-      "away": "TBA",
-      "home": "Gary Lighthouse",
-      "time": "TBD",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-02",
@@ -15030,14 +15030,6 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Pool C 2nd place",
-      "home": "Illiana Christian",
-      "time": "2:15 PM",
-      "result": null,
-      "tag": "Neutral"
-    },
-    {
-      "date": "2027-01-02",
       "away": "Southwestern (Shelbyville)",
       "home": "Indianapolis Herron",
       "time": "4:00 PM",
@@ -15062,7 +15054,7 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Pool E 3rd place",
+      "away": "Norwell",
       "home": "Indianapolis Shortridge",
       "time": "1:30 PM",
       "result": null,
@@ -15118,7 +15110,7 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Pool E 1st place",
+      "away": "Tri-West",
       "home": "Lapel",
       "time": "1:30 PM",
       "result": null,
@@ -15134,7 +15126,7 @@
     },
     {
       "date": "2027-01-02",
-      "away": "Pool C 3rd place",
+      "away": "Marion",
       "home": "Leo",
       "time": "3:15 PM",
       "result": null,
