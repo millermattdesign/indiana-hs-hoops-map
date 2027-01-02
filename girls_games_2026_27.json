@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T23:57:14.368462Z",
+  "last_updated": "2027-01-02T00:38:05.871613Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4381,
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
-      "away": "South Spencer",
-      "home": "South Knox",
-      "time": "FINAL",
-      "result": "48-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "South Knox",
+      "home": "South Spencer",
+      "time": "FINAL",
+      "result": "64-48",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "26-50",
+      "result": "50-26",
       "tag": "Neutral"
     },
     {
@@ -19846,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "54-30",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "30-54",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clinton Prairie",
-      "home": "Clarksville",
+      "away": "Clarksville",
+      "home": "Clinton Prairie",
       "time": "FINAL",
-      "result": "47-42",
+      "result": "42-47",
       "tag": "Neutral"
     },
     {
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne South",
-      "home": "Fort Wayne Northrop",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
       "time": "FINAL",
-      "result": "29-52",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -21478,14 +21478,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "FINAL",
-      "result": "56-38",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21506,6 +21498,14 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -21606,6 +21606,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Hamilton Heights",
+      "home": "Greenfield-Central",
+      "time": "FINAL",
+      "result": "69-68",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Heritage Christian",
       "home": "Greenfield-Central",
       "time": "FINAL",
@@ -21635,14 +21643,6 @@
       "time": "FINAL",
       "result": "24-55",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Greenfield-Central",
-      "home": "Hamilton Heights",
-      "time": "FINAL",
-      "result": "68-69",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -21702,14 +21702,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Lake Central",
-      "home": "Kankakee Valley",
-      "time": "FINAL",
-      "result": "17-39",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Vincennes Rivet",
       "home": "Lafayette Central Catholic",
       "time": "FINAL",
@@ -21723,6 +21715,14 @@
       "time": "FINAL",
       "result": "50-26",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Kankakee Valley",
+      "home": "Lake Central",
+      "time": "FINAL",
+      "result": "39-17",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
