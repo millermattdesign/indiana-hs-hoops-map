@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T14:58:56.476942Z",
+  "last_updated": "2027-01-02T15:28:49.827515Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4571,
@@ -9302,14 +9302,6 @@
     },
     {
       "date": "2026-12-19",
-      "away": "Evansville Mater Dei",
-      "home": "Austin",
-      "time": "FINAL",
-      "result": "63-77",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
       "away": "East Central",
       "home": "Batesville",
       "time": "FINAL",
@@ -9562,6 +9554,14 @@
       "home": "Evansville Central",
       "time": "FINAL",
       "result": "63-61",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
+      "away": "Austin",
+      "home": "Evansville Mater Dei",
+      "time": "FINAL",
+      "result": "77-63",
       "tag": "Neutral"
     },
     {
@@ -10678,10 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "67-32",
+      "result": "32-67",
       "tag": "Neutral"
     },
     {
@@ -11406,10 +11406,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "33-65",
+      "result": "65-33",
       "tag": "Neutral"
     },
     {
@@ -12142,22 +12142,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Hammond Morton",
-      "home": "Andrean",
-      "time": "FINAL",
-      "result": "52-64",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Evansville Central",
-      "home": "Austin",
-      "time": "FINAL",
-      "result": "83-79",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Guerin Catholic",
       "home": "Batesville",
       "time": "FINAL",
@@ -12550,6 +12534,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Austin",
+      "home": "Evansville Central",
+      "time": "FINAL",
+      "result": "79-83",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lake Central",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -12770,6 +12762,14 @@
       "home": "Greenwood",
       "time": "FINAL",
       "result": "89-76",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Andrean",
+      "home": "Hammond Morton",
+      "time": "FINAL",
+      "result": "64-52",
       "tag": "Neutral"
     },
     {
@@ -13534,14 +13534,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Floyd Central",
-      "home": "Austin",
-      "time": "FINAL",
-      "result": "85-86",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Bloomington South",
       "home": "Batesville",
       "time": "FINAL",
@@ -13795,6 +13787,14 @@
       "time": "FINAL",
       "result": "42-59",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Austin",
+      "home": "Floyd Central",
+      "time": "FINAL",
+      "result": "86-85",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -14302,18 +14302,18 @@
     },
     {
       "date": "2026-12-30",
-      "away": "LaVille",
-      "home": "Wawasee",
-      "time": "FINAL",
-      "result": "52-56",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
       "away": "St. Thomas More",
       "home": "Wawasee",
       "time": "FINAL",
       "result": "44-58",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "LaVille",
+      "home": "Wawasee",
+      "time": "FINAL",
+      "result": "52-56",
       "tag": "Live Sync"
     },
     {
@@ -14830,6 +14830,14 @@
     },
     {
       "date": "2027-01-02",
+      "away": "Connersville",
+      "home": "Clinton Prairie",
+      "time": "6:45 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-02",
       "away": "Jeffersonville",
       "home": "Columbus North",
       "time": "8:30 PM",
@@ -14843,14 +14851,6 @@
       "time": "7:45 PM",
       "result": null,
       "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-02",
-      "away": "Clinton Prairie",
-      "home": "Connersville",
-      "time": "6:45 PM",
-      "result": null,
-      "tag": "Neutral"
     },
     {
       "date": "2027-01-02",

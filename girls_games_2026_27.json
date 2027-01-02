@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T14:59:00.590406Z",
+  "last_updated": "2027-01-02T15:28:54.835183Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4385,
@@ -4374,18 +4374,18 @@
     },
     {
       "date": "2026-11-14",
-      "away": "Carroll (Fort Wayne)",
-      "home": "Fishers",
-      "time": "FINAL",
-      "result": "4-75",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-14",
       "away": "Columbia City",
       "home": "Fishers",
       "time": "FINAL",
       "result": "55-57",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-11-14",
+      "away": "Carroll (Fort Wayne)",
+      "home": "Fishers",
+      "time": "FINAL",
+      "result": "4-75",
       "tag": "Live Sync"
     },
     {
@@ -12694,6 +12694,14 @@
     },
     {
       "date": "2026-12-05",
+      "away": "North Central (Farmersburg)",
+      "home": "Mount Vernon (Posey)",
+      "time": "FINAL",
+      "result": "7-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12707,14 +12715,6 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Mount Vernon (Posey)",
-      "home": "North Central (Farmersburg)",
-      "time": "FINAL",
-      "result": "54-7",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19574,6 +19574,14 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Hanover Central",
+      "home": "Andrean",
+      "time": "FINAL",
+      "result": "35-50",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Vincennes Lincoln",
       "home": "Barr-Reeve",
       "time": "FINAL",
@@ -19838,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "54-30",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "30-54",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -19954,14 +19962,6 @@
       "home": "Hammond Noll",
       "time": "FINAL",
       "result": "55-43",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Andrean",
-      "home": "Hanover Central",
-      "time": "FINAL",
-      "result": "50-35",
       "tag": "Neutral"
     },
     {
@@ -20518,10 +20518,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
       "time": "FINAL",
-      "result": "52-68",
+      "result": "68-52",
       "tag": "Neutral"
     },
     {
@@ -22246,18 +22246,18 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Evansville Reitz",
-      "home": "Evansville Mater Dei",
-      "time": "FINAL",
-      "result": "56-67",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Madison",
       "home": "Evansville North",
       "time": "FINAL",
       "result": "18-60",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Evansville Mater Dei",
+      "home": "Evansville Reitz",
+      "time": "FINAL",
+      "result": "67-56",
       "tag": "Neutral"
     },
     {
