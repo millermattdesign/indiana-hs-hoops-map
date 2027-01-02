@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T01:46:02.033111Z",
+  "last_updated": "2027-01-02T03:35:21.282289Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4381,
@@ -7702,19 +7702,19 @@
     },
     {
       "date": "2026-11-21",
+      "away": "Hamilton Heights",
+      "home": "Greensburg",
+      "time": "FINAL",
+      "result": "55-66",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-11-21",
       "away": "Randolph Southern",
       "home": "Hagerstown",
       "time": "FINAL",
       "result": "41-47",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-11-21",
-      "away": "Greensburg",
-      "home": "Hamilton Heights",
-      "time": "FINAL",
-      "result": "66-55",
-      "tag": "Neutral"
     },
     {
       "date": "2026-11-21",
@@ -12694,6 +12694,14 @@
     },
     {
       "date": "2026-12-05",
+      "away": "North Central (Farmersburg)",
+      "home": "Mount Vernon (Posey)",
+      "time": "FINAL",
+      "result": "7-54",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12707,14 +12715,6 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-05",
-      "away": "Mount Vernon (Posey)",
-      "home": "North Central (Farmersburg)",
-      "time": "FINAL",
-      "result": "54-7",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19846,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Northrop",
-      "time": "FINAL",
-      "result": "54-30",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "30-54",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20510,18 +20510,18 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne South",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Snider",
       "time": "FINAL",
-      "result": "52-29",
+      "result": "52-68",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-23",
-      "away": "Fort Wayne Snider",
-      "home": "Fort Wayne Wayne",
+      "away": "Fort Wayne Northrop",
+      "home": "Fort Wayne South",
       "time": "FINAL",
-      "result": "68-52",
+      "result": "52-29",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "FINAL",
-      "result": "46-37",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
@@ -21110,10 +21110,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Shelbyville",
-      "home": "South Decatur",
+      "away": "South Decatur",
+      "home": "Shelbyville",
       "time": "FINAL",
-      "result": "65-40",
+      "result": "40-65",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Providence",
-      "home": "Princeton",
+      "away": "Princeton",
+      "home": "Providence",
       "time": "FINAL",
-      "result": "67-47",
+      "result": "47-67",
       "tag": "Neutral"
     },
     {
@@ -23206,8 +23206,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Loogootee",
-      "home": "Linton",
+      "away": "Linton",
+      "home": "Loogootee",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -33630,7 +33630,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33638,7 +33638,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
