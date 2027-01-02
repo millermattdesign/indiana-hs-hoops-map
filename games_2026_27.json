@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T06:31:20.907417Z",
+  "last_updated": "2027-01-02T07:42:11.392617Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4571,
@@ -11630,10 +11630,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Woodlan",
-      "home": "Winamac",
+      "away": "Winamac",
+      "home": "Woodlan",
       "time": "FINAL",
-      "result": "51-44",
+      "result": "44-51",
       "tag": "Neutral"
     },
     {
@@ -11814,6 +11814,14 @@
     },
     {
       "date": "2026-12-28",
+      "away": "Columbus East",
+      "home": "Christian Academy",
+      "time": "FINAL",
+      "result": "38-22",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-28",
       "away": "Covington",
       "home": "Clay City",
       "time": "FINAL",
@@ -11834,14 +11842,6 @@
       "home": "Cloverdale",
       "time": "FINAL",
       "result": "52-54",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-28",
-      "away": "Christian Academy",
-      "home": "Columbus East",
-      "time": "FINAL",
-      "result": "22-38",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -30590,7 +30590,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "International",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30598,7 +30598,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "International",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
