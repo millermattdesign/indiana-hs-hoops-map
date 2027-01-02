@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T15:28:49.827515Z",
+  "last_updated": "2027-01-02T15:59:05.834676Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4571,
@@ -4518,19 +4518,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "South Bend St. Joseph",
-      "home": "Silver Creek",
-      "time": "FINAL",
-      "result": "64-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Merrillville",
       "home": "South Bend Adams",
       "time": "FINAL",
       "result": "56-53",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Silver Creek",
+      "home": "South Bend St. Joseph",
+      "time": "FINAL",
+      "result": "76-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -4590,19 +4590,19 @@
     },
     {
       "date": "2026-12-05",
-      "away": "Twin Lakes",
-      "home": "Tri-County",
-      "time": "FINAL",
-      "result": "57-35",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Hauser",
       "home": "Trinity Lutheran",
       "time": "FINAL",
       "result": "25-75",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Tri-County",
+      "home": "Twin Lakes",
+      "time": "FINAL",
+      "result": "35-57",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -9302,6 +9302,14 @@
     },
     {
       "date": "2026-12-19",
+      "away": "Evansville Mater Dei",
+      "home": "Austin",
+      "time": "FINAL",
+      "result": "63-77",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "East Central",
       "home": "Batesville",
       "time": "FINAL",
@@ -9554,14 +9562,6 @@
       "home": "Evansville Central",
       "time": "FINAL",
       "result": "63-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "Austin",
-      "home": "Evansville Mater Dei",
-      "time": "FINAL",
-      "result": "77-63",
       "tag": "Neutral"
     },
     {
@@ -10686,19 +10686,19 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -11126,10 +11126,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Rock Creek Academy",
-      "home": "Rising Sun",
+      "away": "Rising Sun",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "23-57",
+      "result": "57-23",
       "tag": "Neutral"
     },
     {
@@ -11574,10 +11574,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Rock Creek Academy",
-      "home": "Randolph Southern",
+      "away": "Randolph Southern",
+      "home": "Rock Creek Academy",
       "time": "FINAL",
-      "result": "33-89",
+      "result": "89-33",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12138,6 +12138,22 @@
       "home": "Andrean",
       "time": "FINAL",
       "result": "72-63",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Hammond Morton",
+      "home": "Andrean",
+      "time": "FINAL",
+      "result": "52-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Central",
+      "home": "Austin",
+      "time": "FINAL",
+      "result": "83-79",
       "tag": "Neutral"
     },
     {
@@ -12534,14 +12550,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Austin",
-      "home": "Evansville Central",
-      "time": "FINAL",
-      "result": "79-83",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "Lake Central",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -12762,14 +12770,6 @@
       "home": "Greenwood",
       "time": "FINAL",
       "result": "89-76",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Andrean",
-      "home": "Hammond Morton",
-      "time": "FINAL",
-      "result": "64-52",
       "tag": "Neutral"
     },
     {
@@ -13534,6 +13534,14 @@
     },
     {
       "date": "2026-12-30",
+      "away": "Floyd Central",
+      "home": "Austin",
+      "time": "FINAL",
+      "result": "85-86",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-30",
       "away": "Bloomington South",
       "home": "Batesville",
       "time": "FINAL",
@@ -13787,14 +13795,6 @@
       "time": "FINAL",
       "result": "42-59",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
-      "away": "Austin",
-      "home": "Floyd Central",
-      "time": "FINAL",
-      "result": "86-85",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -14302,18 +14302,18 @@
     },
     {
       "date": "2026-12-30",
-      "away": "St. Thomas More",
-      "home": "Wawasee",
-      "time": "FINAL",
-      "result": "44-58",
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-30",
       "away": "LaVille",
       "home": "Wawasee",
       "time": "FINAL",
       "result": "52-56",
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "St. Thomas More",
+      "home": "Wawasee",
+      "time": "FINAL",
+      "result": "44-58",
       "tag": "Live Sync"
     },
     {
