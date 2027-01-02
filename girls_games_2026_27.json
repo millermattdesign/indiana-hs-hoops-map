@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-02T18:27:00.325032Z",
+  "last_updated": "2027-01-02T19:13:36.547321Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
-  "count": 4385,
+  "count": 4393,
   "games": [
     {
       "date": "2026-11-02",
@@ -12694,14 +12694,6 @@
     },
     {
       "date": "2026-12-05",
-      "away": "North Central (Farmersburg)",
-      "home": "Mount Vernon (Posey)",
-      "time": "FINAL",
-      "result": "7-54",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12715,6 +12707,14 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Mount Vernon (Posey)",
+      "home": "North Central (Farmersburg)",
+      "time": "FINAL",
+      "result": "54-7",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -18990,19 +18990,19 @@
     },
     {
       "date": "2026-12-19",
+      "away": "South Spencer",
+      "home": "South Knox",
+      "time": "FINAL",
+      "result": "48-64",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-19",
       "away": "Greensburg",
       "home": "South Ripley",
       "time": "FINAL",
       "result": "54-29",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-19",
-      "away": "South Knox",
-      "home": "South Spencer",
-      "time": "FINAL",
-      "result": "64-48",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-19",
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Alexandria",
-      "home": "Batesville",
+      "away": "Batesville",
+      "home": "Alexandria",
       "time": "FINAL",
-      "result": "46-37",
+      "result": "37-46",
       "tag": "Neutral"
     },
     {
@@ -21478,14 +21478,6 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Evansville Memorial",
-      "home": "Evansville Harrison",
-      "time": "FINAL",
-      "result": "56-38",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-29",
       "away": "North Knox",
       "home": "Evansville Harrison",
       "time": "FINAL",
@@ -21506,6 +21498,14 @@
       "home": "Evansville Memorial",
       "time": "FINAL",
       "result": "48-44",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
+      "away": "Evansville Harrison",
+      "home": "Evansville Memorial",
+      "time": "FINAL",
+      "result": "38-56",
       "tag": "Neutral"
     },
     {
@@ -21910,10 +21910,10 @@
     },
     {
       "date": "2026-12-29",
-      "away": "Princeton",
-      "home": "Providence",
+      "away": "Providence",
+      "home": "Princeton",
       "time": "FINAL",
-      "result": "47-67",
+      "result": "67-47",
       "tag": "Neutral"
     },
     {
@@ -22790,6 +22790,14 @@
     },
     {
       "date": "2027-01-02",
+      "away": "Guerin Catholic",
+      "home": "Covenant Christian",
+      "time": "3:45 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
       "away": "Monrovia",
       "home": "Covenant Christian",
       "time": "10:00 AM",
@@ -22827,6 +22835,14 @@
       "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
+      "away": "Loser Game 2",
+      "home": "Elkhart",
+      "time": "3:00 PM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-02",
@@ -22934,6 +22950,14 @@
     },
     {
       "date": "2027-01-02",
+      "away": "North White",
+      "home": "LaVille",
+      "time": "4:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-02",
       "away": "Valparaiso",
       "home": "Lawrence North",
       "time": "1:30 PM",
@@ -22990,6 +23014,22 @@
     },
     {
       "date": "2027-01-02",
+      "away": "New Palestine",
+      "home": "Monrovia",
+      "time": "2:00 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-02",
+      "away": "Loser Game 2",
+      "home": "North Miami",
+      "time": "5:30 PM",
+      "result": null,
+      "tag": "Neutral"
+    },
+    {
+      "date": "2027-01-02",
       "away": "West Washington",
       "home": "Northeast Dubois",
       "time": "1:00 PM",
@@ -23038,6 +23078,14 @@
     },
     {
       "date": "2027-01-02",
+      "away": "Kouts",
+      "home": "Rochester",
+      "time": "7:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
       "away": "LaVille",
       "home": "Rochester",
       "time": "10:30 AM",
@@ -23051,6 +23099,14 @@
       "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
+      "away": "South Bend Riley",
+      "home": "South Bend Adams",
+      "time": "11:45 AM",
+      "result": null,
+      "tag": "Neutral"
     },
     {
       "date": "2027-01-02",
@@ -23113,6 +23169,14 @@
       "away": "Lafayette Central Catholic",
       "home": "Tri-County",
       "time": "6:00 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-02",
+      "away": "Purdue Englewood",
+      "home": "Triton Central",
+      "time": "12:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -23230,8 +23294,8 @@
     },
     {
       "date": "2027-01-04",
-      "away": "Linton",
-      "home": "Loogootee",
+      "away": "Loogootee",
+      "home": "Linton",
       "time": "7:30 PM",
       "result": null,
       "tag": "Neutral"
@@ -24734,14 +24798,6 @@
     },
     {
       "date": "2027-01-07",
-      "away": "Rensselaer Central",
-      "home": "North White",
-      "time": "7:00 PM",
-      "result": null,
-      "tag": "Live Sync"
-    },
-    {
-      "date": "2027-01-07",
       "away": "Peru",
       "home": "Oak Hill",
       "time": "7:30 PM",
@@ -25945,6 +26001,14 @@
       "away": "Washington",
       "home": "Princeton 3A \u00a9",
       "time": "2:30 PM",
+      "result": null,
+      "tag": "Live Sync"
+    },
+    {
+      "date": "2027-01-09",
+      "away": "Griffith",
+      "home": "Rensselaer Central",
+      "time": "7:00 PM",
       "result": null,
       "tag": "Live Sync"
     },
@@ -33662,7 +33726,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33670,7 +33734,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
