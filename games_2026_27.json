@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T20:23:37.907279Z",
+  "last_updated": "2027-01-02T20:58:13.090968Z",
   "source": "https://scoreboard.homestead.com/boys/teams.htm",
   "team_count": 411,
   "count": 4571,
@@ -10678,18 +10678,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne North",
+      "away": "Fort Wayne North",
+      "home": "Fort Wayne Northrop",
       "time": "FINAL",
-      "result": "55-60",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Wayne",
-      "home": "Fort Wayne Snider",
-      "time": "FINAL",
-      "result": "59-61",
+      "result": "60-55",
       "tag": "Neutral"
     },
     {
@@ -10699,6 +10691,14 @@
       "time": "FINAL",
       "result": "59-54",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-22",
+      "away": "Fort Wayne Snider",
+      "home": "Fort Wayne Wayne",
+      "time": "FINAL",
+      "result": "61-59",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -11038,10 +11038,10 @@
     },
     {
       "date": "2026-12-22",
-      "away": "North Newton",
-      "home": "North Montgomery",
+      "away": "North Montgomery",
+      "home": "North Newton",
       "time": "FINAL",
-      "result": "32-67",
+      "result": "67-32",
       "tag": "Neutral"
     },
     {
@@ -12038,10 +12038,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "Owen Valley",
-      "home": "Orleans",
+      "away": "Orleans",
+      "home": "Owen Valley",
       "time": "FINAL",
-      "result": "61-55",
+      "result": "55-61",
       "tag": "Neutral"
     },
     {
@@ -12966,19 +12966,19 @@
     },
     {
       "date": "2026-12-29",
+      "away": "LaVille",
+      "home": "Lakewood Park",
+      "time": "FINAL",
+      "result": "39-70",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Lowell",
       "home": "LaPorte",
       "time": "FINAL",
       "result": "42-67",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Lakewood Park",
-      "home": "LaVille",
-      "time": "FINAL",
-      "result": "70-39",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -14142,18 +14142,18 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Rochester",
-      "home": "NorthWood",
+      "away": "Parke Heritage",
+      "home": "Northview",
       "time": "FINAL",
-      "result": "42-62",
+      "result": "30-50",
       "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
-      "away": "Northview",
-      "home": "Parke Heritage",
+      "away": "Rochester",
+      "home": "NorthWood",
       "time": "FINAL",
-      "result": "50-30",
+      "result": "42-62",
       "tag": "Neutral"
     },
     {
@@ -14262,14 +14262,6 @@
     },
     {
       "date": "2026-12-30",
-      "away": "Terre Haute South",
-      "home": "Sullivan",
-      "time": "FINAL",
-      "result": "64-77",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-30",
       "away": "Springs Valley",
       "home": "Switzerland County",
       "time": "FINAL",
@@ -14291,6 +14283,14 @@
       "time": "FINAL",
       "result": "56-61",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-30",
+      "away": "Sullivan",
+      "home": "Terre Haute South",
+      "time": "FINAL",
+      "result": "77-64",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-30",
@@ -30582,7 +30582,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Shortridge",
+      "away": "Indianapolis Herron",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
@@ -30590,7 +30590,7 @@
     },
     {
       "date": "2027-02-12",
-      "away": "Indianapolis Herron",
+      "away": "Indianapolis Shortridge",
       "home": "PAAC Crossover",
       "time": "6:00 PM",
       "result": null,
