@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T00:38:05.871613Z",
+  "last_updated": "2027-01-02T01:46:02.033111Z",
   "source": "https://scoreboard.homestead.com/girls/teams.htm",
   "team_count": 400,
   "count": 4381,
@@ -3430,10 +3430,10 @@
     },
     {
       "date": "2026-11-12",
-      "away": "Lakewood Park",
-      "home": "Lakeland",
+      "away": "Lakeland",
+      "home": "Lakewood Park",
       "time": "FINAL",
-      "result": "27-55",
+      "result": "55-27",
       "tag": "Neutral"
     },
     {
@@ -7702,19 +7702,19 @@
     },
     {
       "date": "2026-11-21",
-      "away": "Hamilton Heights",
-      "home": "Greensburg",
-      "time": "FINAL",
-      "result": "55-66",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-11-21",
       "away": "Randolph Southern",
       "home": "Hagerstown",
       "time": "FINAL",
       "result": "41-47",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-11-21",
+      "away": "Greensburg",
+      "home": "Hamilton Heights",
+      "time": "FINAL",
+      "result": "66-55",
+      "tag": "Neutral"
     },
     {
       "date": "2026-11-21",
@@ -12694,14 +12694,6 @@
     },
     {
       "date": "2026-12-05",
-      "away": "North Central (Farmersburg)",
-      "home": "Mount Vernon (Posey)",
-      "time": "FINAL",
-      "result": "7-54",
-      "tag": "Neutral"
-    },
-    {
-      "date": "2026-12-05",
       "away": "Gary West",
       "home": "Munster",
       "time": "FINAL",
@@ -12715,6 +12707,14 @@
       "time": "FINAL",
       "result": "60-35",
       "tag": "Live Sync"
+    },
+    {
+      "date": "2026-12-05",
+      "away": "Mount Vernon (Posey)",
+      "home": "North Central (Farmersburg)",
+      "time": "FINAL",
+      "result": "54-7",
+      "tag": "Neutral"
     },
     {
       "date": "2026-12-05",
@@ -19438,10 +19438,10 @@
     },
     {
       "date": "2026-12-21",
-      "away": "North Montgomery",
-      "home": "North Newton",
+      "away": "North Newton",
+      "home": "North Montgomery",
       "time": "FINAL",
-      "result": "50-26",
+      "result": "26-50",
       "tag": "Neutral"
     },
     {
@@ -19846,19 +19846,19 @@
     },
     {
       "date": "2026-12-22",
+      "away": "Fort Wayne Wayne",
+      "home": "Fort Wayne Northrop",
+      "time": "FINAL",
+      "result": "54-30",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-22",
       "away": "Fort Wayne North",
       "home": "Fort Wayne South",
       "time": "FINAL",
       "result": "62-33",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-22",
-      "away": "Fort Wayne Northrop",
-      "home": "Fort Wayne Wayne",
-      "time": "FINAL",
-      "result": "30-54",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-22",
@@ -20462,10 +20462,10 @@
     },
     {
       "date": "2026-12-23",
-      "away": "Clarksville",
-      "home": "Clinton Prairie",
+      "away": "Clinton Prairie",
+      "home": "Clarksville",
       "time": "FINAL",
-      "result": "42-47",
+      "result": "47-42",
       "tag": "Neutral"
     },
     {
@@ -20694,10 +20694,10 @@
     },
     {
       "date": "2026-12-26",
-      "away": "Batesville",
-      "home": "Alexandria",
+      "away": "Alexandria",
+      "home": "Batesville",
       "time": "FINAL",
-      "result": "37-46",
+      "result": "46-37",
       "tag": "Neutral"
     },
     {
@@ -21110,10 +21110,10 @@
     },
     {
       "date": "2026-12-28",
-      "away": "South Decatur",
-      "home": "Shelbyville",
+      "away": "Shelbyville",
+      "home": "South Decatur",
       "time": "FINAL",
-      "result": "40-65",
+      "result": "65-40",
       "tag": "Neutral"
     },
     {
@@ -21702,6 +21702,14 @@
     },
     {
       "date": "2026-12-29",
+      "away": "Lake Central",
+      "home": "Kankakee Valley",
+      "time": "FINAL",
+      "result": "17-39",
+      "tag": "Neutral"
+    },
+    {
+      "date": "2026-12-29",
       "away": "Vincennes Rivet",
       "home": "Lafayette Central Catholic",
       "time": "FINAL",
@@ -21715,14 +21723,6 @@
       "time": "FINAL",
       "result": "50-26",
       "tag": "Live Sync"
-    },
-    {
-      "date": "2026-12-29",
-      "away": "Kankakee Valley",
-      "home": "Lake Central",
-      "time": "FINAL",
-      "result": "39-17",
-      "tag": "Neutral"
     },
     {
       "date": "2026-12-29",
@@ -33630,7 +33630,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary 21st Century",
+      "away": "Gary Lighthouse",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
@@ -33638,7 +33638,7 @@
     },
     {
       "date": "2027-01-27",
-      "away": "Gary Lighthouse",
+      "away": "Gary 21st Century",
       "home": "Hammond Science & Tech",
       "time": "5:30 PM",
       "result": null,
